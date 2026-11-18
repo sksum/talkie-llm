@@ -1,0 +1,13 @@
+[project]
+name = "talkie-compgen"
+version = "0.1.0"
+description = "Compositional generalization benchmark (LISTLANG) for vintage vs modern LMs"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+eval = ["torch", "transformers>=4.44", "tiktoken", "accelerate"]
+sft = ["peft>=0.11", "bitsandbytes", "datasets", "trl"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

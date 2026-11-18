@@ -1,0 +1,49 @@
+{
+  "n_train": 403,
+  "n_test_id": 150,
+  "n_test_ood": 300,
+  "train_templates": 111,
+  "ood_templates": 78,
+  "template_leak": [],
+  "train_op_counts_in_compositions": {
+    "filter_gt_k": 70,
+    "agg_min": 38,
+    "map_negate": 27,
+    "map_sub_k": 61,
+    "map_add_k": 61,
+    "map_double": 27,
+    "agg_sum": 44,
+    "sort_desc": 2,
+    "agg_first": 47,
+    "filter_lt_k": 70,
+    "filter_odd": 30,
+    "arith_add_k": 48,
+    "filter_even": 30,
+    "agg_max": 38,
+    "agg_last": 47,
+    "arith_double": 6,
+    "agg_count": 32,
+    "arith_square": 6,
+    "sort_asc": 2,
+    "arith_sub_k": 48,
+    "reverse": 2
+  },
+  "train_concept_pairs": [
+    "AGG|ARITH",
+    "FILTER|AGG",
+    "FILTER|FILTER",
+    "MAP|AGG",
+    "MAP|MAP",
+    "REORDER|AGG"
+  ],
+  "ood_concept_pairs": [
+    "FILTER|MAP",
+    "FILTER|REORDER",
+    "MAP|FILTER",
+    "MAP|REORDER",
+    "REORDER|FILTER",
+    "REORDER|MAP"
+  ],
+  "split": "cdc",
+  "seed": 0
+}
