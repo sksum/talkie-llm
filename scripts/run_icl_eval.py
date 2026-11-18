@@ -50,6 +50,20 @@ def load_enc(vocab_path):
                              special_tokens={"<|endoftext|>": BASE_VOCAB_SIZE - 1})
 
 
+class HfEnc:
+    """tiktoken-like adapter over an HF tokenizer (for smoke tests with open models)."""
+
+    def __init__(self, path):
+        from transformers import AutoTokenizer
+        self.tok = AutoTokenizer.from_pretrained(path)
+
+    def encode(self, s):
+        return self.tok.encode(s, add_special_tokens=False)
+
+    def decode(self, ids):
+        return self.tok.decode(ids, skip_special_tokens=True)
+
+
 def read_jsonl(p):
     return [json.loads(l) for l in open(p)]
 
@@ -115,7 +129,8 @@ def run_part(items, train, model, enc, args, device, rng):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model-dir", required=True)
-    ap.add_argument("--vocab", required=True)
+    ap.add_argument("--vocab", default=None, help="talkie vocab.txt (tiktoken)")
+    ap.add_argument("--hf-tokenizer", default=None, help="HF tokenizer dir/name (smoke tests)")
     ap.add_argument("--suite", required=True)
     ap.add_argument("--part", default="test_ood")
     ap.add_argument("--dialect", default="pythonic")
@@ -140,10 +155,11 @@ def main():
         else read_jsonl(suite / f"{args.part}.jsonl")[: args.limit]
     atoms = read_jsonl(suite / "atoms_eval.jsonl")[: args.atoms_limit]
 
-    enc = load_enc(args.vocab)
+    enc = load_enc(args.vocab) if args.vocab else HfEnc(args.hf_tokenizer)
     print(f"loading {args.model_dir} ...", flush=True)
+    dtype = torch.bfloat16 if args.device.startswith("cuda") else torch.float32
     model = AutoModelForCausalLM.from_pretrained(
-        args.model_dir, torch_dtype=torch.bfloat16, trust_remote_code=True
+        args.model_dir, torch_dtype=dtype, trust_remote_code=True
     ).to(args.device).eval()
     if args.adapter:
         from peft import PeftModel
