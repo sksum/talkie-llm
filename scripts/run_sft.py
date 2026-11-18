@@ -64,7 +64,7 @@ def budget_epochs(n):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model-dir", required=True)
-    ap.add_argument("--vocab", required=True)
+    ap.add_argument("--vocab", default=None)
     ap.add_argument("--suite", required=True)
     ap.add_argument("--budget", type=int, required=True)
     ap.add_argument("--dialect", default="pythonic")
@@ -74,6 +74,9 @@ def main():
     ap.add_argument("--bsz", type=int, default=8)
     ap.add_argument("--grad-accum", type=int, default=1)
     ap.add_argument("--epochs", type=int, default=0)
+    ap.add_argument("--no-4bit", action="store_true", help="plain LoRA (MPS/CPU smoke)")
+    ap.add_argument("--hf-tokenizer", default=None, help="HF tokenizer (smoke tests)")
+    ap.add_argument("--lora-targets", default=None, help="comma list; default talkie layers")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
 
@@ -81,29 +84,43 @@ def main():
     rng = random.Random(args.seed)
     rng.shuffle(items)
     items = items[: args.budget]
-    enc = load_enc(args.vocab)
+    if args.hf_tokenizer:
+        from run_icl_eval import HfEnc
+        enc = HfEnc(args.hf_tokenizer)
+        global EOT
+        EOT = enc.tok.eos_token_id
+    else:
+        enc = load_enc(args.vocab)
     ds = SftData(items, enc, args.dialect)
     epochs = args.epochs or budget_epochs(args.budget)
 
-    bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                             bnb_4bit_compute_dtype=torch.bfloat16,
-                             bnb_4bit_use_double_quant=True)
-    model = AutoModelForCausalLM.from_pretrained(
-        args.model_dir, quantization_config=bnb, trust_remote_code=True,
-        torch_dtype=torch.bfloat16)
-    model = prepare_model_for_kbit_training(model)
+    if args.no_4bit:
+        model = AutoModelForCausalLM.from_pretrained(
+            args.model_dir, trust_remote_code=True, torch_dtype=torch.float32)
+    else:
+        bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                                 bnb_4bit_compute_dtype=torch.bfloat16,
+                                 bnb_4bit_use_double_quant=True)
+        model = AutoModelForCausalLM.from_pretrained(
+            args.model_dir, quantization_config=bnb, trust_remote_code=True,
+            torch_dtype=torch.bfloat16)
+        model = prepare_model_for_kbit_training(model)
+    targets = args.lora_targets.split(",") if args.lora_targets else TARGETS
     lcfg = LoraConfig(r=args.lora_r, lora_alpha=2 * args.lora_r, lora_dropout=0.05,
-                      target_modules=TARGETS, task_type="CAUSAL_LM")
+                      target_modules=targets, task_type="CAUSAL_LM")
     model = get_peft_model(model, lcfg)
     model.print_trainable_parameters()
 
+    use_cuda = torch.cuda.is_available()
+    steps_per_epoch = max(1, (len(ds) + args.bsz * args.grad_accum - 1) // (args.bsz * args.grad_accum))
+    warmup = max(1, int(0.1 * steps_per_epoch * epochs))
     targs = TrainingArguments(
         output_dir=args.out, per_device_train_batch_size=args.bsz,
         gradient_accumulation_steps=args.grad_accum, num_train_epochs=epochs,
-        learning_rate=args.lr, lr_scheduler_type="cosine", warmup_ratio=0.1,
-        logging_steps=5, save_strategy="no", bf16=True, report_to=[],
+        learning_rate=args.lr, lr_scheduler_type="cosine", warmup_steps=warmup,
+        logging_steps=5, save_strategy="no", bf16=use_cuda, report_to=[],
         seed=args.seed, remove_unused_columns=False,
-        gradient_checkpointing=True)
+        gradient_checkpointing=use_cuda)
     trainer = Trainer(model=model, args=targs, train_dataset=ds, data_collator=collate)
     trainer.train()
     model.save_pretrained(args.out)
