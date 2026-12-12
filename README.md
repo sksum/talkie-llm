@@ -1,36 +1,73 @@
-# talkie-compgen
+# talkie-llm — can a 1930 language model learn to program?
 
-Compositional-generalization study of vintage (talkie-1930-13b) vs modern
-(talkie-web-13b) language models on LISTLANG, a tiny executable DSL.
-DS-GA 1011 project (Lalwani, Maheshwari, Mrig).
+Compositional-generalization study of **talkie-1930-13b** (pretrained only on pre-1931 text) vs its architecture- and compute-matched **talkie-web-13b** twin, on LISTLANG — a tiny executable DSL we fully control. DS-GA 1011 final project (Maanas Lalwani, Rishit Maheshwari, Saksham Mrig).
 
-## Layout
-- `src/listlang/` — DSL (ops/interpreter/dialect render+parse), generator,
-  splits (iid/cdc/sco/len/cno/aof), prompts, metrics.
-- `scripts/build_benchmark.py` — writes `data/<split>_s<seed>/{train,test_id,test_ood,atoms_eval}.jsonl`.
-- `scripts/fertility.py` — tokens/program under each model's BPE (runs locally).
-- `scripts/run_icl_eval.py` — GPU ICL/SFT-eval runner (transformers + tiktoken).
-- `scripts/run_sft.py` — QLoRA budget-curve SFT (50/200/500).
-- `remote/` — GPU-box bootstrap (download ckpts, convert to HF), pilot driver.
+- **[PROPOSAL.md](PROPOSAL.md)** — the submitted proposal, 1:1, with live status notes per section.
+- **[PLAN.md](PLAN.md)** — the experiment plan: directions D1–D3, extensions E1–E8, milestones.
 
-## Quick start (local, no GPU)
+## The idea in one paragraph
+
+The web twin has seen millions of Python programs; talkie has seen none. On a synthetic language neither model has ever seen, with atoms (single operations) demonstrated equally to both, who *composes* better — and is the modern model's edge genuine rule-learning or recall of familiar surface forms? We measure execution accuracy on held-out compositions, condition on atom mastery (the compositionality gap), and flip the surface syntax (renamed pseudo-word dialect) to separate the two.
+
+## Repository map
+
 ```
-uv venv .venv && source .venv/bin/activate && uv pip install pytest tiktoken
-python -m pytest tests/ -q
-python scripts/build_benchmark.py
+PROPOSAL.md, PLAN.md      what we're doing and why
+src/listlang/             the benchmark library
+  core.py                 20 ops, AST + interpreter, 3 dialect renderers/parsers
+  gen.py                  item generation: programs, NL, I/O tests, rejection rules
+  splits.py               the 6 suites (iid/cdc/sco/len/cno/aof), leakage checks
+  prompts.py              few-shot prompt builders + demo-selection policies
+  metrics.py              pass@1, syntax validity, comp-gap, copy-distance, taxonomy
+data/<split>_s0/          generated suites (train / test_id / test_ood / atoms_eval)
+scripts/
+  build_benchmark.py      regenerate data/ deterministically (seeded)
+  fertility.py            tokens-per-program under each model's real BPE (no GPU)
+  run_icl_eval.py         single eval cell: ICL or post-SFT, any dialect/shots
+  run_many.py             batch of cells from a jobs JSON; loads each model once
+  run_sft.py              QLoRA budget-curve training (adapter out)
+  collect_results.py      all summary.json -> one table (results/all_results.tsv)
+remote/
+  run_d2.sh               one-command GPU driver: env -> models -> ICL matrix -> SFT
+  convert_to_hf.py        raw talkie ckpt (fp32) -> HF bf16 dir
+  make_d2_jobs.py         emits the D2 jobs JSON
+  bootstrap.sh, run_pilot.sh, GREENE.md   earlier/alternative entry points (NYU HPC)
+vocabs/                   talkie BPE vocab files (Apache-2.0, from talkie-lm HF repos)
+tests/                    7 unit tests: interpreter, round-trips, split properties
+```
+
+## Quick start (no GPU)
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install pytest tiktoken
+python -m pytest tests -q          # 7 passed
+python scripts/build_benchmark.py  # rebuilds data/ (same content, seeded)
 python scripts/fertility.py --vocab-1930 vocabs/talkie_1930_vocab.txt \
     --vocab-web vocabs/talkie_web_vocab.txt
 ```
 
-## GPU box
-```
-bash remote/bootstrap.sh        # env + 2x53GB download + HF conversion + smoke
-bash remote/run_pilot.sh        # leakage probe, atom calibration, first CDC eval
+## Reproduce the GPU runs
+
+One machine with ≥1 A100-80GB (or any 80GB GPU), ~120GB disk, ~100GB RAM for conversion:
+
+```bash
+# on the GPU box, repo at /root/talkie-compgen
+bash remote/run_d2.sh all    # installs env, downloads+converts both 13B models,
+                             # runs gates + ICL matrix + SFT-500, collects results
+python scripts/collect_results.py
 ```
 
-## Design sources
-Splits follow ExeDec (Shi et al., ICLR 2024) naming; atom-distribution control
-follows CFQ/DBCA (Keysers et al. 2020); template grouping follows
-Finegan-Dollak et al. 2018; comp-gap metric follows Press et al. 2023.
-See the Task artifacts "Compositional generalization playbook" and
-"Research directions & experiment plan".
+Pins that matter: `transformers==4.57.3` (talkie's custom modeling code targets it), keep the image's torch (constraints file), talkie tokenizer = tiktoken `vocab.txt` with ranks < 65535 + the exact `pat_str` from `talkie-lm/talkie` (already embedded in our scripts).
+
+## Ground rules for experiments
+
+- **Base checkpoints only** for headline claims (`-it` was post-trained with Claude judges).
+- Zero-shot = the contamination probe; it runs in every batch.
+- OOD test sets are touched once per final config; tune only on `test_id`.
+- Items flagged `has_shorter_equiv` are excluded from headline numbers.
+- Both models always share prompts, shots, decoding, and scorer.
+
+## Where things stand
+
+See the status blocks in [PROPOSAL.md](PROPOSAL.md). Snapshot (Dec 12): benchmark + runners done and validated; D2 (full ICL matrix + SFT-500, both 13B models) running on an A100-80GB; first gate clean — talkie-1930 zero-shot = 0.00 (no leakage).

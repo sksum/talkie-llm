@@ -14,7 +14,7 @@ if [[ "$STEP" == "all" || "$STEP" == "env" ]]; then
   log "env"
   pip list --format=freeze | grep -E "^(torch|torchvision|torchaudio)==" > /root/constraints.txt
   pip install -q "transformers==4.57.3" accelerate tiktoken "peft>=0.13" bitsandbytes \
-      datasets hf_transfer "huggingface_hub[cli]" -c /root/constraints.txt || exit 1
+      datasets hf_transfer "huggingface_hub[cli]" pytest -c /root/constraints.txt || exit 1
   python -c "import torch,transformers;print('torch',torch.__version__,'tf',transformers.__version__,torch.cuda.get_device_name(0))"
   python -m pytest tests -q || exit 1
   [ -d data/cdc_s0 ] || python scripts/build_benchmark.py || exit 1
