@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+outputs/
+logs/
+hf_cache/
+model_review/
+*.safetensors
+*.bin
+*.pt
+*.pth
