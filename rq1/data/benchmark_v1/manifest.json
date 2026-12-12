@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "status": "provisional RQ1 familiar-template benchmark",
+  "test_policy": "same templates, disjoint instances; not a compositional holdout",
+  "fingerprint_policy": "deduplicated on fixed probe inputs; not proof of semantic uniqueness",
+  "counts": {
+    "train_50": 50,
+    "train_200": 200,
+    "train_500": 500,
+    "validation": 50,
+    "test_familiar": 150
+  },
+  "sha256": {
+    "train_50": "d1596bb623ec986cfb4becdb5723a147482617fde1a13a29f769d790766c8842",
+    "train_200": "f209adeae49cf69df9e244203500014105a6d5dc225ac3d61f306319a88e1538",
+    "train_500": "5aa11e4187535411c2be5d95e5f5f1283abf95235f082d86b3be9ff0914c0a98",
+    "validation": "5979f766e8278ed6acf443fe0e865e895212dd98647ba3749f0af3a1a3c38b37",
+    "test_familiar": "58c4a9bca069c20013ab95df4be025ffc123aadd98648ac43c61da98de2dc137"
+  }
+}
