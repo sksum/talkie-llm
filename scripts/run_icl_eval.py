@@ -77,7 +77,15 @@ def cut_generation(text: str) -> str:
 
 
 @torch.no_grad()
-def generate_batch(model, enc, prompts, max_new_tokens, temperature, device):
+def generate_batch(model, enc, prompts, max_new_tokens, temperature, device,
+                   eos_id=None):
+    """Left-padded batched greedy/sampled generation.
+
+    NOTE: upstream modeling_talkie.py ignores attention_mask/position_ids in
+    generate (pads attended, positions off by pad_len). Use the padfixed
+    modeling file (remote/patches/) for exact batch==solo equivalence; see
+    tests/test_padfix.py. Standard HF models handle this correctly as-is.
+    """
     toks = [enc.encode(p) for p in prompts]
     maxlen = max(len(t) for t in toks)
     pad = 0
@@ -88,13 +96,21 @@ def generate_batch(model, enc, prompts, max_new_tokens, temperature, device):
         attn[i, maxlen - len(t):] = 1
     input_ids, attn = input_ids.to(device), attn.to(device)
     kw = dict(max_new_tokens=max_new_tokens, do_sample=temperature > 0,
-              pad_token_id=pad, eos_token_id=65535, use_cache=True)
+              pad_token_id=pad, use_cache=True)
+    if eos_id is not None:
+        kw["eos_token_id"] = eos_id
     if temperature > 0:
         kw["temperature"] = temperature
         kw["top_p"] = 0.95
     out = model.generate(input_ids=input_ids, attention_mask=attn, **kw)
-    gen = out[:, maxlen:]
-    return [cut_generation(enc.decode([t for t in row.tolist() if t != pad])) for row in gen]
+    texts = []
+    for row in out[:, maxlen:].tolist():
+        if eos_id is not None and eos_id in row:
+            row = row[: row.index(eos_id)]
+        while row and row[-1] == pad:  # strip generate()'s right-fill only;
+            row.pop()                  # interior id-0 (a real token) survives
+        texts.append(cut_generation(enc.decode(row)))
+    return texts
 
 
 def run_part(items, train, model, enc, args, device, rng):
@@ -110,8 +126,9 @@ def run_part(items, train, model, enc, args, device, rng):
                 if args.shots > 0 else []
             prompts.append(build_prompt(it, demos, args.dialect,
                                         preamble=not args.sft_format))
+        eos = enc.tok.eos_token_id if isinstance(enc, HfEnc) else 65535
         outs = generate_batch(model, enc, prompts, args.max_new_tokens,
-                              args.temperature, device)
+                              args.temperature, device, eos_id=eos)
         for it, g, pr in zip(chunk, outs, prompts):
             r = score_output(it, g, args.dialect)
             r["copy_distance"] = copy_distance(

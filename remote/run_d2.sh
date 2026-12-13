@@ -26,6 +26,9 @@ if [[ "$STEP" == "all" || "$STEP" == "models" ]]; then
     log "templates"
     hf download ricdomolm/talkie-1930-coder --local-dir $CK/template-1930 --exclude "model.safetensors" || exit 1
     hf download ricdomolm/talkie-web-coder  --local-dir $CK/template-web  --exclude "model.safetensors" || exit 1
+    log "padfix: correct position_ids + mask padding in batched generate (tests/test_padfix.py)"
+    python $REPO/remote/patches/make_padfix.py $CK/template-1930/modeling_talkie.py $CK/template-1930/modeling_talkie.py || exit 1
+    python $REPO/remote/patches/make_padfix.py $CK/template-web/modeling_talkie.py  $CK/template-web/modeling_talkie.py  || exit 1
     log "talkie-1930: download 53GB"
     hf download talkie-lm/talkie-1930-13b-base --local-dir $CK/raw-1930 || exit 1
     log "talkie-1930: convert"
