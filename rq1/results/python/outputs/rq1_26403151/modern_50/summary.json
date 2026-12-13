@@ -1,0 +1,336 @@
+{
+  "model": "modern",
+  "repo": "xlr8harder/talkie-web-13b-base-tf",
+  "revision": "963f2bba0c3fceacb69f57f671015ca3eb162808",
+  "budget": 50,
+  "split": "test_familiar",
+  "precision": "NF4 double quantization, BF16 compute",
+  "seed": 42,
+  "epochs": 3,
+  "microbatch": 1,
+  "gradient_accumulation": 3,
+  "lr": 0.0002,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "attn_query",
+    "attn_key",
+    "attn_value",
+    "attn_resid",
+    "mlp_gate",
+    "mlp_linear",
+    "mlp_resid"
+  ],
+  "max_new_tokens": 128,
+  "decoding": "greedy",
+  "prompt_example": "Complete the Python function below. Return the requested value. Do not print or include explanations.\nInstruction: Add 25 to integer x, then multiply the result by 12.\nProgram:\ndef solve(x):\n",
+  "extraction": "full generated continuation without repair",
+  "training_tokens_per_epoch": 4030,
+  "supervised_tokens_per_epoch": 1385,
+  "manifest_sha256": "6a7b8270bd8946550a6c2ba8f7fb75472e523a5588e570d31be72d159c2f97c1",
+  "test_sha256": "58c4a9bca069c20013ab95df4be025ffc123aadd98648ac43c61da98de2dc137",
+  "train_sha256": "d1596bb623ec986cfb4becdb5723a147482617fde1a13a29f769d790766c8842",
+  "gpu": "NVIDIA L40S",
+  "script_sha256": "ecad2a126299df9594072790a6121de5a2a555192783018ddab830c28674ffa5",
+  "evaluator_sha256": "7a0fd8cf1daad3d6d1dde812922733f72b5dcaa7df6d71af7871f874cb473d09",
+  "optimizer_steps": 51,
+  "mean_step_losses": [
+    2.1555064916610718,
+    1.157575786113739,
+    0.9738634824752808,
+    0.568446139494578,
+    0.5961399873097738,
+    0.4021747012933095,
+    0.195804783453544,
+    0.394434429705143,
+    0.12492138644059499,
+    0.26921775688727695,
+    0.16260208189487457,
+    0.16329428429404894,
+    0.03282334143295884,
+    0.047217383359869324,
+    0.05021157333006462,
+    0.029689663089811802,
+    0.007072178181260824,
+    0.005394508208458622,
+    0.0617876872420311,
+    0.0014181345274361472,
+    0.04484664214154085,
+    0.00957942371799921,
+    0.0028565194127925984,
+    0.000613142420964626,
+    0.0018819170545611996,
+    0.025286515839979984,
+    0.0003468226835442086,
+    0.00042614289122866467,
+    0.0004072776112783079,
+    0.00020085567545417385,
+    0.00016394305445525484,
+    0.11973142049585779,
+    0.0008278299937956035,
+    0.00024892065266612917,
+    0.0022451112417911645,
+    0.0035974008108799658,
+    0.0006708165346935857,
+    0.001395259494529455,
+    0.009940825068042614,
+    2.216409423757189e-05,
+    0.0017733707015092175,
+    0.009098961475198545,
+    0.004006064433269785,
+    0.00024050579425723603,
+    6.233650583453709e-05,
+    0.000947933547043552,
+    0.0010768769182808076,
+    0.02311463103493831,
+    5.1129884620119505e-05,
+    0.00020851312122734575,
+    3.240139585614088e-05
+  ],
+  "elapsed_seconds": 220.53031445498345,
+  "overall": {
+    "n": 150,
+    "syntax_valid": 150,
+    "supported": 150,
+    "execution_correct": 150,
+    "syntax_rate": 1.0,
+    "supported_rate": 1.0,
+    "pass_at_1": 1.0,
+    "correct_given_syntax": 1.0,
+    "correct_given_supported": 1.0,
+    "eos_rate": 1.0,
+    "errors": {
+      "correct": 150
+    }
+  },
+  "by_family": {
+    "arithmetic": {
+      "n": 30,
+      "syntax_valid": 30,
+      "supported": 30,
+      "execution_correct": 30,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 30
+      }
+    },
+    "comparison": {
+      "n": 30,
+      "syntax_valid": 30,
+      "supported": 30,
+      "execution_correct": 30,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 30
+      }
+    },
+    "conditional": {
+      "n": 30,
+      "syntax_valid": 30,
+      "supported": 30,
+      "execution_correct": 30,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 30
+      }
+    },
+    "list": {
+      "n": 30,
+      "syntax_valid": 30,
+      "supported": 30,
+      "execution_correct": 30,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 30
+      }
+    },
+    "loop": {
+      "n": 30,
+      "syntax_valid": 30,
+      "supported": 30,
+      "execution_correct": 30,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 30
+      }
+    }
+  },
+  "by_template": {
+    "add_multiply": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "divisible_offset": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "filter_and_shift": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "filter_and_weighted_sum": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "loop_quotients": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "loop_remainders": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "quotient_compare": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "remainder_compare": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "subtract_modulo": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    },
+    "threshold_offset": {
+      "n": 15,
+      "syntax_valid": 15,
+      "supported": 15,
+      "execution_correct": 15,
+      "syntax_rate": 1.0,
+      "supported_rate": 1.0,
+      "pass_at_1": 1.0,
+      "correct_given_syntax": 1.0,
+      "correct_given_supported": 1.0,
+      "eos_rate": 1.0,
+      "errors": {
+        "correct": 15
+      }
+    }
+  }
+}

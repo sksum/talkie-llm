@@ -1,0 +1,17 @@
+model,budget,part,status
+vintage,0,test_id,complete
+vintage,0,test_ood,complete
+vintage,50,test_id,complete
+vintage,50,test_ood,complete
+vintage,200,test_id,complete
+vintage,200,test_ood,complete
+vintage,500,test_id,complete
+vintage,500,test_ood,complete
+modern,0,test_id,complete
+modern,0,test_ood,complete
+modern,50,test_id,complete
+modern,50,test_ood,complete
+modern,200,test_id,complete
+modern,200,test_ood,complete
+modern,500,test_id,complete
+modern,500,test_ood,complete

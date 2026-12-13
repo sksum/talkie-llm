@@ -1,0 +1,9 @@
+budget,part,n_paired_seeds,expected_seeds,seeds,mean_modern_minus_vintage,sd_modern_minus_vintage,modern_wins,ties,vintage_wins,complete
+0,test_id,1,1,0,0.0,,0,1,0,True
+0,test_ood,1,1,0,0.0,,0,1,0,True
+50,test_id,3,3,0;1;2,0.1264367816091954,0.0379832451536973,3,0,0,True
+50,test_ood,3,3,0;1;2,0.24999999999999997,0.03096334929024217,3,0,0,True
+200,test_id,3,3,0;1;2,0.096551724137931,0.05517241379310345,3,0,0,True
+200,test_ood,3,3,0;1;2,0.0968468468468469,0.09142452024682338,3,0,0,True
+500,test_id,1,1,0,0.01379310344827589,,1,0,0,True
+500,test_ood,1,1,0,0.04054054054054057,,1,0,0,True

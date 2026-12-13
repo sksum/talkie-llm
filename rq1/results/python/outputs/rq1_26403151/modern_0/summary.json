@@ -1,0 +1,284 @@
+{
+  "model": "modern",
+  "repo": "xlr8harder/talkie-web-13b-base-tf",
+  "revision": "963f2bba0c3fceacb69f57f671015ca3eb162808",
+  "budget": 0,
+  "split": "test_familiar",
+  "precision": "NF4 double quantization, BF16 compute",
+  "seed": 42,
+  "epochs": 0,
+  "microbatch": 1,
+  "gradient_accumulation": 3,
+  "lr": 0.0002,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "attn_query",
+    "attn_key",
+    "attn_value",
+    "attn_resid",
+    "mlp_gate",
+    "mlp_linear",
+    "mlp_resid"
+  ],
+  "max_new_tokens": 128,
+  "decoding": "greedy",
+  "prompt_example": "Complete the Python function below. Return the requested value. Do not print or include explanations.\nInstruction: Add 25 to integer x, then multiply the result by 12.\nProgram:\ndef solve(x):\n",
+  "extraction": "full generated continuation without repair",
+  "training_tokens_per_epoch": 0,
+  "supervised_tokens_per_epoch": 0,
+  "manifest_sha256": "6a7b8270bd8946550a6c2ba8f7fb75472e523a5588e570d31be72d159c2f97c1",
+  "test_sha256": "58c4a9bca069c20013ab95df4be025ffc123aadd98648ac43c61da98de2dc137",
+  "train_sha256": null,
+  "gpu": "NVIDIA L40S",
+  "script_sha256": "ecad2a126299df9594072790a6121de5a2a555192783018ddab830c28674ffa5",
+  "evaluator_sha256": "7a0fd8cf1daad3d6d1dde812922733f72b5dcaa7df6d71af7871f874cb473d09",
+  "optimizer_steps": 0,
+  "mean_step_losses": [],
+  "elapsed_seconds": 490.9122359250323,
+  "overall": {
+    "n": 150,
+    "syntax_valid": 0,
+    "supported": 0,
+    "execution_correct": 0,
+    "syntax_rate": 0.0,
+    "supported_rate": 0.0,
+    "pass_at_1": 0.0,
+    "correct_given_syntax": null,
+    "correct_given_supported": null,
+    "eos_rate": 0.04666666666666667,
+    "errors": {
+      "syntax_error": 150
+    }
+  },
+  "by_family": {
+    "arithmetic": {
+      "n": 30,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 30
+      }
+    },
+    "comparison": {
+      "n": 30,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 30
+      }
+    },
+    "conditional": {
+      "n": 30,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 30
+      }
+    },
+    "list": {
+      "n": 30,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.23333333333333334,
+      "errors": {
+        "syntax_error": 30
+      }
+    },
+    "loop": {
+      "n": 30,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 30
+      }
+    }
+  },
+  "by_template": {
+    "add_multiply": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "divisible_offset": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "filter_and_shift": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "filter_and_weighted_sum": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.4666666666666667,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "loop_quotients": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "loop_remainders": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "quotient_compare": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "remainder_compare": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "subtract_modulo": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    },
+    "threshold_offset": {
+      "n": 15,
+      "syntax_valid": 0,
+      "supported": 0,
+      "execution_correct": 0,
+      "syntax_rate": 0.0,
+      "supported_rate": 0.0,
+      "pass_at_1": 0.0,
+      "correct_given_syntax": null,
+      "correct_given_supported": null,
+      "eos_rate": 0.0,
+      "errors": {
+        "syntax_error": 15
+      }
+    }
+  }
+}
