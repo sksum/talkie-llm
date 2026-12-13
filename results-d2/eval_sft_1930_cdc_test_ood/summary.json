@@ -5,7 +5,7 @@
     "shots": 0,
     "policy": "mixed",
     "limit": 300,
-    "atoms_limit": 100,
+    "atoms_limit": 60,
     "no_atoms": false,
     "sft_format": true,
     "batch_size": 48,
@@ -21,53 +21,46 @@
   },
   "part": {
     "n": 300,
-    "syntax_valid": 0.0,
-    "exec_pass": 0.0,
-    "semantics_given_syntax": 0.0,
+    "syntax_valid": 0.4766666666666667,
+    "exec_pass": 0.3,
+    "semantics_given_syntax": 0.6293706293706294,
     "errors": {
-      "parse_fail": 300
+      "parse_fail": 157,
+      "wrong_op_set": 53
     },
-    "n_atoms_mastered": 0
+    "n_atoms_mastered": 152,
+    "comp_gap": 0.743421052631579
   },
   "atoms": {
-    "n": 100,
-    "syntax_valid": 0.0,
-    "exec_pass": 0.0,
-    "semantics_given_syntax": 0.0,
+    "n": 60,
+    "syntax_valid": 0.9833333333333333,
+    "exec_pass": 0.9166666666666666,
+    "semantics_given_syntax": 0.9322033898305084,
     "errors": {
-      "parse_fail": 100
+      "parse_fail": 1,
+      "wrong_op_set": 4
     }
   },
   "atom_accuracy": {
-    "map_double": 0.0,
-    "map_add_k": 0.0,
-    "map_sub_k": 0.0,
-    "map_negate": 0.0,
-    "filter_gt_k": 0.0,
-    "filter_lt_k": 0.0,
-    "filter_even": 0.0,
-    "filter_odd": 0.0,
-    "sort_asc": 0.0,
-    "sort_desc": 0.0,
-    "reverse": 0.0,
-    "agg_sum": 0.0,
-    "agg_count": 0.0
+    "map_double": 0.875,
+    "map_add_k": 1.0,
+    "map_sub_k": 1.0,
+    "map_negate": 1.0,
+    "filter_gt_k": 1.0,
+    "filter_lt_k": 1.0,
+    "filter_even": 0.5,
+    "filter_odd": 1.0
   },
   "atom_mastery": {
-    "map_double": false,
-    "map_add_k": false,
-    "map_sub_k": false,
-    "map_negate": false,
-    "filter_gt_k": false,
-    "filter_lt_k": false,
-    "filter_even": false,
-    "filter_odd": false,
-    "sort_asc": false,
-    "sort_desc": false,
-    "reverse": false,
-    "agg_sum": false,
-    "agg_count": false
+    "map_double": true,
+    "map_add_k": true,
+    "map_sub_k": true,
+    "map_negate": true,
+    "filter_gt_k": true,
+    "filter_lt_k": true,
+    "filter_even": true,
+    "filter_odd": true
   },
-  "mean_copy_distance": 0.191439406035958,
-  "runtime_s": 181.5
+  "mean_copy_distance": 0.14933548731734214,
+  "runtime_s": 171.2
 }

@@ -1,0 +1,19 @@
+{
+  "model_dir": "/root/ckpts/talkie-1930-hf",
+  "vocab": "/root/ckpts/talkie-1930-hf/vocab.txt",
+  "suite": "data/cdc_s0",
+  "budget": 500,
+  "dialect": "pythonic",
+  "seed": 0,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "bsz": 8,
+  "grad_accum": 1,
+  "epochs": 0,
+  "no_4bit": false,
+  "hf_tokenizer": null,
+  "lora_targets": null,
+  "out": "/root/talkie-compgen/results/sft_1930_cdc_b500_s0",
+  "epochs_used": 4,
+  "n_items": 403
+}

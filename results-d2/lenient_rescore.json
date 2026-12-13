@@ -105,11 +105,81 @@
   "lenient": 0.0
  },
  {
-  "cell": "eval_sft_1930_cdc_test_id",
-  "part": "test_id",
-  "n_main": 150,
+  "cell": "eval_sft_1930_cdc_test_ood",
+  "part": "test_ood",
+  "n_main": 300,
   "strict": 0.0,
   "lenient": 0.0
+ },
+ {
+  "cell": "eval_sft_1930_cno_test_id",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.76,
+  "lenient": 0.76
+ },
+ {
+  "cell": "eval_sft_1930_cno_test_ood",
+  "part": "test_ood",
+  "n_main": 115,
+  "strict": 0.4261,
+  "lenient": 0.4261
+ },
+ {
+  "cell": "eval_sft_1930_len_test_id",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.9267,
+  "lenient": 0.9333
+ },
+ {
+  "cell": "eval_sft_1930_len_test_ood",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.3067,
+  "lenient": 0.31
+ },
+ {
+  "cell": "eval_sft_web_cdc_test_id",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.9667,
+  "lenient": 0.9667
+ },
+ {
+  "cell": "eval_sft_web_cdc_test_ood",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.73,
+  "lenient": 0.73
+ },
+ {
+  "cell": "eval_sft_web_cno_test_id",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.0267,
+  "lenient": 0.0267
+ },
+ {
+  "cell": "eval_sft_web_cno_test_ood",
+  "part": "test_ood",
+  "n_main": 115,
+  "strict": 0.0957,
+  "lenient": 0.0957
+ },
+ {
+  "cell": "eval_sft_web_len_test_id",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.96,
+  "lenient": 0.96
+ },
+ {
+  "cell": "eval_sft_web_len_test_ood",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.7433,
+  "lenient": 0.7467
  },
  {
   "cell": "web_aof_ood_py_8shot",
