@@ -70,4 +70,4 @@ Pins that matter: `transformers==4.57.3` (talkie's custom modeling code targets 
 
 ## Where things stand
 
-See the status blocks in [PROPOSAL.md](PROPOSAL.md). Snapshot (Dec 12): benchmark + runners done and validated; D2 (full ICL matrix + SFT-500, both 13B models) running on an A100-80GB; first gate clean — talkie-1930 zero-shot = 0.00 (no leakage).
+**D2 is complete — see [RESULTS.md](RESULTS.md)** for all final tables, findings, statistics, and the audit trail (including the batched-generation padding fix in `remote/patches/`). Per-section status lives in [PROPOSAL.md](PROPOSAL.md). Headline: zero-shot 0.000 for both models (clean instrument); in-context learning composes for neither (≈0.02, comp-gap ≈1) except talkie in its home English register (0.150); 500-example fine-tuning flips it — web wins recombination (0.730/0.743 OOD) while the code-naive model wins novel-op integration (0.426 vs 0.174). Remaining runs (D1 curves, sco/aof SFT, dialect SFT, E1/E2) are scripted in `remote/`.
