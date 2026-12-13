@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 results/
+results-d2/*/generations.jsonl

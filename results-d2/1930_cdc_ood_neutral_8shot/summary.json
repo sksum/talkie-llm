@@ -1,0 +1,66 @@
+{
+  "config": {
+    "adapter": null,
+    "dialect": "neutral",
+    "shots": 8,
+    "policy": "mixed",
+    "limit": 300,
+    "atoms_limit": 60,
+    "no_atoms": false,
+    "sft_format": false,
+    "batch_size": 48,
+    "max_new_tokens": 72,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/root/ckpts/talkie-1930-hf/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_ood",
+    "model_dir": "/root/ckpts/talkie-1930-hf",
+    "suite": "/root/talkie-compgen/data/cdc_s0",
+    "out": "/root/talkie-compgen/results/1930_cdc_ood_neutral_8shot"
+  },
+  "part": {
+    "n": 300,
+    "syntax_valid": 0.24333333333333335,
+    "exec_pass": 0.15,
+    "semantics_given_syntax": 0.6164383561643836,
+    "errors": {
+      "parse_fail": 227,
+      "wrong_op_set": 28
+    },
+    "n_atoms_mastered": 129,
+    "comp_gap": 0.8372093023255813
+  },
+  "atoms": {
+    "n": 60,
+    "syntax_valid": 0.6,
+    "exec_pass": 0.55,
+    "semantics_given_syntax": 0.9166666666666666,
+    "errors": {
+      "parse_fail": 24,
+      "wrong_op_set": 3
+    }
+  },
+  "atom_accuracy": {
+    "map_double": 0.75,
+    "map_add_k": 0.5,
+    "map_sub_k": 0.25,
+    "map_negate": 0.75,
+    "filter_gt_k": 0.375,
+    "filter_lt_k": 0.625,
+    "filter_even": 0.875,
+    "filter_odd": 0.0
+  },
+  "atom_mastery": {
+    "map_double": true,
+    "map_add_k": true,
+    "map_sub_k": true,
+    "map_negate": true,
+    "filter_gt_k": true,
+    "filter_lt_k": true,
+    "filter_even": true,
+    "filter_odd": false
+  },
+  "mean_copy_distance": 0.34620960465116807,
+  "runtime_s": 1520.4
+}

@@ -22,6 +22,8 @@ for m, md in MODELS.items():  # grouped per model: one load each
     # Gate B: atom calibration 2/4/8-shot x 3 dialects (atoms_eval as the part)
     for s in (2, 4, 8):
         for d in ("pythonic", "neutral", "renamed"):
+            if d == "renamed" and s != 8:
+                continue  # cost trim: renamed shot-curve only at 8-shot
             jobs.append({**base, "suite": f"{REPO}/data/iid_s0", "part": "atoms_eval",
                          "dialect": d, "shots": s, "policy": "atoms_only",
                          "limit": 160, "no_atoms": True,
@@ -30,17 +32,18 @@ for m, md in MODELS.items():  # grouped per model: one load each
     for sp in SPLITS:
         jobs.append({**base, "suite": f"{REPO}/data/{sp}_s0", "part": "test_ood",
                      "dialect": "pythonic", "shots": 8, "policy": "mixed",
-                     "limit": 300, "atoms_limit": 100,
+                     "limit": 300, "atoms_limit": 60,
                      "out": f"{RES}/{m}_{sp}_ood_py_8shot"})
-        jobs.append({**base, "suite": f"{REPO}/data/{sp}_s0", "part": "test_id",
-                     "dialect": "pythonic", "shots": 8, "policy": "mixed",
-                     "limit": 150, "no_atoms": True,
-                     "out": f"{RES}/{m}_{sp}_id_py_8shot"})
+        if sp in ("cdc", "len"):  # cost trim: per-split ID controls only for headliners
+            jobs.append({**base, "suite": f"{REPO}/data/{sp}_s0", "part": "test_id",
+                         "dialect": "pythonic", "shots": 8, "policy": "mixed",
+                         "limit": 150, "no_atoms": True,
+                         "out": f"{RES}/{m}_{sp}_id_py_8shot"})
     # Dialect arms on CDC (surface-form hypothesis)
     for d in ("neutral", "renamed"):
         jobs.append({**base, "suite": f"{REPO}/data/cdc_s0", "part": "test_ood",
                      "dialect": d, "shots": 8, "policy": "mixed",
-                     "limit": 300, "atoms_limit": 100,
+                     "limit": 300, "atoms_limit": 60,
                      "out": f"{RES}/{m}_cdc_ood_{d}_8shot"})
 
 out = pathlib.Path(REPO) / "remote" / "d2_jobs.json"

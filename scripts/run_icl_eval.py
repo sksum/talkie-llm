@@ -69,7 +69,7 @@ def read_jsonl(p):
 
 
 def cut_generation(text: str) -> str:
-    for stop in ("\nInstruction:", "\n\n"):
+    for stop in ("<|endoftext|>", "\nInstruction:", "\n\n"):
         i = text.find(stop)
         if i >= 0:
             text = text[:i]
@@ -88,7 +88,7 @@ def generate_batch(model, enc, prompts, max_new_tokens, temperature, device):
         attn[i, maxlen - len(t):] = 1
     input_ids, attn = input_ids.to(device), attn.to(device)
     kw = dict(max_new_tokens=max_new_tokens, do_sample=temperature > 0,
-              pad_token_id=pad, use_cache=True)
+              pad_token_id=pad, eos_token_id=65535, use_cache=True)
     if temperature > 0:
         kw["temperature"] = temperature
         kw["top_p"] = 0.95

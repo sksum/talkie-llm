@@ -69,7 +69,7 @@ if [[ "$STEP" == "all" || "$STEP" == "sft" ]]; then
   log "D2-SFT: budget-500 QLoRA per model x split, then eval"
   for M in 1930 web; do
     MD=$CK/talkie-$M-hf; VO=$MD/vocab.txt
-    for SP in cdc sco len cno aof; do
+    for SP in cdc len cno; do  # cost trim: SFT on 3 informative splits; sco/aof SFT on Greene later
       AD=$RES/sft_${M}_${SP}_b500_s0
       if [ ! -f $AD/adapter_config.json ]; then
         python scripts/run_sft.py --model-dir $MD --vocab $VO --suite data/${SP}_s0 \

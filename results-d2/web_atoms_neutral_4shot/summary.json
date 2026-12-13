@@ -1,0 +1,36 @@
+{
+  "config": {
+    "adapter": null,
+    "dialect": "neutral",
+    "shots": 4,
+    "policy": "atoms_only",
+    "limit": 160,
+    "atoms_limit": 100,
+    "no_atoms": true,
+    "sft_format": false,
+    "batch_size": 48,
+    "max_new_tokens": 72,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/root/ckpts/talkie-web-hf/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "atoms_eval",
+    "model_dir": "/root/ckpts/talkie-web-hf",
+    "suite": "/root/talkie-compgen/data/iid_s0",
+    "out": "/root/talkie-compgen/results/web_atoms_neutral_4shot"
+  },
+  "part": {
+    "n": 136,
+    "syntax_valid": 0.0,
+    "exec_pass": 0.0,
+    "semantics_given_syntax": 0.0,
+    "errors": {
+      "parse_fail": 136
+    }
+  },
+  "atoms": null,
+  "atom_accuracy": null,
+  "atom_mastery": null,
+  "mean_copy_distance": 0.28191227685712983,
+  "runtime_s": 286.4
+}

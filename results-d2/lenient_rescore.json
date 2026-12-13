@@ -1,0 +1,205 @@
+[
+ {
+  "cell": "1930_aof_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 215,
+  "strict": 0.0326,
+  "lenient": 0.0372
+ },
+ {
+  "cell": "1930_atoms_pythonic_2shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.0368,
+  "lenient": 0.0588
+ },
+ {
+  "cell": "1930_atoms_pythonic_4shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.3456,
+  "lenient": 0.3603
+ },
+ {
+  "cell": "1930_atoms_pythonic_8shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.2868,
+  "lenient": 0.3088
+ },
+ {
+  "cell": "1930_atoms_renamed_2shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.2868,
+  "lenient": 0.3529
+ },
+ {
+  "cell": "1930_atoms_renamed_4shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.2721,
+  "lenient": 0.3015
+ },
+ {
+  "cell": "1930_atoms_renamed_8shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.2868,
+  "lenient": 0.2868
+ },
+ {
+  "cell": "1930_cdc_id_py_8shot",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.1133,
+  "lenient": 0.1333
+ },
+ {
+  "cell": "1930_cdc_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.0233,
+  "lenient": 0.0333
+ },
+ {
+  "cell": "1930_cdc_ood_renamed_8shot",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.01,
+  "lenient": 0.0133
+ },
+ {
+  "cell": "1930_cno_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 115,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "1930_len_id_py_8shot",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.0867,
+  "lenient": 0.1067
+ },
+ {
+  "cell": "1930_len_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "1930_sco_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 69,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "1930_zeroshot_pythonic",
+  "part": "test_id",
+  "n_main": 100,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "eval_sft_1930_cdc_test_id",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "web_aof_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 215,
+  "strict": 0.0326,
+  "lenient": 0.0326
+ },
+ {
+  "cell": "web_atoms_pythonic_2shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.0588,
+  "lenient": 0.0588
+ },
+ {
+  "cell": "web_atoms_pythonic_4shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.2206,
+  "lenient": 0.25
+ },
+ {
+  "cell": "web_atoms_pythonic_8shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.2206,
+  "lenient": 0.2426
+ },
+ {
+  "cell": "web_atoms_renamed_8shot",
+  "part": "atoms_eval",
+  "n_main": 136,
+  "strict": 0.0662,
+  "lenient": 0.0809
+ },
+ {
+  "cell": "web_cdc_id_py_8shot",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.0333,
+  "lenient": 0.04
+ },
+ {
+  "cell": "web_cdc_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.02,
+  "lenient": 0.02
+ },
+ {
+  "cell": "web_cdc_ood_renamed_8shot",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "web_cno_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 115,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "web_len_id_py_8shot",
+  "part": "test_id",
+  "n_main": 150,
+  "strict": 0.04,
+  "lenient": 0.04
+ },
+ {
+  "cell": "web_len_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 300,
+  "strict": 0.0,
+  "lenient": 0.0
+ },
+ {
+  "cell": "web_sco_ood_py_8shot",
+  "part": "test_ood",
+  "n_main": 69,
+  "strict": 0.0145,
+  "lenient": 0.0145
+ },
+ {
+  "cell": "web_zeroshot_pythonic",
+  "part": "test_id",
+  "n_main": 100,
+  "strict": 0.0,
+  "lenient": 0.0
+ }
+]

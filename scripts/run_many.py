@@ -25,7 +25,7 @@ from listlang.metrics import aggregate, atom_mastery, atom_accuracy  # noqa: E40
 
 DEFAULTS = dict(adapter=None, dialect="pythonic", shots=8, policy="mixed",
                 limit=300, atoms_limit=100, no_atoms=False, sft_format=False,
-                batch_size=24, max_new_tokens=96, temperature=0.0, seed=0,
+                batch_size=48, max_new_tokens=72, temperature=0.0, seed=0,
                 vocab=None, hf_tokenizer=None, part="test_ood")
 
 

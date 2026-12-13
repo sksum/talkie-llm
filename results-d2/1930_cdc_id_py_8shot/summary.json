@@ -1,0 +1,37 @@
+{
+  "config": {
+    "adapter": null,
+    "dialect": "pythonic",
+    "shots": 8,
+    "policy": "mixed",
+    "limit": 150,
+    "atoms_limit": 100,
+    "no_atoms": true,
+    "sft_format": false,
+    "batch_size": 48,
+    "max_new_tokens": 72,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/root/ckpts/talkie-1930-hf/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_id",
+    "model_dir": "/root/ckpts/talkie-1930-hf",
+    "suite": "/root/talkie-compgen/data/cdc_s0",
+    "out": "/root/talkie-compgen/results/1930_cdc_id_py_8shot"
+  },
+  "part": {
+    "n": 150,
+    "syntax_valid": 0.5666666666666667,
+    "exec_pass": 0.11333333333333333,
+    "semantics_given_syntax": 0.2,
+    "errors": {
+      "wrong_op_set": 68,
+      "parse_fail": 65
+    }
+  },
+  "atoms": null,
+  "atom_accuracy": null,
+  "atom_mastery": null,
+  "mean_copy_distance": 0.08231664453861251,
+  "runtime_s": 761.4
+}

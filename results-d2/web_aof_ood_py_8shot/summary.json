@@ -1,0 +1,66 @@
+{
+  "config": {
+    "adapter": null,
+    "dialect": "pythonic",
+    "shots": 8,
+    "policy": "mixed",
+    "limit": 300,
+    "atoms_limit": 60,
+    "no_atoms": false,
+    "sft_format": false,
+    "batch_size": 48,
+    "max_new_tokens": 72,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/root/ckpts/talkie-web-hf/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_ood",
+    "model_dir": "/root/ckpts/talkie-web-hf",
+    "suite": "/root/talkie-compgen/data/aof_s0",
+    "out": "/root/talkie-compgen/results/web_aof_ood_py_8shot"
+  },
+  "part": {
+    "n": 215,
+    "syntax_valid": 0.3953488372093023,
+    "exec_pass": 0.03255813953488372,
+    "semantics_given_syntax": 0.08235294117647059,
+    "errors": {
+      "parse_fail": 130,
+      "wrong_op_set": 77,
+      "right_ops_wrong_order": 1
+    },
+    "n_atoms_mastered": 0
+  },
+  "atoms": {
+    "n": 60,
+    "syntax_valid": 0.4666666666666667,
+    "exec_pass": 0.31666666666666665,
+    "semantics_given_syntax": 0.6785714285714286,
+    "errors": {
+      "parse_fail": 32,
+      "wrong_op_set": 9
+    }
+  },
+  "atom_accuracy": {
+    "map_double": 0.5,
+    "map_add_k": 0.875,
+    "map_sub_k": 0.25,
+    "map_negate": 0.0,
+    "filter_gt_k": 0.5,
+    "filter_lt_k": 0.0,
+    "filter_even": 0.25,
+    "filter_odd": 0.0
+  },
+  "atom_mastery": {
+    "map_double": true,
+    "map_add_k": true,
+    "map_sub_k": true,
+    "map_negate": false,
+    "filter_gt_k": true,
+    "filter_lt_k": false,
+    "filter_even": true,
+    "filter_odd": false
+  },
+  "mean_copy_distance": 0.36562202068617217,
+  "runtime_s": 1444.3
+}
