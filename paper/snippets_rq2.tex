@@ -1,0 +1,124 @@
+% RQ2 snippets for the shared course-report skeleton (plain-voice version).
+% Block 1 -> \paragraph{RQ2: Compositional Generalization.} in Methodology.
+% Block 2 -> \subsection{RQ2: Compositional Generalization} in Results.
+% Numbers are final archived D2 results (see RESULTS.md); strict scorer
+% primary, lenient shifts <= 3 points per cell.
+
+% ---------------- Block 1: Methodology paragraph ----------------
+\paragraph{RQ2: Compositional Generalization.}
+For RQ2 we want to know whether a model that has learned the individual
+operations can also run new combinations of them, or whether it mostly
+copies the templates it has seen. We test this on the five splits from
+Section~\ref{sec:method}, in two ways. First with in-context learning: we
+put 8 worked examples from the split's training pool in the prompt (a mix
+of single-operation examples covering the operations of the test item,
+plus some training compositions) and decode greedily. Second with
+fine-tuning: we train QLoRA adapters (rank 16, 4 epochs, loss only on the
+program tokens) on 500 examples from the training pool, then evaluate with
+no in-context examples. In both settings we track execution pass@1, syntax
+validity (does the output parse at all), and semantic correctness given
+valid syntax. We also compute two extra numbers. The compositionality gap
+\cite{press2023measuring} is the failure rate on compositions where the
+same model had solved every individual operation under the same prompting.
+This corrects for the two models having different single-operation
+accuracy. Copy distance is the normalized token edit distance from a
+generation to the nearest example in the prompt or training pool, so 0
+means the model copied an example verbatim. Finally, we re-score all
+outputs with a lenient scorer that executes whatever Python the model
+wrote in a sandbox, to check that our strict output format is not the
+reason a model fails.
+
+% ---------------- Block 2: Results subsection ----------------
+% \subsection{RQ2: Compositional Generalization}
+Before comparing the models, we check for contamination. With no examples
+in the prompt, both models score exactly 0.000 on our benchmark (every
+output fails to parse). So neither model has seen this language before,
+and everything below was learned from our examples.
+
+\paragraph{Results (in-context learning).}
+Table~\ref{tab:rq2-icl} shows the 8-shot results. Both models learn the
+single operations reasonably well (0.287 for talkie-1930, 0.221 for
+talkie-web; the difference is within noise). On unseen combinations both
+models fail almost completely: 0.023 vs 0.020 on cdc, and 0.000 for both
+on len and cno. The compositionality gap makes this concrete: even on
+items where the model had just solved every individual operation, it still
+fails 93.5\% (talkie-1930) and 97.2\% (talkie-web) of the combinations.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{8-shot ICL} & \textbf{talkie-1930} & \textbf{talkie-web} \\
+\midrule
+atoms ($n{=}136$)        & 0.287 & 0.221 \\
+cdc OOD ($n{=}300$)      & 0.023 & 0.020 \\
+sco OOD ($n{=}69$)       & 0.000 & 0.014 \\
+len OOD ($n{=}300$)      & 0.000 & 0.000 \\
+cno OOD ($n{=}115$)      & 0.000 & 0.000 \\
+aof OOD ($n{=}215$)      & 0.033 & 0.033 \\
+\midrule
+cdc ID control ($n{=}150$) & 0.113 & 0.033 \\
+Compositionality gap (cdc) & 0.935 & 0.972 \\
+Copy distance (cdc)        & 0.09  & --    \\
+\bottomrule
+\end{tabular}
+\caption{RQ2 with in-context learning: execution pass@1 on held-out
+compositions (pythonic dialect, greedy decoding).}
+\label{tab:rq2-icl}
+\end{table}
+
+\paragraph{Analysis.}
+The surprising part is that the web model does no better than the 1930
+model here, even though it has read enormous amounts of Python. Knowing
+code does not help it combine operations from examples alone. The copy
+distance of 0.09 tells us what talkie-1930 is actually doing: its outputs
+are small edits of the examples in the prompt rather than new programs.
+Its errors split roughly evenly between programs that do not parse
+(144/300) and well-formed programs built from the wrong operations
+(149/300). Even on the ID control, where the combinations were seen in
+training, both models stay low, so combining operations is hard for them
+in general, not just on new pairs. We also checked that this is not an
+artifact of our strict parser: the lenient scorer moves every number by at
+most 3 points (web cdc stays at 0.020). Surface-form effects on these same
+splits are covered under RQ3 (Section~\ref{sec:rq3}).
+
+\paragraph{Results (fine-tuning).}
+Fine-tuning on 500 examples changes the picture completely
+(Table~\ref{tab:rq2-sft}). Both models now handle many unseen
+combinations, so the failure above comes from the learning mode, not the
+models themselves. The web model is much better where the test recombines
+familiar structure: 0.730 vs 0.300 on cdc and 0.743 vs 0.307 on len. But
+on cno, where a newly learned operation has to be used inside
+combinations, the order flips: 0.426 for talkie-1930 vs 0.174 for
+talkie-web ($p < 0.001$, two-proportion test).
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{SFT-500, ID / OOD} & \textbf{talkie-1930} & \textbf{talkie-web} \\
+\midrule
+cdc & 0.880 / 0.300 & 0.967 / \textbf{0.730} \\
+len & 0.927 / 0.307 & 0.960 / \textbf{0.743} \\
+cno & 0.760 / \textbf{0.426} & 0.987 / 0.174 \\
+\bottomrule
+\end{tabular}
+\caption{RQ2 with fine-tuning (QLoRA, 500 examples, pythonic dialect).
+Each cell shows pass@1 on in-distribution / held-out compositions. One
+seed per cell; the web-cno run was repeated with a second seed after an
+anomalous first evaluation. The sco and aof fine-tunes have not been run
+yet.}
+\label{tab:rq2-sft}
+\end{table}
+
+\paragraph{Analysis.}
+We read the cno flip as the pretraining prior getting in the way. The web
+model is nearly perfect in distribution (0.987), so it has clearly learned
+the training patterns, but it keeps falling back on familiar compositions
+instead of using the operation it only saw in isolation. The 1930 model
+has no such habits and treats all operations the same. One more pattern
+holds everywhere: syntax comes before semantics. After fine-tuning,
+talkie-1930's len-OOD programs parse 81\% of the time but only pass 31\%
+of the time (for the web model: 96\% vs 74\%). The models learn the shape
+of the language before they learn what it means. We come back to this in
+the error analysis (Section~\ref{sec:results}).
