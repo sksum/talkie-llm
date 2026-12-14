@@ -1,0 +1,47 @@
+{
+  "model_dir": "/root/ckpts/talkie-web-hf",
+  "vocab": "/root/ckpts/talkie-web-hf/vocab.txt",
+  "data": "/root/talkie-compgen/data",
+  "dtype": "float32",
+  "shots": 8,
+  "policy": "mixed",
+  "seed": 0,
+  "mode": "features",
+  "cells": [
+    [
+      "cdc_s0",
+      "test_id",
+      150,
+      0
+    ],
+    [
+      "cdc_s0",
+      "test_ood",
+      300,
+      1
+    ],
+    [
+      "len_s0",
+      "test_id",
+      150,
+      0
+    ],
+    [
+      "len_s0",
+      "test_ood",
+      300,
+      1
+    ],
+    [
+      "iid_s0",
+      "atoms_eval",
+      160,
+      0
+    ]
+  ],
+  "max_new_tokens": 72,
+  "device": "cuda:0",
+  "out": "results/probes_web",
+  "n": 1036,
+  "runtime_s": 823.2
+}

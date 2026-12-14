@@ -7,3 +7,4 @@ results-d2/**/adapter_model.safetensors
 results-d2/**/optimizer.pt
 results-d2/**/checkpoint-*/
 *.tgz
+results-probes/**/features.npz

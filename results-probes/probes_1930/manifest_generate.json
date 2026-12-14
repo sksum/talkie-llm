@@ -1,0 +1,29 @@
+{
+  "model_dir": "/root/ckpts/talkie-1930-hf",
+  "vocab": "/root/ckpts/talkie-1930-hf/vocab.txt",
+  "data": "/root/talkie-compgen/data",
+  "dtype": "bfloat16",
+  "shots": 8,
+  "policy": "mixed",
+  "seed": 0,
+  "mode": "generate",
+  "cells": [
+    [
+      "cdc_s0",
+      "test_id",
+      150,
+      0
+    ],
+    [
+      "cdc_s0",
+      "test_ood",
+      300,
+      1
+    ]
+  ],
+  "max_new_tokens": 72,
+  "device": "cuda:0",
+  "out": "results/probes_1930",
+  "n": 450,
+  "runtime_s": 2493.9
+}

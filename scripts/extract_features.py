@@ -69,6 +69,17 @@ def main():
         args.model_dir, torch_dtype=dt, trust_remote_code=True).to(args.device).eval()
 
     cells = [c for c in CELLS if args.cells is None or args.cells in c[0]]
+    feats = {}
+    if args.mode == "features":
+        # Forward hooks: tap 0 = embedding output, tap k = output of block k.
+        def tap(idx):
+            def fn(_m, _i, out):
+                feats[idx] = (out[0] if isinstance(out, tuple) else out).detach()
+            return fn
+        inner = model.model
+        inner.embed.register_forward_hook(tap(0))
+        for li in LAYERS[1:]:
+            inner.blocks[li - 1].register_forward_hook(tap(li))
     X_last, X_mean, rows = [], [], []
     t0 = time.time()
     for suite, part, limit, ood in cells:
@@ -90,9 +101,9 @@ def main():
                 tail = f"Instruction: {it['nl']}\nProgram:\n"
                 span = len(enc.encode(tail))
                 with torch.no_grad():
-                    out = model(input_ids=t, output_hidden_states=True)
-                hs = out.hidden_states  # tuple(L+1) of (1, S, H)
-                taps = [hs[l][0] for l in LAYERS]
+                    model(input_ids=t)  # hooks fill `feats` (ISSUES.md #13:
+                # talkie's custom forward ignores output_hidden_states)
+                taps = [feats[l][0] for l in LAYERS]
                 X_last.append(torch.stack([h[-1] for h in taps]).to(torch.float16).cpu().numpy())
                 X_mean.append(torch.stack([h[-span:].mean(0) for h in taps]).to(torch.float16).cpu().numpy())
             else:
