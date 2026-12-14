@@ -51,8 +51,12 @@ def main():
     ap.add_argument("--shots", type=int, default=8)
     ap.add_argument("--policy", default="mixed")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--generate", action="store_true",
-                    help="also greedy-generate (bs=1) and score, for P4 + padding A/B")
+    ap.add_argument("--mode", default="features", choices=["features", "generate"],
+                    help="features: fp32 hidden states, no generation. "
+                         "generate: bs=1 greedy regen+score (use bf16 to match D2 "
+                         "conditions; no-KV-cache model makes this the slow phase)")
+    ap.add_argument("--cells", default=None,
+                    help="substring filter on suite name (e.g. cdc) for generate mode")
     ap.add_argument("--max-new-tokens", type=int, default=72)
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--out", required=True)
@@ -64,9 +68,10 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(
         args.model_dir, torch_dtype=dt, trust_remote_code=True).to(args.device).eval()
 
+    cells = [c for c in CELLS if args.cells is None or args.cells in c[0]]
     X_last, X_mean, rows = [], [], []
     t0 = time.time()
-    for suite, part, limit, ood in CELLS:
+    for suite, part, limit, ood in cells:
         sdir = pathlib.Path(args.data) / suite
         train = read_jsonl(sdir / "train.jsonl")
         items = read_jsonl(sdir / f"{part}.jsonl")[:limit]
@@ -76,21 +81,21 @@ def main():
                 if args.shots > 0 else []
             prompt = build_prompt(it, demos, "pythonic")
             ids = enc.encode(prompt)
-            # instruction span = this item's block at the prompt tail
-            tail = f"Instruction: {it['nl']}\nProgram:\n"
-            span = len(enc.encode(tail))
             t = torch.tensor([ids], device=args.device)
-            with torch.no_grad():
-                out = model(input_ids=t, output_hidden_states=True)
-            hs = out.hidden_states  # tuple(L+1) of (1, S, H)
-            taps = [hs[l][0] for l in LAYERS]
-            X_last.append(torch.stack([h[-1] for h in taps]).to(torch.float16).cpu().numpy())
-            X_mean.append(torch.stack([h[-span:].mean(0) for h in taps]).to(torch.float16).cpu().numpy())
             row = dict(item_id=it["item_id"], cell=f"{suite}/{part}", ood=ood,
                        ops=[o["name"] for o in it["ops"]],
                        families=list(it["concepts"]), first_family=it["concepts"][0],
                        depth=it["depth"], nl=it["nl"])
-            if args.generate:
+            if args.mode == "features":
+                tail = f"Instruction: {it['nl']}\nProgram:\n"
+                span = len(enc.encode(tail))
+                with torch.no_grad():
+                    out = model(input_ids=t, output_hidden_states=True)
+                hs = out.hidden_states  # tuple(L+1) of (1, S, H)
+                taps = [hs[l][0] for l in LAYERS]
+                X_last.append(torch.stack([h[-1] for h in taps]).to(torch.float16).cpu().numpy())
+                X_mean.append(torch.stack([h[-span:].mean(0) for h in taps]).to(torch.float16).cpu().numpy())
+            else:
                 with torch.no_grad():
                     g = model.generate(t, max_new_tokens=args.max_new_tokens,
                                        do_sample=False, pad_token_id=0,
@@ -107,22 +112,23 @@ def main():
 
     outd = pathlib.Path(args.out)
     outd.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(outd / "features.npz",
-                        X_last=np.stack(X_last), X_mean=np.stack(X_mean),
-                        layers=np.array(LAYERS))
-    with open(outd / "labels.json", "w") as f:
-        json.dump(rows, f)
-    with open(outd / "manifest.json", "w") as f:
-        json.dump({**vars(args), "n": len(rows), "cells": CELLS,
-                   "runtime_s": round(time.time() - t0, 1)}, f, indent=2)
-    if args.generate:
-        n = sum(1 for r in rows if "exec_pass" in r)
-        for suite, part, limit, ood in CELLS:
+    if args.mode == "features":
+        np.savez_compressed(outd / "features.npz",
+                            X_last=np.stack(X_last), X_mean=np.stack(X_mean),
+                            layers=np.array(LAYERS))
+        with open(outd / "labels.json", "w") as f:
+            json.dump(rows, f)
+    else:
+        with open(outd / "bs1_generations.json", "w") as f:
+            json.dump(rows, f)
+        for suite, part, limit, ood in cells:
             cell = f"{suite}/{part}"
             sub = [r for r in rows if r["cell"] == cell and "exec_pass" in r]
             if sub:
                 print(f"bs1 pass@1 {cell}: {sum(r['exec_pass'] for r in sub)/len(sub):.3f} (n={len(sub)})")
-        print(f"generated+scored {n} items at bs=1 (padding-free A/B reference)")
+    with open(outd / f"manifest_{args.mode}.json", "w") as f:
+        json.dump({**vars(args), "n": len(rows), "cells": cells,
+                   "runtime_s": round(time.time() - t0, 1)}, f, indent=2)
     print("saved", outd)
 
 

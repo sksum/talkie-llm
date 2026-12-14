@@ -79,6 +79,13 @@ def main():
     z = np.load(d / "features.npz")
     X_all, layers = z[args.rep].astype(np.float32), z["layers"].tolist()
     rows = json.load(open(d / "labels.json"))
+    gen_file = d / "bs1_generations.json"
+    if gen_file.exists():  # merge P4 outcome labels from the generate phase
+        by_id = {r["item_id"]: r for r in json.load(open(gen_file)) if "exec_pass" in r}
+        for r in rows:
+            g = by_id.get(r["item_id"])
+            if g:
+                r["exec_pass"] = g["exec_pass"]
     N, L, H = X_all.shape
     assert N == len(rows)
     nl = [r["nl"] for r in rows]
