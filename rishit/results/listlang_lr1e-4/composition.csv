@@ -1,0 +1,13 @@
+model,task,dialect,k,mode,sft,seed,split,ops_mastered,n_kept,n_total,pass,low,high,if_independent
+talkie-1930,program,python,0,none,200,0,ll_len_id,17,123,145,1.000,1.000,1.000,1.000
+talkie-1930,program,python,0,none,200,0,ll_len_ood,17,217,296,0.871,0.825,0.912,1.000
+talkie-1930,program,python,0,none,200,1,ll_len_id,17,123,145,1.000,1.000,1.000,1.000
+talkie-1930,program,python,0,none,200,1,ll_len_ood,17,217,296,0.889,0.849,0.930,1.000
+talkie-1930,program,python,0,none,200,2,ll_len_id,17,123,145,1.000,1.000,1.000,1.000
+talkie-1930,program,python,0,none,200,2,ll_len_ood,17,217,296,0.959,0.924,0.986,1.000
+talkie-web,program,python,0,none,200,0,ll_len_id,17,123,145,1.000,1.000,1.000,1.000
+talkie-web,program,python,0,none,200,0,ll_len_ood,17,217,296,0.742,0.683,0.798,1.000
+talkie-web,program,python,0,none,200,1,ll_len_id,17,123,145,1.000,1.000,1.000,1.000
+talkie-web,program,python,0,none,200,1,ll_len_ood,17,217,296,0.871,0.823,0.919,1.000
+talkie-web,program,python,0,none,200,2,ll_len_id,17,123,145,1.000,1.000,1.000,1.000
+talkie-web,program,python,0,none,200,2,ll_len_ood,17,217,296,0.512,0.448,0.584,1.000

@@ -1,0 +1,25 @@
+model,condition,threshold_%,seeds,ops_mastered_of_13,eligible_composites_of_350,actual_%,independence_baseline_%,extra_gap_pp
+talkie-1930,prompt k=8,60,3,6.333,70.667,49.3,64.6,15.3
+talkie-1930,prompt k=8,80,3,4.667,34.000,49.1,76.0,26.9
+talkie-1930,prompt k=8,100,3,2.000,1.667,16.7,100.0,83.3
+talkie-1930,fine-tuned N=8,60,3,8.667,130.000,46.1,93.5,47.4
+talkie-1930,fine-tuned N=8,80,3,8.333,113.333,48.7,98.4,49.6
+talkie-1930,fine-tuned N=8,100,3,8.000,106.000,49.4,100.0,50.6
+talkie-1930,fine-tuned N=50,60,3,13.000,350.000,92.5,100.0,7.5
+talkie-1930,fine-tuned N=50,80,3,13.000,350.000,92.5,100.0,7.5
+talkie-1930,fine-tuned N=50,100,3,13.000,350.000,92.5,100.0,7.5
+talkie-1930,fine-tuned N=500,60,3,13.000,350.000,90.1,100.0,9.9
+talkie-1930,fine-tuned N=500,80,3,13.000,350.000,90.1,100.0,9.9
+talkie-1930,fine-tuned N=500,100,3,13.000,350.000,90.1,100.0,9.9
+talkie-web,prompt k=8,60,3,1.667,2.000,0.0,42.0,42.0
+talkie-web,prompt k=8,80,3,0.667,0.000,,,
+talkie-web,prompt k=8,100,3,0.000,0.000,,,
+talkie-web,fine-tuned N=8,60,3,7.667,92.667,56.9,100.0,43.1
+talkie-web,fine-tuned N=8,80,3,7.667,92.667,56.9,100.0,43.1
+talkie-web,fine-tuned N=8,100,3,7.667,92.667,56.9,100.0,43.1
+talkie-web,fine-tuned N=50,60,3,13.000,350.000,91.0,100.0,9.0
+talkie-web,fine-tuned N=50,80,3,13.000,350.000,91.0,100.0,9.0
+talkie-web,fine-tuned N=50,100,3,13.000,350.000,91.0,100.0,9.0
+talkie-web,fine-tuned N=500,60,3,13.000,350.000,88.1,100.0,11.9
+talkie-web,fine-tuned N=500,80,3,13.000,350.000,88.1,100.0,11.9
+talkie-web,fine-tuned N=500,100,3,13.000,350.000,88.1,100.0,11.9

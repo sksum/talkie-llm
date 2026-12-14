@@ -1,0 +1,8 @@
+torch>=2.4
+numpy
+tiktoken
+huggingface_hub
+transformers>=4.56   # for "hf:" models (the modern reference model)
+accelerate
+pytest
+matplotlib

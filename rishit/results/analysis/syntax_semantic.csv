@@ -1,0 +1,21 @@
+model,condition,seeds,syntax_valid_%,syntax_sd,correct_given_valid_%,correct_given_valid_sd,accuracy_%,accuracy_sd
+talkie-1930,zero-shot,1,0.0,,,,0.0,
+talkie-1930,prompt k=2,3,83.0,1.8,27.2,2.2,22.6,1.4
+talkie-1930,prompt k=4,3,88.3,1.1,25.6,1.1,22.6,0.8
+talkie-1930,prompt k=8,3,87.6,0.4,28.7,1.3,25.1,1.1
+talkie-1930,fine-tuned N=2,3,80.7,5.7,5.5,1.3,4.4,0.7
+talkie-1930,fine-tuned N=4,3,69.1,6.1,17.2,1.8,11.8,0.5
+talkie-1930,fine-tuned N=8,3,78.8,2.9,43.7,3.4,34.4,1.8
+talkie-1930,fine-tuned N=50,3,99.2,1.2,94.4,4.4,93.7,5.4
+talkie-1930,fine-tuned N=200,3,99.9,0.1,85.7,9.0,85.6,9.1
+talkie-1930,fine-tuned N=500,3,99.8,0.4,91.9,7.8,91.6,7.7
+talkie-web,zero-shot,1,0.2,,0.0,,0.0,
+talkie-web,prompt k=2,3,89.2,2.4,8.2,1.4,7.3,1.0
+talkie-web,prompt k=4,3,91.3,0.9,4.4,0.8,4.0,0.7
+talkie-web,prompt k=8,3,94.3,0.5,20.9,2.4,19.8,2.3
+talkie-web,fine-tuned N=2,3,86.6,3.8,6.3,0.9,5.5,0.9
+talkie-web,fine-tuned N=4,3,81.0,6.5,12.2,1.9,9.8,1.2
+talkie-web,fine-tuned N=8,3,84.6,6.0,34.8,2.8,29.3,1.0
+talkie-web,fine-tuned N=50,3,97.8,2.8,94.4,3.7,92.4,5.2
+talkie-web,fine-tuned N=200,3,100.0,0.0,94.7,3.0,94.7,3.0
+talkie-web,fine-tuned N=500,3,100.0,0.0,90.0,8.8,90.0,8.8

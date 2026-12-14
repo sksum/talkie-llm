@@ -1,0 +1,7 @@
+model,task,dialect,k,mode,sft,seed,split,agg_count,agg_first,agg_last,agg_max,agg_min,agg_sum,filter_even,filter_gt_k,filter_lt_k,filter_odd,map_add_k,map_double,map_negate,map_sub_k,reverse,sort_asc,sort_desc
+talkie-1930,program,python,0,none,200,0,ll_len_atoms,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000
+talkie-1930,program,python,0,none,200,1,ll_len_atoms,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000
+talkie-1930,program,python,0,none,200,2,ll_len_atoms,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000
+talkie-web,program,python,0,none,200,0,ll_len_atoms,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000
+talkie-web,program,python,0,none,200,1,ll_len_atoms,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000
+talkie-web,program,python,0,none,200,2,ll_len_atoms,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000,1.000

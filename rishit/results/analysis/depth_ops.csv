@@ -1,0 +1,14 @@
+operation,items_depth3,items_depth4,talkie-1930 N=500 acc_%,talkie-web N=500 acc_%
+add,10,11,73.0,63.5
+count,4,7,69.7,66.7
+drop,16,22,78.9,64.0
+floor,20,29,66.7,53.1
+keep_even,15,19,69.6,48.0
+keep_gt,7,16,69.6,56.5
+keep_lt,19,24,76.7,59.7
+max,6,4,73.3,70.0
+mul,18,20,71.9,64.9
+reverse,10,17,58.0,53.1
+sort,6,5,75.8,72.7
+sum,2,4,77.8,66.7
+take,17,22,67.5,59.8

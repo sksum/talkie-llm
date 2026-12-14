@@ -1,0 +1,13 @@
+comparison,a,b,split,n,a_pass,b_pass,b_minus_a,a_only,b_only,p,p_holm
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),ll_len_atoms,136,1.000,1.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),ll_len_id,145,1.000,1.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),ll_len_ood,296,0.878,0.801,-0.078,38,15,0.00219,0.0219
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),all,577,0.938,0.898,-0.040,38,15,0.00219,0.0219
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),ll_len_atoms,136,1.000,1.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),ll_len_id,145,1.000,1.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),ll_len_ood,296,0.899,0.892,-0.007,24,22,0.883,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),all,577,0.948,0.945,-0.003,24,22,0.883,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),ll_len_atoms,136,1.000,1.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),ll_len_id,145,1.000,1.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),ll_len_ood,296,0.956,0.618,-0.338,106,6,9.76e-25,1.17e-23
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),all,577,0.977,0.804,-0.173,106,6,9.76e-25,1.17e-23
