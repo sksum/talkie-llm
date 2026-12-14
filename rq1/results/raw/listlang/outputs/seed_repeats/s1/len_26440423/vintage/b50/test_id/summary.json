@@ -1,0 +1,37 @@
+{
+  "config": {
+    "adapter": "outputs/seed_repeats/s1/len_26440423/vintage/b50/adapter",
+    "dialect": "pythonic",
+    "shots": 0,
+    "policy": "mixed",
+    "limit": 150,
+    "atoms_limit": 100,
+    "no_atoms": true,
+    "sft_format": true,
+    "batch_size": 24,
+    "max_new_tokens": 96,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_id",
+    "model_dir": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e",
+    "suite": "data/len_s0",
+    "out": "outputs/seed_repeats/s1/len_26440423/vintage/b50/test_id"
+  },
+  "part": {
+    "n": 150,
+    "syntax_valid": 0.6,
+    "exec_pass": 0.4066666666666667,
+    "semantics_given_syntax": 0.6777777777777778,
+    "errors": {
+      "wrong_op_set": 29,
+      "parse_fail": 60
+    }
+  },
+  "atoms": null,
+  "atom_accuracy": null,
+  "atom_mastery": null,
+  "mean_copy_distance": 0.05615620665620665,
+  "runtime_s": 119.9
+}

@@ -1,0 +1,78 @@
+{
+  "config": {
+    "adapter": "outputs/len_26419400/vintage/b50/adapter",
+    "dialect": "pythonic",
+    "shots": 0,
+    "policy": "mixed",
+    "limit": 300,
+    "atoms_limit": 100,
+    "no_atoms": false,
+    "sft_format": true,
+    "batch_size": 24,
+    "max_new_tokens": 96,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_ood",
+    "model_dir": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e",
+    "suite": "data/len_s0",
+    "out": "outputs/len_26419400/vintage/b50/test_ood"
+  },
+  "part": {
+    "n": 300,
+    "syntax_valid": 0.49666666666666665,
+    "exec_pass": 0.25333333333333335,
+    "semantics_given_syntax": 0.5100671140939598,
+    "errors": {
+      "wrong_op_set": 71,
+      "parse_fail": 151,
+      "constant_error": 2
+    },
+    "n_atoms_mastered": 69,
+    "comp_gap": 0.6521739130434783
+  },
+  "atoms": {
+    "n": 100,
+    "syntax_valid": 0.94,
+    "exec_pass": 0.69,
+    "semantics_given_syntax": 0.7340425531914894,
+    "errors": {
+      "parse_fail": 6,
+      "constant_error": 1,
+      "wrong_op_set": 24
+    }
+  },
+  "atom_accuracy": {
+    "map_double": 0.875,
+    "map_add_k": 1.0,
+    "map_sub_k": 1.0,
+    "map_negate": 1.0,
+    "filter_gt_k": 1.0,
+    "filter_lt_k": 0.875,
+    "filter_even": 0.0,
+    "filter_odd": 1.0,
+    "sort_asc": 0.0,
+    "sort_desc": 0.0,
+    "reverse": 1.0,
+    "agg_sum": 0.375,
+    "agg_count": 1.0
+  },
+  "atom_mastery": {
+    "map_double": true,
+    "map_add_k": true,
+    "map_sub_k": true,
+    "map_negate": true,
+    "filter_gt_k": true,
+    "filter_lt_k": true,
+    "filter_even": false,
+    "filter_odd": true,
+    "sort_asc": false,
+    "sort_desc": false,
+    "reverse": true,
+    "agg_sum": true,
+    "agg_count": true
+  },
+  "mean_copy_distance": 0.20790003936281862,
+  "runtime_s": 359.4
+}

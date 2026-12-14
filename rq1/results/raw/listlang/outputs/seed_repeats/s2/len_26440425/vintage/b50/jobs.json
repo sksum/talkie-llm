@@ -1,0 +1,38 @@
+[
+  {
+    "model_dir": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e",
+    "vocab": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e/vocab.txt",
+    "adapter": "outputs/seed_repeats/s2/len_26440425/vintage/b50/adapter",
+    "suite": "data/len_s0",
+    "dialect": "pythonic",
+    "shots": 0,
+    "sft_format": true,
+    "seed": 0,
+    "batch_size": 24,
+    "max_new_tokens": 96,
+    "temperature": 0.0,
+    "part": "test_id",
+    "limit": 150,
+    "no_atoms": true,
+    "atoms_limit": 100,
+    "out": "outputs/seed_repeats/s2/len_26440425/vintage/b50/test_id"
+  },
+  {
+    "model_dir": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e",
+    "vocab": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e/vocab.txt",
+    "adapter": "outputs/seed_repeats/s2/len_26440425/vintage/b50/adapter",
+    "suite": "data/len_s0",
+    "dialect": "pythonic",
+    "shots": 0,
+    "sft_format": true,
+    "seed": 0,
+    "batch_size": 24,
+    "max_new_tokens": 96,
+    "temperature": 0.0,
+    "part": "test_ood",
+    "limit": 300,
+    "no_atoms": false,
+    "atoms_limit": 100,
+    "out": "outputs/seed_repeats/s2/len_26440425/vintage/b50/test_ood"
+  }
+]

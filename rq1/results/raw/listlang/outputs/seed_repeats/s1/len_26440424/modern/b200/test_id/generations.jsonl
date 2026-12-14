@@ -1,0 +1,150 @@
+{"item_id": "len-id-0", "prompt_chars": 101, "gen": "def f(xs):\n    xs = xs[::-1]\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-1", "prompt_chars": 119, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-2", "prompt_chars": 120, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-3", "prompt_chars": 112, "gen": "def f(xs):\n    y = len(xs)\n    y = y - 1\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-4", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [x - 4 for x in xs]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-5", "prompt_chars": 122, "gen": "def f(xs):\n    xs = [x for x in xs if x > 1]\n    xs = [x - 5 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-6", "prompt_chars": 117, "gen": "def f(xs):\n    xs = [x + 3 for x in xs]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-7", "prompt_chars": 132, "gen": "def f(xs):\n    xs = sorted(xs, reverse=True)\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-8", "prompt_chars": 80, "gen": "def f(xs):\n    xs = [x for x in xs if x < 4]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-9", "prompt_chars": 135, "gen": "def f(xs):\n    xs = [x for x in xs if x > 4]\n    xs = sorted(xs)\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-10", "prompt_chars": 105, "gen": "def f(xs):\n    xs = [x - 3 for x in xs]\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-11", "prompt_chars": 101, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    y = xs[-1]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-12", "prompt_chars": 105, "gen": "def f(xs):\n    xs = [x - 4 for x in xs]\n    y = xs[0]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-13", "prompt_chars": 122, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x - 3 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-14", "prompt_chars": 125, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x - 5 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-15", "prompt_chars": 116, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x for x in xs if x < 3]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-16", "prompt_chars": 116, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    y = max(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-17", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [x + 1 for x in xs]\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-18", "prompt_chars": 99, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    y = min(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-19", "prompt_chars": 110, "gen": "def f(xs):\n    y = min(xs)\n    y = y - 7\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-20", "prompt_chars": 114, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x - 4 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-21", "prompt_chars": 78, "gen": "def f(xs):\n    xs = [x for x in xs if x > 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-22", "prompt_chars": 129, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = sorted(xs)\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-23", "prompt_chars": 110, "gen": "def f(xs):\n    y = xs[0]\n    y = y * y\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-24", "prompt_chars": 110, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x for x in xs if x < 1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-25", "prompt_chars": 124, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x for x in xs if x > 4]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-26", "prompt_chars": 128, "gen": "def f(xs):\n    xs = xs[::-1]\n    xs = [x for x in xs if x < 1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-27", "prompt_chars": 128, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x - 3 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-28", "prompt_chars": 104, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x + 4 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-29", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    y = len(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-30", "prompt_chars": 125, "gen": "def f(xs):\n    xs = [x - 1 for x in xs]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-31", "prompt_chars": 119, "gen": "def f(xs):\n    xs = [x for x in xs if x < 5]\n    xs = [x - 4 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-32", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x + 4 for x in xs]\n    y = xs[0]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-33", "prompt_chars": 129, "gen": "def f(xs):\n    xs = sorted(xs, reverse=True)\n    xs = [x for x in xs if x < 2]\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-34", "prompt_chars": 75, "gen": "def f(xs):\n    xs = [x - 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-35", "prompt_chars": 67, "gen": "def f(xs):\n    y = xs[-1]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-36", "prompt_chars": 121, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-37", "prompt_chars": 107, "gen": "def f(xs):\n    y = sum(xs)\n    y = y + 8\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-38", "prompt_chars": 80, "gen": "def f(xs):\n    y = xs[0]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-39", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [x - 5 for x in xs]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-40", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x - 1 for x in xs]\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-41", "prompt_chars": 117, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = xs[::-1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-42", "prompt_chars": 106, "gen": "def f(xs):\n    xs = [x - 3 for x in xs]\n    y = min(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-43", "prompt_chars": 105, "gen": "def f(xs):\n    y = xs[0]\n    y = y + 4\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-44", "prompt_chars": 109, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = [x - 4 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-45", "prompt_chars": 108, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    y = max(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-46", "prompt_chars": 130, "gen": "def f(xs):\n    xs = [x for x in xs if x < 2]\n    xs = sorted(xs)\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-47", "prompt_chars": 102, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-48", "prompt_chars": 108, "gen": "def f(xs):\n    xs = [x - 4 for x in xs]\n    y = max(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-49", "prompt_chars": 125, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-50", "prompt_chars": 71, "gen": "def f(xs):\n    y = min(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-51", "prompt_chars": 100, "gen": "def f(xs):\n    y = xs[-1]\n    y = y + 7\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-52", "prompt_chars": 125, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x for x in xs if x < 1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-53", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x for x in xs if x > 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-54", "prompt_chars": 123, "gen": "def f(xs):\n    xs = [x for x in xs if x < 3]\n    xs = [x for x in xs if x > 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-55", "prompt_chars": 110, "gen": "def f(xs):\n    y = len(xs)\n    y = y + 3\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-56", "prompt_chars": 117, "gen": "def f(xs):\n    xs = [x + 1 for x in xs]\n    y = xs[0]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-57", "prompt_chars": 122, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-58", "prompt_chars": 106, "gen": "def f(xs):\n    xs = [x - 3 for x in xs]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-59", "prompt_chars": 115, "gen": "def f(xs):\n    y = len(xs)\n    y = y - 5\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-60", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x - 2 for x in xs]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-61", "prompt_chars": 118, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x for x in xs if x > 5]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-62", "prompt_chars": 114, "gen": "def f(xs):\n    y = min(xs)\n    y = y * y\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-63", "prompt_chars": 126, "gen": "def f(xs):\n    xs = [x + 4 for x in xs]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-64", "prompt_chars": 109, "gen": "def f(xs):\n    y = xs[-1]\n    y = xs[0]\n    return y", "parsed": false, "exec_pass": false, "error": "parse_fail"}
+{"item_id": "len-id-65", "prompt_chars": 112, "gen": "def f(xs):\n    xs = [x for x in xs if x < 5]\n    y = xs[0]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-66", "prompt_chars": 130, "gen": "def f(xs):\n    y = xs[::-1]\n    y = xs[0]\n    return y", "parsed": false, "exec_pass": false, "error": "parse_fail"}
+{"item_id": "len-id-67", "prompt_chars": 115, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = [x for x in xs if x > 1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-68", "prompt_chars": 80, "gen": "def f(xs):\n    xs = [x for x in xs if x < 5]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-69", "prompt_chars": 102, "gen": "def f(xs):\n    xs = [x + 2 for x in xs]\n    y = min(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-70", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x - 4 for x in xs]\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-71", "prompt_chars": 105, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    y = len(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-72", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x + 1 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-73", "prompt_chars": 97, "gen": "def f(xs):\n    xs = xs[::-1]\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-74", "prompt_chars": 101, "gen": "def f(xs):\n    xs = [x + 3 for x in xs]\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-75", "prompt_chars": 124, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-76", "prompt_chars": 115, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = xs[::-1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-77", "prompt_chars": 111, "gen": "def f(xs):\n    y = xs[-1]\n    y = y + 2\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-78", "prompt_chars": 105, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    y = xs[-1]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-79", "prompt_chars": 114, "gen": "def f(xs):\n    xs = [x for x in xs if x < 0]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-80", "prompt_chars": 131, "gen": "def f(xs):\n    xs = [x for x in xs if x < 5]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-81", "prompt_chars": 133, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = sorted(xs)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-82", "prompt_chars": 99, "gen": "def f(xs):\n    y = sum(xs)\n    y = y * 2\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-83", "prompt_chars": 119, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x + 1 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-84", "prompt_chars": 112, "gen": "def f(xs):\n    y = sum(xs)\n    y = y * y\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-85", "prompt_chars": 108, "gen": "def f(xs):\n    xs = [x for x in xs if x < 4]\n    xs = xs[::-1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-86", "prompt_chars": 112, "gen": "def f(xs):\n    xs = [x + 5 for x in xs]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-87", "prompt_chars": 118, "gen": "def f(xs):\n    y = xs[-1]\n    y = y - 6\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-88", "prompt_chars": 121, "gen": "def f(xs):\n    xs = [x for x in xs if x < 1]\n    y = len(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-89", "prompt_chars": 111, "gen": "def f(xs):\n    y = max(xs)\n    y = y - 9\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-90", "prompt_chars": 132, "gen": "def f(xs):\n    xs = [x for x in xs if x < 5]\n    xs = sorted(xs)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-91", "prompt_chars": 109, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-92", "prompt_chars": 79, "gen": "def f(xs):\n    y = len(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-93", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = [x + 5 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-94", "prompt_chars": 128, "gen": "def f(xs):\n    y = xs[::-1]\n    y = xs[-1]\n    return y", "parsed": false, "exec_pass": false, "error": "parse_fail"}
+{"item_id": "len-id-95", "prompt_chars": 114, "gen": "def f(xs):\n    xs = xs[::-1]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-96", "prompt_chars": 124, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    xs = [x for x in xs if x < 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-97", "prompt_chars": 131, "gen": "def f(xs):\n    xs = [x for x in xs if x < 4]\n    xs = sorted(xs)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-98", "prompt_chars": 119, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": false, "error": "wrong_op_set"}
+{"item_id": "len-id-99", "prompt_chars": 106, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    y = xs[0]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-100", "prompt_chars": 111, "gen": "def f(xs):\n    y = xs[0]\n    y = y * 2\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-101", "prompt_chars": 113, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = [x for x in xs if x < 3]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-102", "prompt_chars": 108, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = [x - 4 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-103", "prompt_chars": 117, "gen": "def f(xs):\n    xs = [x for x in xs if x < 0]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-104", "prompt_chars": 121, "gen": "def f(xs):\n    xs = [x - 4 for x in xs]\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-105", "prompt_chars": 103, "gen": "def f(xs):\n    y = xs[0]\n    y = y - 1\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-106", "prompt_chars": 108, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    y = min(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-107", "prompt_chars": 126, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-108", "prompt_chars": 116, "gen": "def f(xs):\n    xs = [x + 5 for x in xs]\n    xs = [x for x in xs if x < 2]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-109", "prompt_chars": 128, "gen": "def f(xs):\n    xs = [x for x in xs if x < 3]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-110", "prompt_chars": 117, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = sorted(xs, reverse=True)\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-111", "prompt_chars": 108, "gen": "def f(xs):\n    y = min(xs)\n    y = y * 2\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-112", "prompt_chars": 130, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x for x in xs if x < 2]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-113", "prompt_chars": 106, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = [x - 5 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-114", "prompt_chars": 82, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-115", "prompt_chars": 104, "gen": "def f(xs):\n    xs = [x - 2 for x in xs]\n    xs = [x + 3 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-116", "prompt_chars": 78, "gen": "def f(xs):\n    xs = [x for x in xs if x < 3]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-117", "prompt_chars": 115, "gen": "def f(xs):\n    xs = [x for x in xs if x < 4]\n    y = max(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-118", "prompt_chars": 109, "gen": "def f(xs):\n    xs = [x for x in xs if x > 1]\n    y = xs[-1]\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-119", "prompt_chars": 106, "gen": "def f(xs):\n    y = min(xs)\n    y = y - 9\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-120", "prompt_chars": 112, "gen": "def f(xs):\n    xs = [x + 1 for x in xs]\n    xs = [x for x in xs if x < 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-121", "prompt_chars": 99, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-122", "prompt_chars": 109, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = [x - 5 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-123", "prompt_chars": 121, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-124", "prompt_chars": 114, "gen": "def f(xs):\n    xs = [x for x in xs if x > 2]\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-125", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = [x for x in xs if x > 5]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-126", "prompt_chars": 132, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x for x in xs if x < 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-127", "prompt_chars": 114, "gen": "def f(xs):\n    y = xs[-1]\n    y = y - 2\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-128", "prompt_chars": 109, "gen": "def f(xs):\n    xs = [-x for x in xs]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-129", "prompt_chars": 124, "gen": "def f(xs):\n    xs = xs[::-1]\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-130", "prompt_chars": 109, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    xs = [-x for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-131", "prompt_chars": 115, "gen": "def f(xs):\n    xs = [x + 3 for x in xs]\n    xs = [x for x in xs if x < 5]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-132", "prompt_chars": 103, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x - 1 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-133", "prompt_chars": 119, "gen": "def f(xs):\n    xs = sorted(xs, reverse=True)\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-134", "prompt_chars": 117, "gen": "def f(xs):\n    y = len(xs)\n    y = y + 6\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-135", "prompt_chars": 112, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    xs = [x + 1 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-136", "prompt_chars": 110, "gen": "def f(xs):\n    y = max(xs)\n    y = y * 2\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-137", "prompt_chars": 74, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-138", "prompt_chars": 116, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = xs[::-1]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-139", "prompt_chars": 121, "gen": "def f(xs):\n    xs = xs[::-1]\n    xs = [x - 5 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-140", "prompt_chars": 107, "gen": "def f(xs):\n    y = max(xs)\n    y = y + 6\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-141", "prompt_chars": 73, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 == 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-142", "prompt_chars": 128, "gen": "def f(xs):\n    xs = sorted(xs, reverse=True)\n    xs = [x for x in xs if x < 5]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-143", "prompt_chars": 111, "gen": "def f(xs):\n    xs = [x - 3 for x in xs]\n    xs = [x for x in xs if x % 2 != 0]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-144", "prompt_chars": 127, "gen": "def f(xs):\n    xs = sorted(xs)\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-145", "prompt_chars": 106, "gen": "def f(xs):\n    xs = [x - 5 for x in xs]\n    xs = [x * 2 for x in xs]\n    return xs", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-146", "prompt_chars": 114, "gen": "def f(xs):\n    xs = [x for x in xs if x < 0]\n    y = max(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-147", "prompt_chars": 110, "gen": "def f(xs):\n    xs = [x * 2 for x in xs]\n    y = max(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-148", "prompt_chars": 108, "gen": "def f(xs):\n    xs = [x for x in xs if x % 2 != 0]\n    y = sum(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}
+{"item_id": "len-id-149", "prompt_chars": 115, "gen": "def f(xs):\n    xs = [x for x in xs if x > 2]\n    y = min(xs)\n    return y", "parsed": true, "exec_pass": true, "error": null}

@@ -1,0 +1,76 @@
+{
+  "config": {
+    "adapter": "outputs/len_26419402/modern/b50/adapter",
+    "dialect": "pythonic",
+    "shots": 0,
+    "policy": "mixed",
+    "limit": 300,
+    "atoms_limit": 100,
+    "no_atoms": false,
+    "sft_format": true,
+    "batch_size": 24,
+    "max_new_tokens": 96,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-web-13b-base-tf/snapshots/963f2bba0c3fceacb69f57f671015ca3eb162808/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_ood",
+    "model_dir": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-web-13b-base-tf/snapshots/963f2bba0c3fceacb69f57f671015ca3eb162808",
+    "suite": "data/len_s0",
+    "out": "outputs/len_26419402/modern/b50/test_ood"
+  },
+  "part": {
+    "n": 300,
+    "syntax_valid": 0.8233333333333334,
+    "exec_pass": 0.5,
+    "semantics_given_syntax": 0.6072874493927125,
+    "errors": {
+      "wrong_op_set": 97,
+      "parse_fail": 53
+    },
+    "n_atoms_mastered": 102,
+    "comp_gap": 0.2941176470588235
+  },
+  "atoms": {
+    "n": 100,
+    "syntax_valid": 0.99,
+    "exec_pass": 0.83,
+    "semantics_given_syntax": 0.8383838383838383,
+    "errors": {
+      "parse_fail": 1,
+      "wrong_op_set": 16
+    }
+  },
+  "atom_accuracy": {
+    "map_double": 0.875,
+    "map_add_k": 1.0,
+    "map_sub_k": 1.0,
+    "map_negate": 1.0,
+    "filter_gt_k": 1.0,
+    "filter_lt_k": 1.0,
+    "filter_even": 0.0,
+    "filter_odd": 1.0,
+    "sort_asc": 1.0,
+    "sort_desc": 0.0,
+    "reverse": 1.0,
+    "agg_sum": 1.0,
+    "agg_count": 1.0
+  },
+  "atom_mastery": {
+    "map_double": true,
+    "map_add_k": true,
+    "map_sub_k": true,
+    "map_negate": true,
+    "filter_gt_k": true,
+    "filter_lt_k": true,
+    "filter_even": false,
+    "filter_odd": true,
+    "sort_asc": true,
+    "sort_desc": false,
+    "reverse": true,
+    "agg_sum": true,
+    "agg_count": true
+  },
+  "mean_copy_distance": 0.1973199907585544,
+  "runtime_s": 409.9
+}

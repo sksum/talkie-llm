@@ -1,0 +1,8 @@
+{
+  "budget": 200,
+  "eval_precision": "BF16",
+  "decoder": "EOS cutoff; preserve token zero; equal-length batches up to 8",
+  "training_microbatch": 1,
+  "gradient_accumulation": 8,
+  "seed": 0
+}

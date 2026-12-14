@@ -1,0 +1,76 @@
+{
+  "config": {
+    "adapter": "outputs/seed_repeats/s1/len_26440423/vintage/b200/adapter",
+    "dialect": "pythonic",
+    "shots": 0,
+    "policy": "mixed",
+    "limit": 300,
+    "atoms_limit": 100,
+    "no_atoms": false,
+    "sft_format": true,
+    "batch_size": 24,
+    "max_new_tokens": 96,
+    "temperature": 0.0,
+    "seed": 0,
+    "vocab": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e/vocab.txt",
+    "hf_tokenizer": null,
+    "part": "test_ood",
+    "model_dir": "/scratch/ml10092/hf_cache/hub/models--xlr8harder--talkie-1930-13b-base-tf/snapshots/7cf020702ef7fd68ac16c85aaea389206ded519e",
+    "suite": "data/len_s0",
+    "out": "outputs/seed_repeats/s1/len_26440423/vintage/b200/test_ood"
+  },
+  "part": {
+    "n": 300,
+    "syntax_valid": 0.9233333333333333,
+    "exec_pass": 0.6766666666666666,
+    "semantics_given_syntax": 0.7328519855595668,
+    "errors": {
+      "wrong_op_set": 73,
+      "parse_fail": 23,
+      "right_ops_wrong_order": 1
+    },
+    "n_atoms_mastered": 180,
+    "comp_gap": 0.41666666666666663
+  },
+  "atoms": {
+    "n": 100,
+    "syntax_valid": 1.0,
+    "exec_pass": 0.89,
+    "semantics_given_syntax": 0.89,
+    "errors": {
+      "wrong_op_set": 11
+    }
+  },
+  "atom_accuracy": {
+    "map_double": 1.0,
+    "map_add_k": 1.0,
+    "map_sub_k": 1.0,
+    "map_negate": 1.0,
+    "filter_gt_k": 1.0,
+    "filter_lt_k": 1.0,
+    "filter_even": 0.5,
+    "filter_odd": 0.625,
+    "sort_asc": 1.0,
+    "sort_desc": 0.5,
+    "reverse": 1.0,
+    "agg_sum": 1.0,
+    "agg_count": 1.0
+  },
+  "atom_mastery": {
+    "map_double": true,
+    "map_add_k": true,
+    "map_sub_k": true,
+    "map_negate": true,
+    "filter_gt_k": true,
+    "filter_lt_k": true,
+    "filter_even": true,
+    "filter_odd": true,
+    "sort_asc": true,
+    "sort_desc": true,
+    "reverse": true,
+    "agg_sum": true,
+    "agg_count": true
+  },
+  "mean_copy_distance": 0.18639121781951476,
+  "runtime_s": 355.7
+}
