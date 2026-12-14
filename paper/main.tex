@@ -1,0 +1,149 @@
+% ACL-style draft (ARR template). On Overleaf: use the official ACL template
+% (https://github.com/acl-org/acl-style-files), drop this file in as main.tex
+% and custom.bib alongside. Compile: pdflatex + bibtex.
+% Scope note: this draft covers compositional transfer (proposal RQ2) only;
+% sample-efficiency curves (RQ1) and matched-budget ICL-vs-SFT / renamed-
+% keyword robustness (RQ3) are intentionally omitted.
+\documentclass[11pt]{article}
+\usepackage[review]{acl}   % change to \usepackage{acl} for camera-ready
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+\title{Knowing the Parts Is Not Composing:\\Compositional Transfer of Programming Rules\\in Vintage versus Modern Language Models}
+
+\author{Maanas Lalwani \and Rishit Maheshwari \and Saksham Mrig \\
+  New York University \\
+  \texttt{\{ml10092, rm7336, sm13552\}@nyu.edu}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Whether language models \emph{compose} learned operations or \emph{recall} familiar patterns is confounded by pretraining data: every modern model has read millions of programs. We exploit a unique instrument: \textsc{talkie-1930}, a 13B model pretrained exclusively on pre-1931 text, and its architecture- and compute-matched twin pretrained on modern web text. On \textsc{listlang}, an executable list-processing language that provably appears in neither corpus (zero-shot accuracy is 0.000 for both models), we measure compositional transfer under ExeDec-style splits. In-context learning teaches both models the individual operations, yet held-out compositions collapse for both (pass@1 $\le$ 0.023; compositionality gap 0.94--0.97): code pretraining buys no in-context composition. Light fine-tuning (500 examples) unlocks composition for both models and dissociates the prior's value: the web twin excels at recombining familiar structure (0.730 vs.\ 0.300 on cross-family composition; 0.743 vs.\ 0.307 on longer pipelines) but is \emph{worse} than the code-naive model at integrating a newly learned operation into compositions (0.174 vs.\ 0.426, $p<0.001$). Across all conditions syntactic validity precedes semantic correctness. We conclude that code pretraining acts as a structure-bound prior: inert in-context, decisive for fine-tuned recombination, and an interference source for novelty.
+\end{abstract}
+
+\section{Introduction}
+
+When a language model (LM) solves a programming task, two explanations compete: it has learned rules it can recombine, or it is retrieving patterns statistically close to its pretraining data. Benchmark contamination makes the distinction nearly unanswerable for modern models \citep{dziri2023faith,wu2024reasoning}, because the web-trained model has, in some form, seen almost everything we might test.
+
+We study the question with a controlled instrument. The \textsc{talkie} project \citep{levine2026talkie} released a 13B LM pretrained only on text written before 1931---before programming languages existed---together with a \emph{twin} of identical architecture and training compute pretrained on modern web text. Any behavioral difference between the twins is attributable to the pretraining distribution; and for the vintage twin, \emph{any} programming ability must have been acquired from the handful of examples we provide at test time.
+
+We introduce \textsc{listlang}, a tiny executable language over integer lists, generated with controlled train/test splits in the style of \textsc{ExeDec} \citep{shi2024exedec}, and evaluate both twins under in-context learning (ICL) and parameter-efficient fine-tuning. Execution against held-out input--output tests, not string match, defines correctness.
+
+Our contributions:
+\begin{itemize}
+  \item A contamination-proof compositional-generalization testbed: both models score exactly 0.000 zero-shot, so all measured ability is acquired during the experiment.
+  \item Evidence that \textbf{in-context composition is absent regardless of pretraining}: both twins master single operations from 8 demonstrations yet fail their held-out combinations (compositionality gap 0.94--0.97), with generations that are near-copies of demonstration templates.
+  \item A \textbf{double dissociation under fine-tuning}: the code-pretrained twin dominates recombination of familiar structure and length generalization, while the code-naive twin better integrates newly learned operations---the prior helps where the future resembles the past and interferes where it does not.
+  \item Consistent evidence that \textbf{syntactic form is acquired before semantic correctness}, across models, splits, and learning modes.
+\end{itemize}
+
+\section{Related Work}
+
+Compositional generalization failures of sequence models are well documented on SCAN, CFQ, and COGS \citep{lake2018generalization,keysers2020measuring,kim2020cogs}, and persist for large models under few-shot prompting \citep{hosseini2022compositional,qiu2022evaluating}. \citet{shi2024exedec} define split types for program synthesis which we adopt. \citet{dziri2023faith} argue that apparent composition often reduces to retrieval of seen subgraphs; our copy-distance analysis operationalizes this. The compositionality gap of \citet{press2023measuring}---failure on wholes despite mastery of parts---is our central fairness metric, since the twins differ in absolute accuracy. Counterfactual task variants \citep{wu2024reasoning} motivate our use of a never-seen language rather than Python. Vintage LMs were introduced by \citet{levine2026talkie}; \citet{olmedo2026swebench} fine-tuned the same twins on software-engineering trajectories and found a modest gap, but did not control the composition structure of training versus test data, which is the object of our design. Template-level splitting follows \citet{finegandollak2018improving}.
+
+\section{The \textsc{listlang} Benchmark}
+
+\paragraph{Language.} A program is a typed pipeline over an integer list: zero or more list-to-list operations (element maps, filters, reorderings), optionally an aggregation (sum, max, count, \ldots), then scalar operations. Twenty operations in six families; programs render as a restricted Python subset.\footnote{Each task also renders in two further surface dialects used in companion experiments outside this paper's scope.} An instruction is templated English with paraphrase variants (``first throw away items of 4 or more, then multiply each item by two'').
+
+\paragraph{Correctness.} Each task carries five hidden input--output tests; a prediction scores only if it parses and its execution matches all five. A direct AST interpreter executes programs; a lenient secondary scorer additionally executes \emph{free-form} generated Python in a sandbox, so conclusions do not depend on format compliance (it shifts every cell by $\le$3 points).
+
+\paragraph{Validity controls.} Rejection sampling guarantees every operation affects the output (leave-one-out check), outputs are non-constant, and tasks with shorter semantic equivalents (e.g.\ $\texttt{sort} \circ \texttt{first} \equiv \texttt{min}$) are flagged and excluded from headline cells. Splits are computed over canonical templates (operation sequences with constants abstracted); train and OOD test sets share no template.
+
+\paragraph{Splits.} Following \textsc{ExeDec}: \textbf{cdc} (compose-different-concepts: train same-family pairs, test cross-family pairs; $n{=}300$), \textbf{sco} (switch-concept-order; order-sensitive items only; $n{=}69$), \textbf{len} (train depth $\le 2$, test depth 3; $n{=}300$), \textbf{cno} (two operations appear in training only in isolation; test their compositions; $n{=}115$), \textbf{aof} (operations never trained, mirror operations trained; $n{=}215$). Each split carries an in-distribution (ID) control (same templates, fresh constants) and a fresh single-operation set (\emph{atoms}) for conditioning.
+
+\section{Experimental Setup}
+
+\paragraph{Models.} \texttt{talkie-1930-13b-base} and \texttt{talkie-web-13b-base} \citep{levine2026talkie}, bf16, identical prompts, greedy decoding, pass@1. We use base (not instruction-tuned) checkpoints: the released instruct variant was post-trained with modern-model judges, an indirect contamination channel.
+
+\paragraph{ICL.} Eight demonstrations per prompt (mixture of atoms covering the test item's operations and training compositions), drawn from the split's training pool; prompts total 520--690 tokens under both models' tokenizers, within the 2{,}048-token pretraining context. Tokenizer costs are matched (34.2 vs.\ 37.7 tokens per program), removing a potential confound.
+
+\paragraph{Fine-tuning.} QLoRA \citep{dettmers2023qlora,hu2022lora} on 500 training-pool examples per split (rank 16, all linear projections, 4 epochs, loss on program tokens only); training losses 0.12--0.34.
+
+\paragraph{Metrics.} Execution pass@1; syntax validity (parses in the canonical grammar); semantic correctness given valid syntax; the \textbf{compositionality gap} \citep{press2023measuring}
+$\mathrm{gap} = 1 - P(\text{composition correct} \mid \text{every component atom solved})$,
+computed per model under identical prompting; and \textbf{copy-distance}, the normalized token edit distance from a generation to the nearest demonstration or training program (0 = verbatim copy). Wilson 95\% intervals throughout.
+
+\section{Results}
+
+\subsection{The instrument is clean}
+Zero-shot, both models, $n{=}100$ each: \textbf{0.000}. Neither corpus contains \textsc{listlang}; every later point is learned from our examples.
+
+\subsection{In-context: parts yes, wholes no}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+Atoms (8-shot, $n{=}136$) & \textsc{1930} & \textsc{web} \\
+\midrule
+pass@1 & 0.287 & 0.221 \\
+syntax validity & 0.618 & 0.390 \\
+\bottomrule
+\end{tabular}
+\caption{Single-operation accuracy under 8 demonstrations (pythonic surface). Both models acquire atoms in context; the difference is not significant ($p{=}0.24$).}
+\label{tab:atoms}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+OOD split (8-shot) & \textsc{1930} & \textsc{web} \\
+\midrule
+cdc ($n{=}300$) & 0.023 & 0.020 \\
+sco ($n{=}69$) & 0.000 & 0.014 \\
+len ($n{=}300$) & 0.000 & 0.000 \\
+cno ($n{=}115$) & 0.000 & 0.000 \\
+aof ($n{=}215$) & 0.033 & 0.033 \\
+\midrule
+cdc ID control ($n{=}150$) & 0.113 & 0.033 \\
+comp.\ gap (cdc) & 0.935 & 0.972 \\
+copy-distance (cdc) & 0.090 & --- \\
+\bottomrule
+\end{tabular}
+\caption{In-context compositional transfer collapses for both twins. The gap row: failure rate on items whose every component the model had just solved in isolation.}
+\label{tab:icl}
+\end{table}
+
+Both models learn individual operations from demonstrations (Table~\ref{tab:atoms}) and fail their unseen combinations almost completely (Table~\ref{tab:icl}). Conditioning on proven part-knowledge makes the point sharpest: on cdc items whose every atom the model had solved, \textsc{1930} fails 93.5\% and \textsc{web} 97.2\%. Generations sit at copy-distance 0.09 from demonstrations---near-verbatim template rewrites---and errors split between wrong-operation choices inside well-formed programs (149/300) and parse failures (144/300). Even ID compositions are poor ($\le$0.113), indicating that composition itself, not only novelty, is the obstacle in context. Three-step pipelines (len) are 0.000 for both. The code prior is inert here: 0.020 vs.\ 0.023 is indistinguishable, a contamination-free confirmation of prior reports that scale and pretraining do not close in-context compositional gaps \citep{hosseini2022compositional,qiu2022evaluating,shi2024exedec}.
+
+\subsection{Fine-tuned: composition unlocked, prior dissociated}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+SFT-500, ID / OOD (gap) & \textsc{1930} & \textsc{web} \\
+\midrule
+cdc & .880 / .300 (.74) & .967 / \textbf{.730} (.19) \\
+len & .927 / .307 (.84) & .960 / \textbf{.743} (.33) \\
+cno & .760 / \textbf{.426} (.60) & .987 / .174 (.72) \\
+\bottomrule
+\end{tabular}
+\caption{QLoRA on 500 examples. The web twin dominates recombination (cdc) and productivity (len); the code-naive twin better integrates newly learned operations into compositions (cno; $p<0.001$).}
+\label{tab:sft}
+\end{table}
+
+Five hundred supervised examples change the regime (Table~\ref{tab:sft}). Both models now compose out of distribution, so the in-context wall of Table~\ref{tab:icl} is a property of the learning mode, not of either model. The prior's value splits cleanly: where generalization means \emph{recombining structures abundant in training} (cross-family pairs, longer pipelines), the web twin leads by 0.43 and 0.44 absolute; where it means \emph{folding a newly acquired operation into compositions} (cno), the ranking reverses, 0.426 vs.\ 0.174 (two-proportion $p<0.001$). We interpret the reversal as prior interference: the web twin, trained to near-ceiling on ID (0.987), over-relies on familiar compositional patterns and under-uses operations learned only in isolation, while the naive model treats all operations uniformly.
+
+\subsection{Syntax precedes semantics}
+Everywhere we look, well-formedness outruns correctness: in context, \textsc{1930}'s cdc generations parse at 0.52 while passing at 0.023; after fine-tuning, len-OOD parses at 0.810 while passing at 0.307 (\textsc{web}: 0.957 vs.\ 0.743). Models acquire the grammar of a skill before its meaning, consistent with the error analyses of \citet{qiu2022evaluating}.
+
+\section{Discussion}
+
+The twins let us say what code pretraining is and is not. It is not a general composition engine: given only demonstrations, the web twin recombines exactly as badly as a model that has never seen a program, and both mostly re-type the nearest template---the retrieval behavior \citet{dziri2023faith} describe, observed here with provable non-exposure. It is a powerful \emph{structural prior} that fine-tuning activates: with 500 examples the web twin generalizes to unseen recombinations and longer programs far better than its naive twin. And it has a measurable cost: on compositions involving operations outside the prior's coverage, the naive model wins. Pretraining on code, in short, buys reusable structure, not the act of composing; whether it helps depends on whether the test-time composition lies inside the structure it stored.
+
+\section{Limitations}
+
+Single seed per cell (one anomalous fine-tuning evaluation was re-run with a second seed and its artifacts retained); one model pair at one scale (13B) and one fine-tuning budget; a deliberately small DSL whose six operation families bound the diversity of ``concepts''; strict canonical parsing as the primary scorer (a sandboxed free-form execution scorer bounds its effect at $\le$3 points per cell); sco's order-sensitive filter leaves it under-powered ($n{=}69$). A post-run audit found the released modeling code ignores attention masks and position ids in batched generation, so left-padding perturbed shorter-in-batch prompts for \emph{both} models equally; a repository patch (with CPU equivalence proofs) removes the issue for reruns, and in-distribution fine-tuned cells scoring 0.96--0.99 through the perturbation bound its size. The twins' corpora differ in more than era (e.g.\ OCR noise), so causal claims attach to the pretraining distribution as a whole, not to code exposure alone.
+
+\section*{Acknowledgments}
+Course project for DS-GA 1011 (NYU). We thank the \textsc{talkie} team for releasing the matched checkpoints.
+
+\bibliography{custom}
+
+\end{document}
