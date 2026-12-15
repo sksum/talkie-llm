@@ -59,6 +59,12 @@ talkie-1930,program,python,0,none,0,0,ll_len_ood,296,0.000,0.000,0.000,0.000,,0.
 talkie-1930,program,python,0,none,2,0,ll_cdc_atoms,136,0.015,0.000,0.044,0.897,0.016,0.000,0.015,did_nothing=73 runtime=24 other_wrong=23 syntax=14
 talkie-1930,program,python,0,none,2,0,ll_cdc_id,140,0.021,0.000,0.049,0.943,0.023,0.000,0.021,did_nothing=94 other_wrong=26 runtime=9 syntax=8
 talkie-1930,program,python,0,none,2,0,ll_cdc_ood,300,0.000,0.000,0.000,0.940,0.000,0.000,0.000,did_nothing=151 other_wrong=95 runtime=36 syntax=18
+talkie-1930,program,python,0,none,2,1,ll_cdc_atoms,136,0.059,0.000,0.176,0.596,0.099,0.000,0.059,other_wrong=61 syntax=55 runtime=12
+talkie-1930,program,python,0,none,2,1,ll_cdc_id,140,0.014,0.000,0.040,0.779,0.018,0.000,0.014,other_wrong=98 syntax=31 runtime=9
+talkie-1930,program,python,0,none,2,1,ll_cdc_ood,300,0.000,0.000,0.000,0.897,0.000,0.000,0.000,other_wrong=205 runtime=64 syntax=31
+talkie-1930,program,python,0,none,2,2,ll_cdc_atoms,136,0.088,0.000,0.235,0.897,0.098,0.000,0.088,other_wrong=55 did_nothing=38 runtime=17 syntax=14
+talkie-1930,program,python,0,none,2,2,ll_cdc_id,140,0.036,0.007,0.070,0.936,0.038,0.000,0.036,did_nothing=59 other_wrong=59 syntax=9 runtime=8
+talkie-1930,program,python,0,none,2,2,ll_cdc_ood,300,0.000,0.000,0.000,0.947,0.000,0.000,0.000,did_nothing=109 other_wrong=109 runtime=66 syntax=16
 talkie-1930,program,python,0,none,200,0,ll_len_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-1930,program,python,0,none,200,0,ll_len_id,145,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-1930,program,python,0,none,200,0,ll_len_ood,296,0.953,0.929,0.976,0.997,0.956,0.000,0.953,other_wrong=12 syntax=1 runtime=1
@@ -71,6 +77,12 @@ talkie-1930,program,python,0,none,200,2,ll_len_ood,296,0.635,0.580,0.690,0.953,0
 talkie-1930,program,python,0,none,4,0,ll_cdc_atoms,136,0.096,0.000,0.228,0.926,0.103,0.000,0.096,other_wrong=58 did_nothing=35 runtime=20 syntax=10
 talkie-1930,program,python,0,none,4,0,ll_cdc_id,140,0.050,0.014,0.111,0.879,0.057,0.000,0.050,other_wrong=81 runtime=30 syntax=17 did_nothing=5
 talkie-1930,program,python,0,none,4,0,ll_cdc_ood,300,0.000,0.000,0.000,0.927,0.000,0.000,0.000,other_wrong=244 runtime=32 syntax=22 did_nothing=2
+talkie-1930,program,python,0,none,4,1,ll_cdc_atoms,136,0.037,0.000,0.088,0.846,0.043,0.000,0.037,other_wrong=52 did_nothing=30 runtime=28 syntax=21
+talkie-1930,program,python,0,none,4,1,ll_cdc_id,140,0.043,0.007,0.101,0.779,0.055,0.000,0.043,other_wrong=83 syntax=31 runtime=17 did_nothing=3
+talkie-1930,program,python,0,none,4,1,ll_cdc_ood,300,0.000,0.000,0.000,0.883,0.000,0.000,0.000,other_wrong=237 syntax=35 runtime=27 did_nothing=1
+talkie-1930,program,python,0,none,4,2,ll_cdc_atoms,136,0.000,0.000,0.000,0.397,0.000,0.000,0.000,syntax=82 other_wrong=38 runtime=14 did_nothing=2
+talkie-1930,program,python,0,none,4,2,ll_cdc_id,140,0.043,0.007,0.100,0.779,0.055,0.000,0.043,other_wrong=73 syntax=31 runtime=25 did_nothing=5
+talkie-1930,program,python,0,none,4,2,ll_cdc_ood,300,0.000,0.000,0.000,0.853,0.000,0.000,0.000,other_wrong=203 syntax=44 runtime=28 did_nothing=25
 talkie-1930,program,python,0,none,50,0,ll_len_atoms,136,0.949,0.868,1.000,1.000,0.949,0.000,0.949,other_wrong=7
 talkie-1930,program,python,0,none,50,0,ll_len_id,145,0.862,0.793,0.926,0.993,0.868,0.000,0.862,other_wrong=18 syntax=1 runtime=1
 talkie-1930,program,python,0,none,50,0,ll_len_ood,296,0.686,0.633,0.740,0.970,0.707,0.000,0.686,other_wrong=77 syntax=9 runtime=7
@@ -95,9 +107,45 @@ talkie-1930,program,python,0,none,500,0,ll_len_ood,296,0.811,0.761,0.851,1.000,0
 talkie-1930,program,python,0,none,500,0,ll_sco_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-1930,program,python,0,none,500,0,ll_sco_id,143,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-1930,program,python,0,none,500,0,ll_sco_ood,69,0.841,0.698,1.000,1.000,0.841,0.000,0.841,other_wrong=11
+talkie-1930,program,python,0,none,500,1,ll_aof_atoms,136,0.882,0.706,1.000,1.000,0.882,0.000,0.882,other_wrong=16
+talkie-1930,program,python,0,none,500,1,ll_aof_id,143,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_aof_ood,215,0.037,0.000,0.089,1.000,0.037,0.000,0.037,other_wrong=201 runtime=6
+talkie-1930,program,python,0,none,500,1,ll_cdc_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_cdc_id,140,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_cdc_ood,300,0.910,0.838,0.964,0.997,0.913,0.000,0.910,other_wrong=26 syntax=1
+talkie-1930,program,python,0,none,500,1,ll_cno_atoms,136,0.978,0.934,1.000,1.000,0.978,0.000,0.978,other_wrong=3
+talkie-1930,program,python,0,none,500,1,ll_cno_id,146,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_cno_ood,111,0.649,0.531,0.766,0.982,0.661,0.000,0.649,other_wrong=31 runtime=6 syntax=2
+talkie-1930,program,python,0,none,500,1,ll_len_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_len_id,145,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_len_ood,296,0.946,0.916,0.973,1.000,0.946,0.000,0.946,other_wrong=16
+talkie-1930,program,python,0,none,500,1,ll_sco_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_sco_id,143,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,1,ll_sco_ood,69,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_aof_atoms,136,0.882,0.706,1.000,1.000,0.882,0.000,0.882,other_wrong=16
+talkie-1930,program,python,0,none,500,2,ll_aof_id,143,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_aof_ood,215,0.000,0.000,0.000,1.000,0.000,0.000,0.000,other_wrong=209 runtime=6
+talkie-1930,program,python,0,none,500,2,ll_cdc_atoms,136,0.956,0.882,1.000,1.000,0.956,0.000,0.956,other_wrong=6
+talkie-1930,program,python,0,none,500,2,ll_cdc_id,140,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_cdc_ood,300,0.830,0.747,0.900,1.000,0.830,0.000,0.830,other_wrong=50 wrong_number=1
+talkie-1930,program,python,0,none,500,2,ll_cno_atoms,136,0.956,0.868,1.000,1.000,0.956,0.000,0.956,other_wrong=6
+talkie-1930,program,python,0,none,500,2,ll_cno_id,146,0.993,0.978,1.000,1.000,0.993,0.000,0.993,other_wrong=1
+talkie-1930,program,python,0,none,500,2,ll_cno_ood,111,0.631,0.500,0.752,1.000,0.631,0.000,0.631,other_wrong=39 did_nothing=2
+talkie-1930,program,python,0,none,500,2,ll_len_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_len_id,145,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_len_ood,296,0.973,0.954,0.990,1.000,0.973,0.000,0.973,other_wrong=6 runtime=1 wrong_number=1
+talkie-1930,program,python,0,none,500,2,ll_sco_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_sco_id,143,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
+talkie-1930,program,python,0,none,500,2,ll_sco_ood,69,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-1930,program,python,0,none,8,0,ll_cdc_atoms,136,0.287,0.110,0.485,0.978,0.293,0.000,0.287,other_wrong=56 did_nothing=32 runtime=6 syntax=3
 talkie-1930,program,python,0,none,8,0,ll_cdc_id,140,0.243,0.153,0.338,0.857,0.283,0.000,0.243,other_wrong=70 syntax=20 runtime=9 did_nothing=7
 talkie-1930,program,python,0,none,8,0,ll_cdc_ood,300,0.033,0.013,0.059,0.867,0.038,0.000,0.033,other_wrong=206 syntax=40 runtime=39 did_nothing=5
+talkie-1930,program,python,0,none,8,1,ll_cdc_atoms,136,0.228,0.059,0.419,0.801,0.284,0.000,0.228,other_wrong=37 runtime=35 syntax=27 did_nothing=6
+talkie-1930,program,python,0,none,8,1,ll_cdc_id,140,0.293,0.197,0.400,0.921,0.318,0.000,0.293,other_wrong=65 runtime=21 syntax=11 did_nothing=2
+talkie-1930,program,python,0,none,8,1,ll_cdc_ood,300,0.017,0.000,0.045,0.910,0.018,0.000,0.017,other_wrong=225 runtime=41 syntax=27 did_nothing=2
+talkie-1930,program,python,0,none,8,2,ll_cdc_atoms,136,0.199,0.051,0.368,0.801,0.248,0.000,0.199,other_wrong=50 runtime=28 syntax=27 did_nothing=4
+talkie-1930,program,python,0,none,8,2,ll_cdc_id,140,0.221,0.133,0.321,0.793,0.279,0.000,0.221,other_wrong=44 runtime=33 syntax=29 did_nothing=2 wrong_number=1
+talkie-1930,program,python,0,none,8,2,ll_cdc_ood,300,0.047,0.018,0.077,0.643,0.073,0.000,0.047,other_wrong=164 syntax=107 runtime=13 did_nothing=1 wrong_number=1
 talkie-1930,program,python,2,fixed,0,0,ll_cdc_atoms,136,0.176,0.037,0.353,0.941,0.188,0.000,0.176,did_nothing=85 other_wrong=19 syntax=8
 talkie-1930,program,python,2,fixed,0,0,ll_cdc_id,140,0.021,0.000,0.049,0.943,0.023,0.000,0.021,other_wrong=101 did_nothing=26 syntax=8 runtime=2
 talkie-1930,program,python,2,fixed,0,0,ll_cdc_ood,300,0.000,0.000,0.000,0.967,0.000,0.000,0.000,other_wrong=282 syntax=10 did_nothing=8
@@ -119,18 +167,66 @@ talkie-1930,program,python,8,covering,0,0,ll_len_ood,296,0.051,0.027,0.078,0.932
 talkie-1930,program,python,8,covering,0,0,ll_sco_atoms,136,0.449,0.294,0.596,0.985,0.455,0.265,0.449,other_wrong=48 did_nothing=18 runtime=7 syntax=2
 talkie-1930,program,python,8,covering,0,0,ll_sco_id,143,0.378,0.288,0.464,0.937,0.403,0.140,0.378,other_wrong=68 syntax=9 runtime=7 did_nothing=5
 talkie-1930,program,python,8,covering,0,0,ll_sco_ood,69,0.101,0.000,0.185,0.971,0.104,0.043,0.101,other_wrong=56 runtime=4 syntax=2
+talkie-1930,program,python,8,covering,0,1,ll_aof_atoms,136,0.419,0.250,0.610,0.949,0.442,0.221,0.419,other_wrong=47 did_nothing=21 syntax=7 runtime=4
+talkie-1930,program,python,8,covering,0,1,ll_aof_id,143,0.364,0.272,0.458,0.923,0.394,0.140,0.364,other_wrong=63 syntax=11 did_nothing=10 runtime=5 wrong_number=2
+talkie-1930,program,python,8,covering,0,1,ll_aof_ood,215,0.084,0.031,0.151,0.893,0.094,0.047,0.084,other_wrong=154 syntax=23 runtime=12 did_nothing=8
+talkie-1930,program,python,8,covering,0,1,ll_cdc_atoms,136,0.426,0.279,0.581,0.978,0.436,0.309,0.426,other_wrong=54 did_nothing=14 runtime=7 syntax=3
+talkie-1930,program,python,8,covering,0,1,ll_cdc_id,140,0.514,0.414,0.605,0.936,0.550,0.200,0.514,other_wrong=46 syntax=9 did_nothing=7 runtime=6
+talkie-1930,program,python,8,covering,0,1,ll_cdc_ood,300,0.057,0.031,0.085,0.940,0.060,0.107,0.057,other_wrong=221 runtime=23 did_nothing=21 syntax=18
+talkie-1930,program,python,8,covering,0,1,ll_cno_atoms,136,0.419,0.257,0.574,0.993,0.422,0.250,0.419,other_wrong=52 did_nothing=17 runtime=9 syntax=1
+talkie-1930,program,python,8,covering,0,1,ll_cno_id,146,0.500,0.411,0.583,0.952,0.525,0.185,0.500,other_wrong=61 syntax=7 runtime=4 did_nothing=1
+talkie-1930,program,python,8,covering,0,1,ll_cno_ood,111,0.009,0.000,0.029,0.946,0.010,0.036,0.009,other_wrong=91 did_nothing=12 syntax=6 runtime=1
+talkie-1930,program,python,8,covering,0,1,ll_len_atoms,136,0.441,0.294,0.574,0.949,0.465,0.184,0.441,other_wrong=46 did_nothing=19 syntax=7 runtime=4
+talkie-1930,program,python,8,covering,0,1,ll_len_id,145,0.414,0.333,0.490,0.952,0.435,0.179,0.414,other_wrong=65 did_nothing=8 syntax=7 runtime=5
+talkie-1930,program,python,8,covering,0,1,ll_len_ood,296,0.037,0.017,0.060,0.943,0.039,0.030,0.037,other_wrong=243 syntax=17 runtime=17 did_nothing=8
+talkie-1930,program,python,8,covering,0,1,ll_sco_atoms,136,0.500,0.346,0.654,0.978,0.511,0.228,0.500,other_wrong=42 did_nothing=17 runtime=6 syntax=3
+talkie-1930,program,python,8,covering,0,1,ll_sco_id,143,0.455,0.367,0.543,0.958,0.474,0.154,0.455,other_wrong=62 syntax=6 runtime=5 did_nothing=5
+talkie-1930,program,python,8,covering,0,1,ll_sco_ood,69,0.087,0.019,0.147,0.971,0.090,0.014,0.087,other_wrong=58 syntax=2 runtime=2 did_nothing=1
+talkie-1930,program,python,8,covering,0,2,ll_aof_atoms,136,0.390,0.243,0.537,0.941,0.414,0.250,0.390,other_wrong=54 did_nothing=15 syntax=8 runtime=6
+talkie-1930,program,python,8,covering,0,2,ll_aof_id,143,0.448,0.362,0.536,0.909,0.492,0.217,0.448,other_wrong=57 syntax=13 runtime=5 did_nothing=4
+talkie-1930,program,python,8,covering,0,2,ll_aof_ood,215,0.060,0.032,0.093,0.898,0.067,0.065,0.060,other_wrong=167 syntax=22 runtime=11 did_nothing=2
+talkie-1930,program,python,8,covering,0,2,ll_cdc_atoms,136,0.397,0.257,0.537,0.978,0.406,0.257,0.397,other_wrong=64 did_nothing=13 syntax=3 runtime=2
+talkie-1930,program,python,8,covering,0,2,ll_cdc_id,140,0.479,0.369,0.578,0.950,0.504,0.193,0.479,other_wrong=54 syntax=7 runtime=6 did_nothing=6
+talkie-1930,program,python,8,covering,0,2,ll_cdc_ood,300,0.050,0.024,0.075,0.923,0.054,0.133,0.050,other_wrong=230 syntax=23 runtime=20 did_nothing=12
+talkie-1930,program,python,8,covering,0,2,ll_cno_atoms,136,0.478,0.338,0.618,0.985,0.485,0.257,0.478,other_wrong=46 did_nothing=17 runtime=6 syntax=2
+talkie-1930,program,python,8,covering,0,2,ll_cno_id,146,0.411,0.317,0.497,0.938,0.438,0.151,0.411,other_wrong=72 syntax=9 runtime=4 did_nothing=1
+talkie-1930,program,python,8,covering,0,2,ll_cno_ood,111,0.009,0.000,0.032,0.973,0.009,0.045,0.009,other_wrong=87 did_nothing=19 syntax=3 runtime=1
+talkie-1930,program,python,8,covering,0,2,ll_len_atoms,136,0.493,0.338,0.640,0.971,0.508,0.213,0.493,other_wrong=43 did_nothing=16 runtime=6 syntax=4
+talkie-1930,program,python,8,covering,0,2,ll_len_id,145,0.393,0.311,0.479,0.938,0.419,0.124,0.393,other_wrong=69 syntax=9 did_nothing=6 runtime=4
+talkie-1930,program,python,8,covering,0,2,ll_len_ood,296,0.054,0.030,0.082,0.943,0.057,0.014,0.054,other_wrong=241 syntax=17 runtime=12 did_nothing=10
+talkie-1930,program,python,8,covering,0,2,ll_sco_atoms,136,0.419,0.294,0.537,0.971,0.432,0.191,0.419,other_wrong=50 did_nothing=19 syntax=4 runtime=4 wrong_number=2
+talkie-1930,program,python,8,covering,0,2,ll_sco_id,143,0.455,0.362,0.562,0.958,0.474,0.161,0.455,other_wrong=64 did_nothing=6 syntax=6 runtime=2
+talkie-1930,program,python,8,covering,0,2,ll_sco_ood,69,0.043,0.000,0.078,0.913,0.048,0.014,0.043,other_wrong=58 syntax=6 runtime=2
 talkie-1930,program,python,8,fixed,0,0,ll_cdc_atoms,136,0.162,0.022,0.338,0.993,0.163,0.199,0.162,other_wrong=85 did_nothing=25 runtime=3 syntax=1
 talkie-1930,program,python,8,fixed,0,0,ll_cdc_id,140,0.079,0.029,0.132,0.879,0.089,0.029,0.079,other_wrong=96 syntax=17 did_nothing=9 runtime=7
 talkie-1930,program,python,8,fixed,0,0,ll_cdc_ood,300,0.047,0.009,0.097,0.780,0.060,0.040,0.047,other_wrong=181 syntax=66 did_nothing=34 runtime=4 wrong_number=1
 talkie-1930,program,renamed,0,none,2,0,ll_cdc_atoms,136,0.000,0.000,0.000,0.544,0.000,0.000,0.000,syntax=62 runtime=41 other_wrong=33
 talkie-1930,program,renamed,0,none,2,0,ll_cdc_id,140,0.007,0.000,0.023,0.486,0.015,0.000,0.007,syntax=72 other_wrong=40 runtime=27
 talkie-1930,program,renamed,0,none,2,0,ll_cdc_ood,300,0.000,0.000,0.000,0.560,0.000,0.000,0.000,syntax=132 other_wrong=112 runtime=56
+talkie-1930,program,renamed,0,none,2,1,ll_cdc_atoms,136,0.037,0.000,0.110,0.699,0.053,0.000,0.037,runtime=48 other_wrong=42 syntax=41
+talkie-1930,program,renamed,0,none,2,1,ll_cdc_id,140,0.007,0.000,0.022,0.836,0.009,0.000,0.007,other_wrong=80 runtime=34 syntax=23 did_nothing=2
+talkie-1930,program,renamed,0,none,2,1,ll_cdc_ood,300,0.000,0.000,0.000,0.850,0.000,0.000,0.000,other_wrong=196 runtime=59 syntax=45
+talkie-1930,program,renamed,0,none,2,2,ll_cdc_atoms,136,0.000,0.000,0.000,0.779,0.000,0.000,0.000,runtime=82 syntax=30 other_wrong=24
+talkie-1930,program,renamed,0,none,2,2,ll_cdc_id,140,0.014,0.000,0.038,0.900,0.016,0.000,0.014,runtime=66 other_wrong=58 syntax=14
+talkie-1930,program,renamed,0,none,2,2,ll_cdc_ood,300,0.000,0.000,0.000,0.887,0.000,0.000,0.000,other_wrong=157 runtime=109 syntax=34
 talkie-1930,program,renamed,0,none,4,0,ll_cdc_atoms,136,0.199,0.059,0.368,0.559,0.355,0.000,0.199,syntax=60 other_wrong=43 runtime=6
 talkie-1930,program,renamed,0,none,4,0,ll_cdc_id,140,0.064,0.027,0.116,0.671,0.096,0.000,0.064,other_wrong=64 syntax=46 runtime=20 did_nothing=1
 talkie-1930,program,renamed,0,none,4,0,ll_cdc_ood,300,0.000,0.000,0.000,0.577,0.000,0.000,0.000,syntax=127 other_wrong=117 runtime=49 did_nothing=7
+talkie-1930,program,renamed,0,none,4,1,ll_cdc_atoms,136,0.015,0.000,0.044,0.706,0.021,0.000,0.015,other_wrong=73 syntax=40 runtime=21
+talkie-1930,program,renamed,0,none,4,1,ll_cdc_id,140,0.050,0.013,0.106,0.771,0.065,0.000,0.050,other_wrong=85 syntax=32 runtime=16
+talkie-1930,program,renamed,0,none,4,1,ll_cdc_ood,300,0.023,0.000,0.066,0.730,0.032,0.000,0.023,other_wrong=179 syntax=81 runtime=32 did_nothing=1
+talkie-1930,program,renamed,0,none,4,2,ll_cdc_atoms,136,0.103,0.015,0.221,0.294,0.350,0.000,0.103,syntax=96 other_wrong=18 runtime=6 did_nothing=2
+talkie-1930,program,renamed,0,none,4,2,ll_cdc_id,140,0.050,0.013,0.109,0.771,0.065,0.000,0.050,other_wrong=78 syntax=32 did_nothing=13 runtime=10
+talkie-1930,program,renamed,0,none,4,2,ll_cdc_ood,300,0.007,0.000,0.017,0.837,0.008,0.000,0.007,other_wrong=176 runtime=54 syntax=49 did_nothing=19
 talkie-1930,program,renamed,0,none,8,0,ll_cdc_atoms,136,0.088,0.000,0.235,0.868,0.102,0.000,0.088,other_wrong=81 runtime=25 syntax=18
 talkie-1930,program,renamed,0,none,8,0,ll_cdc_id,140,0.121,0.049,0.215,0.879,0.138,0.000,0.121,other_wrong=83 runtime=23 syntax=17
 talkie-1930,program,renamed,0,none,8,0,ll_cdc_ood,300,0.000,0.000,0.000,0.873,0.000,0.000,0.000,other_wrong=182 runtime=80 syntax=33 wrong_dialect=5
+talkie-1930,program,renamed,0,none,8,1,ll_cdc_atoms,136,0.118,0.022,0.272,0.919,0.128,0.000,0.118,other_wrong=90 runtime=19 syntax=11
+talkie-1930,program,renamed,0,none,8,1,ll_cdc_id,140,0.157,0.086,0.242,0.886,0.177,0.000,0.157,other_wrong=80 runtime=21 syntax=16 did_nothing=1
+talkie-1930,program,renamed,0,none,8,1,ll_cdc_ood,300,0.000,0.000,0.000,0.917,0.000,0.000,0.000,other_wrong=234 runtime=41 syntax=25
+talkie-1930,program,renamed,0,none,8,2,ll_cdc_atoms,136,0.029,0.000,0.088,0.846,0.035,0.000,0.029,other_wrong=103 syntax=21 runtime=8
+talkie-1930,program,renamed,0,none,8,2,ll_cdc_id,140,0.129,0.066,0.201,0.886,0.145,0.000,0.129,other_wrong=90 syntax=16 runtime=16
+talkie-1930,program,renamed,0,none,8,2,ll_cdc_ood,300,0.000,0.000,0.000,0.910,0.000,0.000,0.000,other_wrong=227 runtime=44 syntax=27 did_nothing=2
 talkie-1930,program,renamed,2,fixed,0,0,ll_cdc_atoms,136,0.007,0.000,0.022,1.000,0.007,0.000,0.007,did_nothing=135
 talkie-1930,program,renamed,2,fixed,0,0,ll_cdc_id,140,0.007,0.000,0.023,0.950,0.008,0.000,0.007,did_nothing=110 other_wrong=22 syntax=7
 talkie-1930,program,renamed,2,fixed,0,0,ll_cdc_ood,300,0.000,0.000,0.000,0.940,0.000,0.000,0.000,did_nothing=173 other_wrong=109 syntax=18
@@ -146,6 +242,9 @@ talkie-web,program,python,0,none,0,0,ll_len_ood,296,0.000,0.000,0.000,0.010,0.00
 talkie-web,program,python,0,none,2,0,ll_cdc_atoms,136,0.051,0.000,0.125,0.654,0.079,0.000,0.051,other_wrong=68 syntax=47 runtime=14
 talkie-web,program,python,0,none,2,0,ll_cdc_id,140,0.050,0.014,0.097,0.657,0.076,0.000,0.050,other_wrong=62 syntax=48 runtime=20 did_nothing=3
 talkie-web,program,python,0,none,2,0,ll_cdc_ood,300,0.050,0.003,0.107,0.623,0.080,0.000,0.050,other_wrong=144 syntax=113 runtime=28
+talkie-web,program,python,0,none,2,1,ll_cdc_atoms,136,0.059,0.000,0.176,0.949,0.062,0.000,0.059,other_wrong=70 runtime=51 syntax=7
+talkie-web,program,python,0,none,2,1,ll_cdc_id,140,0.029,0.007,0.062,0.886,0.032,0.000,0.029,other_wrong=76 runtime=44 syntax=16
+talkie-web,program,python,0,none,2,1,ll_cdc_ood,300,0.047,0.003,0.100,0.947,0.049,0.000,0.047,other_wrong=185 runtime=85 syntax=16
 talkie-web,program,python,0,none,200,0,ll_len_atoms,136,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-web,program,python,0,none,200,0,ll_len_id,145,1.000,1.000,1.000,1.000,1.000,0.000,1.000,
 talkie-web,program,python,0,none,200,0,ll_len_ood,296,0.466,0.408,0.527,0.997,0.468,0.000,0.466,other_wrong=142 runtime=15 syntax=1
@@ -158,6 +257,9 @@ talkie-web,program,python,0,none,200,2,ll_len_ood,296,0.412,0.356,0.471,0.990,0.
 talkie-web,program,python,0,none,4,0,ll_cdc_atoms,136,0.022,0.000,0.066,0.882,0.025,0.000,0.022,runtime=56 other_wrong=55 syntax=16 did_nothing=6
 talkie-web,program,python,0,none,4,0,ll_cdc_id,140,0.086,0.036,0.153,0.950,0.090,0.000,0.086,other_wrong=73 runtime=48 syntax=7
 talkie-web,program,python,0,none,4,0,ll_cdc_ood,300,0.053,0.011,0.097,0.957,0.056,0.000,0.053,other_wrong=145 runtime=122 syntax=13 did_nothing=4
+talkie-web,program,python,0,none,4,1,ll_cdc_atoms,136,0.000,0.000,0.000,0.757,0.000,0.000,0.000,runtime=79 syntax=33 other_wrong=16 did_nothing=8
+talkie-web,program,python,0,none,4,1,ll_cdc_id,140,0.100,0.029,0.187,0.793,0.126,0.000,0.100,runtime=60 other_wrong=36 syntax=29 did_nothing=1
+talkie-web,program,python,0,none,4,1,ll_cdc_ood,268,0.026,0.000,0.071,0.713,0.037,0.000,0.026,runtime=115 syntax=77 other_wrong=68 did_nothing=1
 talkie-web,program,python,0,none,50,0,ll_len_atoms,136,0.926,0.838,1.000,1.000,0.926,0.000,0.926,other_wrong=10
 talkie-web,program,python,0,none,50,0,ll_len_id,145,0.841,0.778,0.903,1.000,0.841,0.000,0.841,other_wrong=23
 talkie-web,program,python,0,none,50,0,ll_len_ood,296,0.733,0.682,0.782,1.000,0.733,0.000,0.733,other_wrong=75 runtime=4

@@ -71,7 +71,7 @@ def f(xs):
 
 ### 3b. The same item with renamed keywords: correct
 
-Condition: talkie-web, renamed, k=8 covering (seed 1), split longer, grade: pass
+Condition: talkie-web, renamed, k=8 covering (seed 2), split longer, grade: pass
 
 Instruction: Keep only the even numbers. Then add 3 to each number. Then find the greatest number.
 

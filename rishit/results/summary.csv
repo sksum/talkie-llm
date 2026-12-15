@@ -247,8 +247,10 @@ hf:Qwen/Qwen2.5-Coder-7B,program,renamed,8,fixed,0,0,single,65,1.000,1.000,1.000
 talkie-1930,answer,python,0,none,0,0,single,65,0.185,0.015,0.400,,,,,wrong_answer=53
 talkie-1930,answer,python,8,covering,0,0,single,65,0.215,0.077,0.369,,,,,wrong_answer=51
 talkie-1930,answer,python,8,covering,0,1,single,65,0.092,0.000,0.231,,,,,wrong_answer=59
+talkie-1930,answer,python,8,covering,0,2,single,65,0.169,0.046,0.354,,,,,wrong_answer=54
 talkie-1930,echo,python,4,covering,0,0,single,65,0.754,0.554,0.923,0.954,0.790,0.031,0.754,other_wrong=12 syntax=3 did_nothing=1
 talkie-1930,echo,python,4,covering,0,1,single,65,0.662,0.446,0.862,0.954,0.694,0.046,0.662,other_wrong=18 syntax=3 did_nothing=1
+talkie-1930,echo,python,4,covering,0,2,single,65,0.769,0.569,0.923,0.969,0.794,0.062,0.769,other_wrong=12 syntax=2 did_nothing=1
 talkie-1930,program,python,0,none,0,0,longer,100,0.000,0.000,0.000,0.000,,0.000,0.000,no_function=100
 talkie-1930,program,python,0,none,0,0,new_combo,100,0.000,0.000,0.000,0.000,,0.000,0.000,no_function=100
 talkie-1930,program,python,0,none,0,0,new_order,50,0.000,0.000,0.000,0.000,,0.000,0.000,no_function=50
@@ -414,6 +416,11 @@ talkie-1930,program,python-plainheader,8,covering,0,1,new_combo,100,0.190,0.102,
 talkie-1930,program,python-plainheader,8,covering,0,1,new_order,50,0.140,0.000,0.314,0.800,0.175,0.020,0.140,other_wrong=24 syntax=10 skipped_step=6 wrong_order=3
 talkie-1930,program,python-plainheader,8,covering,0,1,seen,100,0.460,0.275,0.627,0.920,0.500,0.000,0.460,other_wrong=33 skipped_step=11 syntax=8 runtime=2
 talkie-1930,program,python-plainheader,8,covering,0,1,single,65,0.492,0.292,0.662,0.954,0.516,0.108,0.492,other_wrong=27 syntax=3 did_nothing=2 runtime=1
+talkie-1930,program,python-plainheader,8,covering,0,2,longer,100,0.010,0.000,0.031,0.810,0.012,0.010,0.010,other_wrong=52 skipped_step=23 syntax=19 runtime=3 wrong_order=2
+talkie-1930,program,python-plainheader,8,covering,0,2,new_combo,100,0.170,0.095,0.258,0.880,0.193,0.020,0.170,other_wrong=53 skipped_step=13 syntax=12 did_nothing=2 runtime=2 wrong_order=1
+talkie-1930,program,python-plainheader,8,covering,0,2,new_order,50,0.100,0.000,0.220,0.800,0.125,0.000,0.100,other_wrong=24 syntax=10 skipped_step=8 wrong_order=3
+talkie-1930,program,python-plainheader,8,covering,0,2,seen,100,0.500,0.337,0.670,0.940,0.532,0.020,0.500,other_wrong=31 skipped_step=11 syntax=6 wrong_order=2
+talkie-1930,program,python-plainheader,8,covering,0,2,single,65,0.508,0.308,0.692,0.923,0.550,0.031,0.508,other_wrong=23 syntax=5 did_nothing=4
 talkie-1930,program,python-plainheader,8,fixed,0,0,longer,100,0.040,0.000,0.091,0.770,0.052,0.000,0.040,other_wrong=44 syntax=23 runtime=19 skipped_step=9 wrong_order=1
 talkie-1930,program,python-plainheader,8,fixed,0,0,new_combo,100,0.210,0.119,0.307,0.990,0.212,0.010,0.210,other_wrong=50 skipped_step=16 runtime=12 syntax=1
 talkie-1930,program,python-plainheader,8,fixed,0,0,new_order,50,0.000,0.000,0.000,1.000,0.000,0.000,0.000,other_wrong=33 runtime=13 skipped_step=4
@@ -504,10 +511,10 @@ talkie-1930,program,renamed,2,covering,0,1,new_combo,100,0.090,0.040,0.147,0.930
 talkie-1930,program,renamed,2,covering,0,1,new_order,50,0.020,0.000,0.061,0.800,0.025,0.020,0.020,other_wrong=22 wrong_order=10 syntax=10 skipped_step=5 runtime=1 did_nothing=1
 talkie-1930,program,renamed,2,covering,0,1,seen,100,0.550,0.386,0.696,0.890,0.618,0.010,0.550,other_wrong=16 skipped_step=15 syntax=11 wrong_number=2 did_nothing=1
 talkie-1930,program,renamed,2,covering,0,1,single,65,0.523,0.338,0.723,0.938,0.557,0.092,0.523,other_wrong=22 syntax=4 did_nothing=3 wrong_number=1 runtime=1
-talkie-1930,program,renamed,2,covering,0,2,longer,42,0.000,0.000,0.000,0.738,0.000,0.024,0.000,other_wrong=18 skipped_step=13 syntax=11
-talkie-1930,program,renamed,2,covering,0,2,new_combo,99,0.091,0.038,0.155,0.919,0.099,0.030,0.091,other_wrong=57 skipped_step=19 syntax=8 runtime=3 did_nothing=3
-talkie-1930,program,renamed,2,covering,0,2,new_order,49,0.000,0.000,0.000,0.735,0.000,0.041,0.000,other_wrong=18 syntax=13 skipped_step=12 wrong_order=6
-talkie-1930,program,renamed,2,covering,0,2,seen,97,0.536,0.396,0.673,0.938,0.571,0.000,0.536,skipped_step=20 other_wrong=16 syntax=6 wrong_number=2 runtime=1
+talkie-1930,program,renamed,2,covering,0,2,longer,100,0.000,0.000,0.000,0.680,0.000,0.010,0.000,other_wrong=40 syntax=32 skipped_step=26 runtime=2
+talkie-1930,program,renamed,2,covering,0,2,new_combo,100,0.090,0.038,0.155,0.910,0.099,0.030,0.090,other_wrong=57 skipped_step=19 syntax=9 runtime=3 did_nothing=3
+talkie-1930,program,renamed,2,covering,0,2,new_order,50,0.000,0.000,0.000,0.740,0.000,0.040,0.000,other_wrong=18 skipped_step=13 syntax=13 wrong_order=6
+talkie-1930,program,renamed,2,covering,0,2,seen,100,0.540,0.402,0.677,0.940,0.574,0.000,0.540,skipped_step=20 other_wrong=17 syntax=6 wrong_number=2 runtime=1
 talkie-1930,program,renamed,2,covering,0,2,single,65,0.585,0.369,0.785,0.938,0.623,0.123,0.585,other_wrong=23 syntax=4
 talkie-1930,program,renamed,2,fixed,0,0,longer,100,0.000,0.000,0.000,0.720,0.000,0.020,0.000,other_wrong=55 syntax=28 skipped_step=13 runtime=3 wrong_order=1
 talkie-1930,program,renamed,2,fixed,0,0,new_combo,100,0.000,0.000,0.000,0.970,0.000,0.100,0.000,other_wrong=86 skipped_step=11 syntax=3
@@ -524,6 +531,11 @@ talkie-1930,program,renamed,4,covering,0,1,new_combo,100,0.140,0.068,0.221,0.880
 talkie-1930,program,renamed,4,covering,0,1,new_order,50,0.060,0.000,0.143,0.900,0.067,0.020,0.060,other_wrong=26 skipped_step=7 wrong_order=5 syntax=5 runtime=4
 talkie-1930,program,renamed,4,covering,0,1,seen,100,0.500,0.353,0.653,0.890,0.562,0.010,0.500,other_wrong=28 syntax=11 skipped_step=9 did_nothing=1 runtime=1
 talkie-1930,program,renamed,4,covering,0,1,single,65,0.523,0.338,0.708,0.938,0.557,0.046,0.523,other_wrong=22 syntax=4 runtime=3 did_nothing=2
+talkie-1930,program,renamed,4,covering,0,2,longer,100,0.050,0.011,0.093,0.780,0.064,0.000,0.050,other_wrong=45 skipped_step=24 syntax=22 runtime=3 wrong_order=1
+talkie-1930,program,renamed,4,covering,0,2,new_combo,100,0.160,0.085,0.245,0.850,0.188,0.010,0.160,other_wrong=51 syntax=15 skipped_step=13 runtime=3 did_nothing=1 wrong_order=1
+talkie-1930,program,renamed,4,covering,0,2,new_order,50,0.020,0.000,0.059,0.860,0.023,0.000,0.020,other_wrong=25 skipped_step=12 syntax=7 wrong_order=5
+talkie-1930,program,renamed,4,covering,0,2,seen,100,0.520,0.384,0.646,0.910,0.571,0.000,0.520,other_wrong=25 skipped_step=13 syntax=9 wrong_number=1
+talkie-1930,program,renamed,4,covering,0,2,single,65,0.538,0.369,0.692,0.923,0.583,0.031,0.538,other_wrong=20 syntax=5 did_nothing=4 runtime=1
 talkie-1930,program,renamed,4,fixed,0,0,longer,100,0.000,0.000,0.000,0.750,0.000,0.010,0.000,other_wrong=45 syntax=25 skipped_step=16 runtime=14
 talkie-1930,program,renamed,4,fixed,0,0,new_combo,100,0.010,0.000,0.031,0.840,0.012,0.010,0.010,other_wrong=53 skipped_step=23 syntax=16 runtime=4 did_nothing=3
 talkie-1930,program,renamed,4,fixed,0,0,new_order,50,0.000,0.000,0.000,0.740,0.000,0.020,0.000,other_wrong=26 syntax=13 skipped_step=6 runtime=5
@@ -539,6 +551,11 @@ talkie-1930,program,renamed,8,covering,0,1,new_combo,100,0.120,0.052,0.198,0.880
 talkie-1930,program,renamed,8,covering,0,1,new_order,50,0.100,0.019,0.224,0.820,0.122,0.000,0.100,other_wrong=21 skipped_step=14 syntax=9 wrong_order=1
 talkie-1930,program,renamed,8,covering,0,1,seen,100,0.470,0.317,0.608,0.930,0.505,0.000,0.470,other_wrong=28 skipped_step=18 syntax=7
 talkie-1930,program,renamed,8,covering,0,1,single,65,0.508,0.323,0.677,0.923,0.550,0.092,0.508,other_wrong=21 syntax=5 did_nothing=4 runtime=2
+talkie-1930,program,renamed,8,covering,0,2,longer,100,0.010,0.000,0.032,0.720,0.014,0.010,0.010,other_wrong=46 syntax=28 skipped_step=21 runtime=3 wrong_order=1
+talkie-1930,program,renamed,8,covering,0,2,new_combo,100,0.180,0.098,0.269,0.900,0.200,0.010,0.180,other_wrong=50 skipped_step=17 syntax=10 did_nothing=3 runtime=2
+talkie-1930,program,renamed,8,covering,0,2,new_order,50,0.080,0.019,0.160,0.880,0.091,0.020,0.080,other_wrong=23 skipped_step=10 syntax=6 wrong_order=5 did_nothing=1 runtime=1
+talkie-1930,program,renamed,8,covering,0,2,seen,100,0.440,0.290,0.598,0.910,0.484,0.010,0.440,other_wrong=33 skipped_step=11 syntax=9 wrong_order=3
+talkie-1930,program,renamed,8,covering,0,2,single,65,0.569,0.400,0.738,0.938,0.607,0.046,0.569,other_wrong=20 syntax=4 did_nothing=3 runtime=1
 talkie-1930,program,renamed,8,fixed,0,0,longer,100,0.010,0.000,0.032,0.950,0.011,0.000,0.010,other_wrong=63 skipped_step=23 runtime=6 syntax=5 wrong_order=2
 talkie-1930,program,renamed,8,fixed,0,0,new_combo,100,0.130,0.052,0.216,0.970,0.134,0.000,0.130,other_wrong=57 skipped_step=24 syntax=3 runtime=2 wrong_order=1
 talkie-1930,program,renamed,8,fixed,0,0,new_order,50,0.000,0.000,0.000,1.000,0.000,0.000,0.000,other_wrong=30 skipped_step=14 wrong_order=6
@@ -554,6 +571,11 @@ talkie-1930,program,renamed-pyheader,8,covering,0,1,new_combo,100,0.140,0.071,0.
 talkie-1930,program,renamed-pyheader,8,covering,0,1,new_order,50,0.080,0.000,0.208,0.780,0.103,0.000,0.080,other_wrong=21 skipped_step=13 syntax=11 runtime=1
 talkie-1930,program,renamed-pyheader,8,covering,0,1,seen,100,0.480,0.323,0.626,0.940,0.511,0.000,0.480,other_wrong=30 skipped_step=16 syntax=6
 talkie-1930,program,renamed-pyheader,8,covering,0,1,single,65,0.492,0.323,0.662,0.938,0.525,0.108,0.492,other_wrong=24 syntax=4 did_nothing=3 runtime=2
+talkie-1930,program,renamed-pyheader,8,covering,0,2,longer,100,0.010,0.000,0.032,0.790,0.013,0.010,0.010,other_wrong=52 skipped_step=21 syntax=21 runtime=5
+talkie-1930,program,renamed-pyheader,8,covering,0,2,new_combo,100,0.150,0.077,0.229,0.890,0.169,0.010,0.150,other_wrong=53 skipped_step=16 syntax=11 did_nothing=3 runtime=1 wrong_order=1
+talkie-1930,program,renamed-pyheader,8,covering,0,2,new_order,50,0.080,0.019,0.160,0.880,0.091,0.000,0.080,other_wrong=25 skipped_step=10 syntax=6 wrong_order=4 runtime=1
+talkie-1930,program,renamed-pyheader,8,covering,0,2,seen,100,0.460,0.316,0.606,0.910,0.505,0.010,0.460,other_wrong=30 skipped_step=12 syntax=9 wrong_order=3
+talkie-1930,program,renamed-pyheader,8,covering,0,2,single,65,0.569,0.385,0.723,0.938,0.607,0.062,0.569,other_wrong=21 syntax=4 did_nothing=3
 talkie-1930,program,renamed-pyheader,8,fixed,0,0,longer,100,0.010,0.000,0.032,0.910,0.011,0.000,0.010,other_wrong=60 skipped_step=22 syntax=9 runtime=6 wrong_order=2
 talkie-1930,program,renamed-pyheader,8,fixed,0,0,new_combo,100,0.150,0.065,0.235,0.940,0.160,0.000,0.150,other_wrong=56 skipped_step=19 syntax=6 runtime=2 wrong_order=2
 talkie-1930,program,renamed-pyheader,8,fixed,0,0,new_order,50,0.000,0.000,0.000,0.980,0.000,0.000,0.000,other_wrong=33 skipped_step=10 wrong_order=6 syntax=1
@@ -562,8 +584,10 @@ talkie-1930,program,renamed-pyheader,8,fixed,0,0,single,65,0.323,0.138,0.554,1.0
 talkie-web,answer,python,0,none,0,0,single,65,0.077,0.031,0.123,,,,,wrong_answer=60
 talkie-web,answer,python,8,covering,0,0,single,65,0.092,0.000,0.231,,,,,wrong_answer=59
 talkie-web,answer,python,8,covering,0,1,single,65,0.077,0.000,0.215,,,,,wrong_answer=60
+talkie-web,answer,python,8,covering,0,2,single,65,0.077,0.015,0.154,,,,,wrong_answer=60
 talkie-web,echo,python,4,covering,0,0,single,65,0.108,0.015,0.246,0.954,0.113,0.000,0.415,wrong_signature=55 syntax=3
 talkie-web,echo,python,4,covering,0,1,single,65,0.062,0.000,0.138,0.938,0.066,0.000,0.415,wrong_signature=57 syntax=4
+talkie-web,echo,python,4,covering,0,2,single,65,0.108,0.031,0.200,0.985,0.109,0.000,0.354,wrong_signature=57 syntax=1
 talkie-web,program,python,0,none,0,0,longer,100,0.000,0.000,0.000,0.010,0.000,0.000,0.000,syntax=99 runtime=1
 talkie-web,program,python,0,none,0,0,new_combo,100,0.000,0.000,0.000,0.000,,0.000,0.000,syntax=100
 talkie-web,program,python,0,none,0,0,new_order,50,0.000,0.000,0.000,0.000,,0.000,0.000,syntax=50
@@ -709,11 +733,11 @@ talkie-web,program,python,8,covering,0,1,new_combo,100,0.100,0.040,0.172,0.990,0
 talkie-web,program,python,8,covering,0,1,new_order,50,0.060,0.000,0.143,0.980,0.061,0.000,0.120,wrong_signature=36 other_wrong=6 skipped_step=2 runtime=2 syntax=1
 talkie-web,program,python,8,covering,0,1,seen,100,0.350,0.238,0.455,0.970,0.361,0.000,0.510,wrong_signature=52 other_wrong=4 syntax=3 skipped_step=3 runtime=2 wrong_order=1
 talkie-web,program,python,8,covering,0,1,single,65,0.215,0.077,0.369,0.908,0.237,0.000,0.385,wrong_signature=37 other_wrong=6 syntax=6 did_nothing=2
-talkie-web,program,python,8,covering,0,2,longer,62,0.048,0.000,0.109,0.871,0.056,0.000,0.065,other_wrong=27 wrong_signature=13 skipped_step=9 syntax=8 wrong_order=1 runtime=1
-talkie-web,program,python,8,covering,0,2,new_combo,94,0.213,0.135,0.303,0.979,0.217,0.000,0.372,wrong_signature=61 other_wrong=9 skipped_step=2 syntax=2
-talkie-web,program,python,8,covering,0,2,new_order,45,0.133,0.000,0.262,0.978,0.136,0.000,0.200,wrong_signature=31 other_wrong=6 wrong_order=1 syntax=1
-talkie-web,program,python,8,covering,0,2,seen,88,0.420,0.310,0.539,0.977,0.430,0.000,0.614,wrong_signature=38 other_wrong=9 syntax=2 wrong_order=1 wrong_number=1
-talkie-web,program,python,8,covering,0,2,single,63,0.190,0.077,0.333,0.873,0.218,0.000,0.413,wrong_signature=39 syntax=8 other_wrong=4
+talkie-web,program,python,8,covering,0,2,longer,100,0.060,0.010,0.124,0.850,0.071,0.000,0.080,other_wrong=39 wrong_signature=18 syntax=15 skipped_step=13 runtime=7 wrong_order=2
+talkie-web,program,python,8,covering,0,2,new_combo,100,0.210,0.133,0.295,0.980,0.214,0.000,0.360,wrong_signature=66 other_wrong=9 skipped_step=2 syntax=2
+talkie-web,program,python,8,covering,0,2,new_order,50,0.120,0.000,0.245,0.980,0.122,0.000,0.180,wrong_signature=35 other_wrong=7 wrong_order=1 syntax=1
+talkie-web,program,python,8,covering,0,2,seen,100,0.400,0.297,0.510,0.970,0.412,0.000,0.610,wrong_signature=46 other_wrong=9 syntax=3 wrong_order=1 wrong_number=1
+talkie-web,program,python,8,covering,0,2,single,65,0.200,0.092,0.338,0.877,0.228,0.000,0.431,wrong_signature=40 syntax=8 other_wrong=4
 talkie-web,program,python,8,fixed,0,0,longer,100,0.060,0.019,0.112,0.840,0.071,0.000,0.070,other_wrong=48 skipped_step=20 syntax=16 wrong_signature=5 runtime=3 wrong_order=2
 talkie-web,program,python,8,fixed,0,0,new_combo,100,0.200,0.104,0.303,0.980,0.204,0.000,0.340,wrong_signature=57 other_wrong=12 skipped_step=6 runtime=3 syntax=2
 talkie-web,program,python,8,fixed,0,0,new_order,50,0.180,0.019,0.431,1.000,0.180,0.000,0.220,wrong_signature=27 other_wrong=14
@@ -729,6 +753,11 @@ talkie-web,program,python-plainheader,8,covering,0,1,new_combo,100,0.150,0.078,0
 talkie-web,program,python-plainheader,8,covering,0,1,new_order,50,0.080,0.019,0.163,0.980,0.082,0.000,0.120,wrong_signature=32 other_wrong=8 skipped_step=3 wrong_order=2 syntax=1
 talkie-web,program,python-plainheader,8,covering,0,1,seen,100,0.360,0.240,0.476,0.970,0.371,0.000,0.550,wrong_signature=52 other_wrong=5 syntax=3 skipped_step=2 wrong_order=1 runtime=1
 talkie-web,program,python-plainheader,8,covering,0,1,single,65,0.215,0.077,0.354,0.938,0.230,0.000,0.400,wrong_signature=40 other_wrong=5 syntax=4 did_nothing=2
+talkie-web,program,python-plainheader,8,covering,0,2,longer,100,0.060,0.010,0.124,0.810,0.074,0.000,0.090,other_wrong=34 wrong_signature=21 syntax=19 skipped_step=16 wrong_order=2 runtime=2
+talkie-web,program,python-plainheader,8,covering,0,2,new_combo,100,0.250,0.157,0.350,1.000,0.250,0.000,0.420,wrong_signature=63 other_wrong=8 skipped_step=4
+talkie-web,program,python-plainheader,8,covering,0,2,new_order,50,0.160,0.039,0.286,0.980,0.163,0.000,0.180,wrong_signature=31 other_wrong=7 wrong_order=2 skipped_step=1 syntax=1
+talkie-web,program,python-plainheader,8,covering,0,2,seen,100,0.450,0.343,0.556,0.990,0.455,0.000,0.680,wrong_signature=46 other_wrong=6 skipped_step=1 syntax=1 wrong_number=1
+talkie-web,program,python-plainheader,8,covering,0,2,single,65,0.185,0.062,0.323,0.862,0.214,0.000,0.462,wrong_signature=42 syntax=9 other_wrong=1 did_nothing=1
 talkie-web,program,python-plainheader,8,fixed,0,0,longer,100,0.070,0.020,0.129,0.800,0.087,0.000,0.080,other_wrong=43 skipped_step=21 syntax=20 runtime=5 wrong_signature=2 wrong_order=2
 talkie-web,program,python-plainheader,8,fixed,0,0,new_combo,100,0.280,0.179,0.385,0.980,0.286,0.000,0.380,wrong_signature=52 other_wrong=12 skipped_step=5 syntax=2 runtime=1
 talkie-web,program,python-plainheader,8,fixed,0,0,new_order,50,0.200,0.019,0.471,1.000,0.200,0.000,0.220,wrong_signature=26 other_wrong=14
@@ -819,6 +848,11 @@ talkie-web,program,renamed,2,covering,0,1,new_combo,100,0.150,0.080,0.240,0.620,
 talkie-web,program,renamed,2,covering,0,1,new_order,50,0.020,0.000,0.061,0.600,0.033,0.000,0.020,syntax=20 other_wrong=12 wrong_order=7 skipped_step=5 runtime=4 did_nothing=1
 talkie-web,program,renamed,2,covering,0,1,seen,100,0.660,0.561,0.750,0.870,0.759,0.000,0.660,syntax=13 other_wrong=9 skipped_step=9 runtime=2 wrong_order=1
 talkie-web,program,renamed,2,covering,0,1,single,65,0.431,0.231,0.631,0.615,0.700,0.000,0.431,syntax=25 other_wrong=5 wrong_signature=4 did_nothing=3
+talkie-web,program,renamed,2,covering,0,2,longer,100,0.000,0.000,0.000,0.530,0.000,0.000,0.000,syntax=47 skipped_step=25 other_wrong=16 runtime=11 wrong_signature=1
+talkie-web,program,renamed,2,covering,0,2,new_combo,100,0.190,0.115,0.265,0.650,0.292,0.000,0.190,syntax=35 other_wrong=24 skipped_step=13 runtime=4 wrong_order=2 wrong_signature=2 did_nothing=1
+talkie-web,program,renamed,2,covering,0,2,new_order,50,0.000,0.000,0.000,0.620,0.000,0.000,0.000,syntax=19 other_wrong=18 wrong_order=8 skipped_step=3 runtime=1 did_nothing=1
+talkie-web,program,renamed,2,covering,0,2,seen,100,0.640,0.521,0.762,0.830,0.771,0.000,0.640,syntax=17 skipped_step=10 other_wrong=7 wrong_order=1 runtime=1
+talkie-web,program,renamed,2,covering,0,2,single,65,0.508,0.323,0.677,0.646,0.786,0.000,0.523,syntax=23 other_wrong=4 runtime=3 wrong_signature=2
 talkie-web,program,renamed,2,fixed,0,0,longer,100,0.000,0.000,0.000,0.840,0.000,0.000,0.000,other_wrong=42 runtime=23 syntax=16 skipped_step=16 did_nothing=2 wrong_order=1
 talkie-web,program,renamed,2,fixed,0,0,new_combo,100,0.000,0.000,0.000,0.950,0.000,0.000,0.000,other_wrong=41 runtime=29 skipped_step=17 did_nothing=7 syntax=5 timeout=1
 talkie-web,program,renamed,2,fixed,0,0,new_order,50,0.180,0.000,0.429,0.900,0.200,0.000,0.180,other_wrong=21 skipped_step=9 runtime=6 syntax=5
@@ -834,6 +868,11 @@ talkie-web,program,renamed,4,covering,0,1,new_combo,100,0.290,0.185,0.396,0.920,
 talkie-web,program,renamed,4,covering,0,1,new_order,50,0.140,0.039,0.275,0.780,0.179,0.000,0.140,other_wrong=19 syntax=11 wrong_order=7 skipped_step=4 runtime=2
 talkie-web,program,renamed,4,covering,0,1,seen,100,0.840,0.770,0.910,0.970,0.866,0.000,0.840,other_wrong=6 skipped_step=4 syntax=3 did_nothing=1 runtime=1 wrong_order=1
 talkie-web,program,renamed,4,covering,0,1,single,65,0.538,0.354,0.723,0.892,0.603,0.000,0.554,other_wrong=17 syntax=7 wrong_signature=3 runtime=2 did_nothing=1
+talkie-web,program,renamed,4,covering,0,2,longer,100,0.080,0.031,0.131,0.770,0.104,0.000,0.080,other_wrong=39 syntax=23 skipped_step=18 runtime=9 wrong_signature=2 wrong_order=1
+talkie-web,program,renamed,4,covering,0,2,new_combo,100,0.310,0.215,0.415,0.910,0.341,0.000,0.310,other_wrong=42 skipped_step=14 syntax=9 runtime=3 did_nothing=1
+talkie-web,program,renamed,4,covering,0,2,new_order,50,0.100,0.020,0.184,0.740,0.135,0.000,0.100,other_wrong=14 syntax=13 wrong_order=8 skipped_step=6 runtime=2 wrong_signature=1 did_nothing=1
+talkie-web,program,renamed,4,covering,0,2,seen,100,0.840,0.770,0.911,0.980,0.857,0.000,0.840,other_wrong=8 skipped_step=4 syntax=2 runtime=1 did_nothing=1
+talkie-web,program,renamed,4,covering,0,2,single,65,0.646,0.477,0.785,0.908,0.712,0.000,0.646,other_wrong=11 syntax=6 did_nothing=4 runtime=1 wrong_signature=1
 talkie-web,program,renamed,4,fixed,0,0,longer,100,0.000,0.000,0.000,0.580,0.000,0.000,0.000,syntax=42 runtime=30 other_wrong=19 skipped_step=9
 talkie-web,program,renamed,4,fixed,0,0,new_combo,100,0.020,0.000,0.051,0.720,0.028,0.000,0.020,syntax=28 other_wrong=20 runtime=18 skipped_step=17 did_nothing=15
 talkie-web,program,renamed,4,fixed,0,0,new_order,50,0.100,0.000,0.306,0.520,0.192,0.000,0.100,syntax=24 runtime=6 did_nothing=5 other_wrong=5 skipped_step=4 wrong_number=1
@@ -849,6 +888,11 @@ talkie-web,program,renamed,8,covering,0,1,new_combo,100,0.410,0.303,0.521,0.950,
 talkie-web,program,renamed,8,covering,0,1,new_order,50,0.180,0.078,0.292,0.860,0.209,0.000,0.180,other_wrong=15 skipped_step=10 wrong_order=7 syntax=7 runtime=2
 talkie-web,program,renamed,8,covering,0,1,seen,100,0.760,0.636,0.873,0.980,0.776,0.000,0.760,other_wrong=15 skipped_step=6 syntax=2 wrong_order=1
 talkie-web,program,renamed,8,covering,0,1,single,65,0.631,0.462,0.769,0.938,0.672,0.000,0.631,other_wrong=14 syntax=4 did_nothing=3 wrong_number=2 wrong_signature=1
+talkie-web,program,renamed,8,covering,0,2,longer,100,0.080,0.030,0.138,0.630,0.127,0.000,0.080,syntax=37 other_wrong=26 skipped_step=21 runtime=5 wrong_order=3
+talkie-web,program,renamed,8,covering,0,2,new_combo,100,0.390,0.290,0.495,0.940,0.415,0.000,0.390,other_wrong=37 skipped_step=16 syntax=6 runtime=2
+talkie-web,program,renamed,8,covering,0,2,new_order,50,0.240,0.077,0.440,0.900,0.267,0.000,0.240,other_wrong=20 wrong_order=7 syntax=5 skipped_step=4 did_nothing=1 runtime=1
+talkie-web,program,renamed,8,covering,0,2,seen,100,0.810,0.714,0.890,0.970,0.835,0.000,0.810,other_wrong=10 skipped_step=3 wrong_order=3 syntax=3
+talkie-web,program,renamed,8,covering,0,2,single,65,0.692,0.508,0.846,0.938,0.738,0.000,0.692,other_wrong=15 syntax=4 did_nothing=1
 talkie-web,program,renamed,8,fixed,0,0,longer,100,0.030,0.000,0.079,0.610,0.049,0.000,0.030,syntax=39 runtime=24 other_wrong=23 skipped_step=10 wrong_order=1
 talkie-web,program,renamed,8,fixed,0,0,new_combo,100,0.280,0.170,0.387,0.930,0.301,0.000,0.280,other_wrong=41 skipped_step=19 syntax=7 runtime=3 wrong_number=2
 talkie-web,program,renamed,8,fixed,0,0,new_order,50,0.220,0.000,0.490,0.960,0.229,0.000,0.220,other_wrong=29 skipped_step=5 wrong_order=2 syntax=2 wrong_number=1
@@ -864,6 +908,11 @@ talkie-web,program,renamed-pyheader,8,covering,0,1,new_combo,100,0.390,0.283,0.4
 talkie-web,program,renamed-pyheader,8,covering,0,1,new_order,50,0.200,0.096,0.320,0.880,0.227,0.000,0.200,other_wrong=17 skipped_step=10 wrong_order=6 syntax=6 runtime=1
 talkie-web,program,renamed-pyheader,8,covering,0,1,seen,100,0.760,0.647,0.861,0.970,0.784,0.000,0.760,other_wrong=11 skipped_step=8 syntax=3 wrong_order=1 runtime=1
 talkie-web,program,renamed-pyheader,8,covering,0,1,single,65,0.569,0.400,0.738,0.846,0.673,0.000,0.615,syntax=10 other_wrong=8 wrong_signature=8 did_nothing=2
+talkie-web,program,renamed-pyheader,8,covering,0,2,longer,100,0.090,0.037,0.156,0.680,0.132,0.000,0.100,syntax=32 other_wrong=28 skipped_step=22 runtime=4 wrong_order=3 wrong_signature=2
+talkie-web,program,renamed-pyheader,8,covering,0,2,new_combo,100,0.360,0.263,0.462,0.920,0.391,0.000,0.380,other_wrong=41 skipped_step=10 syntax=8 wrong_signature=3 wrong_order=1 runtime=1
+talkie-web,program,renamed-pyheader,8,covering,0,2,new_order,50,0.180,0.058,0.347,0.900,0.200,0.000,0.180,other_wrong=21 wrong_order=7 skipped_step=6 syntax=5 did_nothing=1 runtime=1
+talkie-web,program,renamed-pyheader,8,covering,0,2,seen,100,0.780,0.697,0.859,0.990,0.788,0.000,0.790,other_wrong=11 skipped_step=6 wrong_order=3 syntax=1 wrong_signature=1
+talkie-web,program,renamed-pyheader,8,covering,0,2,single,65,0.585,0.400,0.754,0.862,0.679,0.000,0.646,other_wrong=9 syntax=9 wrong_signature=9
 talkie-web,program,renamed-pyheader,8,fixed,0,0,longer,100,0.020,0.000,0.053,0.700,0.029,0.000,0.020,other_wrong=34 syntax=30 runtime=20 skipped_step=14
 talkie-web,program,renamed-pyheader,8,fixed,0,0,new_combo,100,0.260,0.155,0.371,0.920,0.283,0.000,0.260,other_wrong=41 skipped_step=20 syntax=8 runtime=3 wrong_number=1 did_nothing=1
 talkie-web,program,renamed-pyheader,8,fixed,0,0,new_order,50,0.220,0.000,0.490,1.000,0.220,0.000,0.220,other_wrong=29 skipped_step=6 wrong_order=3 wrong_number=1

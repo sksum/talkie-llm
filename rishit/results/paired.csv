@@ -71,18 +71,18 @@ python_vs_renamed,copy_edit python 8-shot fixed,copy_edit renamed 8-shot fixed,n
 python_vs_renamed,copy_edit python 8-shot fixed,copy_edit renamed 8-shot fixed,seen,100,0.210,0.210,0.000,0,0,1,1
 python_vs_renamed,copy_edit python 8-shot fixed,copy_edit renamed 8-shot fixed,single,65,0.231,0.231,0.000,0,0,1,1
 python_vs_renamed,copy_edit python 8-shot fixed,copy_edit renamed 8-shot fixed,all,415,0.087,0.087,0.000,0,0,1,1
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,longer,100,1.000,0.680,-0.320,32,0,4.66e-10,1.75e-07
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,longer,100,1.000,0.680,-0.320,32,0,4.66e-10,1.85e-07
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,new_combo,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,new_order,50,1.000,0.960,-0.040,2,0,0.5,1
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,single,65,1.000,0.969,-0.031,2,0,0.5,1
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,all,415,1.000,0.913,-0.087,36,0,2.91e-11,1.11e-08
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,longer,100,1.000,0.300,-0.700,70,0,1.69e-21,6.67e-19
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,new_combo,100,1.000,0.490,-0.510,51,0,8.88e-16,3.47e-13
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,new_order,50,1.000,0.600,-0.400,20,0,1.91e-06,0.00069
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,seen,100,1.000,0.580,-0.420,42,0,4.55e-13,1.75e-10
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,single,65,1.000,0.692,-0.308,20,0,1.91e-06,0.00069
-python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,all,415,1.000,0.511,-0.489,203,0,1.56e-61,6.25e-59
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot covering,all,415,1.000,0.913,-0.087,36,0,2.91e-11,1.18e-08
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,longer,100,1.000,0.300,-0.700,70,0,1.69e-21,7.15e-19
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,new_combo,100,1.000,0.490,-0.510,51,0,8.88e-16,3.7e-13
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,new_order,50,1.000,0.600,-0.400,20,0,1.91e-06,0.000731
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,seen,100,1.000,0.580,-0.420,42,0,4.55e-13,1.86e-10
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,single,65,1.000,0.692,-0.308,20,0,1.91e-06,0.000731
+python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 2-shot fixed,hf:Qwen/Qwen2.5-Coder-7B renamed 2-shot fixed,all,415,1.000,0.511,-0.489,203,0,1.56e-61,6.72e-59
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 4-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 4-shot covering,longer,100,1.000,0.950,-0.050,5,0,0.0625,1
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 4-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 4-shot covering,new_combo,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,hf:Qwen/Qwen2.5-Coder-7B python 4-shot covering,hf:Qwen/Qwen2.5-Coder-7B renamed 4-shot covering,new_order,50,1.000,0.980,-0.020,1,0,1,1
@@ -111,7 +111,7 @@ vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.180,0.140,-0.040,12,8,0.503,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.160,0.100,-0.060,6,3,0.508,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.500,0.430,-0.070,27,20,0.382,1
-vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.538,0.231,-0.308,25,5,0.000325,0.0962
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.538,0.231,-0.308,25,5,0.000325,0.103
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.272,0.214,-0.058,71,47,0.0338,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,longer,100,0.010,0.020,0.010,0,1,1,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,new_combo,100,0.160,0.180,0.020,0,2,0.5,1
@@ -125,11 +125,11 @@ header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainhead
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,seen,100,0.500,0.500,0.000,7,7,1,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,single,65,0.569,0.538,-0.031,4,2,0.688,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,all,415,0.260,0.272,0.012,15,20,0.5,1
-vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.020,0.140,0.120,1,13,0.00183,0.518
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.020,0.140,0.120,1,13,0.00183,0.557
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.190,0.150,-0.040,15,11,0.557,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.140,0.080,-0.060,5,2,0.453,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.460,0.360,-0.100,26,16,0.164,1
-vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.492,0.215,-0.277,23,5,0.000912,0.265
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.492,0.215,-0.277,23,5,0.000912,0.284
 vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.255,0.200,-0.055,70,47,0.0415,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,longer,100,0.020,0.020,0.000,0,0,1,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,new_combo,100,0.190,0.190,0.000,2,2,1,1
@@ -143,9 +143,27 @@ header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainhead
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,seen,100,0.470,0.460,-0.010,7,6,1,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,single,65,0.508,0.492,-0.015,4,3,1,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,all,415,0.246,0.255,0.010,19,23,0.644,1
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.010,0.060,0.050,1,6,0.125,1
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.170,0.250,0.080,8,16,0.152,1
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.100,0.160,0.060,1,4,0.375,1
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.500,0.450,-0.050,22,17,0.522,1
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.508,0.185,-0.323,26,5,0.000192,0.0621
+vintage_vs_web,talkie-1930 python-plainheader 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.255,0.231,-0.024,58,48,0.382,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,longer,100,0.010,0.010,0.000,0,0,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,new_combo,100,0.160,0.170,0.010,1,2,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,new_order,50,0.100,0.100,0.000,0,0,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,seen,100,0.470,0.500,0.030,0,3,0.25,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,single,65,0.462,0.508,0.046,0,3,0.25,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 python-plainheader 8-shot covering,all,415,0.239,0.255,0.017,1,8,0.0391,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,longer,100,0.010,0.010,0.000,0,0,1,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,new_combo,100,0.180,0.170,-0.010,6,5,1,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,new_order,50,0.080,0.100,0.020,1,2,1,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,seen,100,0.440,0.500,0.060,2,8,0.109,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,single,65,0.569,0.508,-0.062,8,4,0.388,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 python-plainheader 8-shot covering,all,415,0.251,0.255,0.005,17,19,0.868,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,longer,100,0.040,0.070,0.030,4,7,0.549,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_combo,100,0.210,0.280,0.070,12,19,0.281,1
-vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_order,50,0.000,0.200,0.200,0,10,0.00195,0.551
+vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_order,50,0.000,0.200,0.200,0,10,0.00195,0.592
 vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,seen,100,0.300,0.350,0.050,16,21,0.511,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,single,65,0.415,0.523,0.108,16,23,0.337,1
 vintage_vs_web,talkie-1930 python-plainheader 8-shot fixed,talkie-web python-plainheader 8-shot fixed,all,415,0.198,0.275,0.077,48,80,0.00593,1
@@ -156,11 +174,11 @@ header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 python-plainheader 8
 header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,single,65,0.446,0.415,-0.031,3,1,0.625,1
 header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,all,415,0.195,0.198,0.002,4,5,1,1
 header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,longer,100,0.010,0.040,0.030,0,3,0.25,1
-header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,new_combo,100,0.130,0.210,0.080,0,8,0.00781,0.953
+header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,new_combo,100,0.130,0.210,0.080,0,8,0.00781,1
 header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,new_order,50,0.000,0.000,0.000,0,0,1,1
-header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,seen,100,0.220,0.300,0.080,0,8,0.00781,0.953
+header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,seen,100,0.220,0.300,0.080,0,8,0.00781,1
 header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,single,65,0.354,0.415,0.062,5,9,0.424,1
-header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,all,415,0.142,0.198,0.055,5,28,6.62e-05,0.00834
+header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 python-plainheader 8-shot fixed,all,415,0.142,0.198,0.055,5,28,6.62e-05,0.0111
 vintage_vs_web,talkie-1930 python zero-shot,talkie-web python zero-shot,longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python zero-shot,talkie-web python zero-shot,new_combo,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python zero-shot,talkie-web python zero-shot,new_order,50,0.000,0.000,0.000,0,0,1,1
@@ -173,18 +191,18 @@ vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python f
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 0),talkie-web python fine-tuned on 200 (seed 0),all,415,0.930,0.913,-0.017,22,15,0.324,1
-vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),longer,100,0.060,0.840,0.780,0,78,6.62e-24,2.42e-21
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),longer,100,0.060,0.840,0.780,0,78,6.62e-24,2.61e-21
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),new_combo,100,0.980,1.000,0.020,0,2,0.5,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),new_order,50,0.880,0.980,0.100,0,5,0.0625,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),all,415,0.754,0.959,0.205,0,85,5.17e-26,1.89e-23
-vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),longer,100,0.560,0.900,0.340,5,39,1.41e-07,4.61e-05
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 1),talkie-web python fine-tuned on 200 (seed 1),all,415,0.754,0.959,0.205,0,85,5.17e-26,2.05e-23
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),longer,100,0.560,0.900,0.340,5,39,1.41e-07,4.95e-05
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),new_combo,100,0.990,0.980,-0.010,2,1,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),new_order,50,0.940,0.980,0.040,1,3,0.625,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),all,415,0.884,0.969,0.084,8,43,6.87e-07,0.000221
+vintage_vs_web,talkie-1930 python fine-tuned on 200 (seed 2),talkie-web python fine-tuned on 200 (seed 2),all,415,0.884,0.969,0.084,8,43,6.87e-07,0.000238
 vintage_vs_web,talkie-1930 python fine-tuned on 2 (seed 0),talkie-web python fine-tuned on 2 (seed 0),longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 2 (seed 0),talkie-web python fine-tuned on 2 (seed 0),new_combo,100,0.000,0.010,0.010,0,1,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 2 (seed 0),talkie-web python fine-tuned on 2 (seed 0),new_order,50,0.000,0.160,0.160,0,8,0.00781,1
@@ -224,7 +242,7 @@ prompt_vs_finetune,talkie-1930 python 2-shot fixed,talkie-1930 python fine-tuned
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),new_combo,100,0.060,0.040,-0.020,5,3,0.727,1
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),new_order,50,0.100,0.160,0.060,4,7,0.549,1
-vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),seen,100,0.170,0.030,-0.140,14,0,0.000122,0.037
+vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),seen,100,0.170,0.030,-0.140,14,0,0.000122,0.0398
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),single,65,0.323,0.385,0.062,1,5,0.219,1
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 0),talkie-web python fine-tuned on 4 (seed 0),all,415,0.118,0.096,-0.022,24,15,0.2,1
 prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned on 4 (seed 0),longer,100,0.000,0.000,0.000,0,0,1,1
@@ -248,7 +266,7 @@ prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),longer,100,0.010,0.000,-0.010,1,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),new_combo,100,0.060,0.030,-0.030,5,2,0.453,1
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),new_order,50,0.100,0.140,0.040,3,5,0.727,1
-vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),seen,100,0.150,0.030,-0.120,12,0,0.000488,0.144
+vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),seen,100,0.150,0.030,-0.120,12,0,0.000488,0.154
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),single,65,0.308,0.354,0.046,1,4,0.375,1
 vintage_vs_web,talkie-1930 python fine-tuned on 4 (seed 2),talkie-web python fine-tuned on 4 (seed 2),all,415,0.113,0.087,-0.027,22,11,0.0801,1
 prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned on 4 (seed 2),longer,100,0.000,0.010,0.010,0,1,1,1
@@ -257,19 +275,19 @@ prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned
 prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned on 4 (seed 2),seen,100,0.040,0.150,0.110,0,11,0.000977,0.175
 prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned on 4 (seed 2),single,65,0.215,0.308,0.092,4,10,0.18,1
 prompt_vs_finetune,talkie-1930 python 4-shot fixed,talkie-1930 python fine-tuned on 4 (seed 2),all,415,0.053,0.113,0.060,7,32,7.03e-05,0.0133
-vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),longer,100,0.470,0.810,0.340,7,41,6.24e-07,0.000202
+vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),longer,100,0.470,0.810,0.340,7,41,6.24e-07,0.000217
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),new_combo,100,0.950,0.990,0.040,1,5,0.219,1
-vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),new_order,50,0.780,1.000,0.220,0,11,0.000977,0.282
+vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),new_order,50,0.780,1.000,0.220,0,11,0.000977,0.303
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),all,415,0.834,0.952,0.118,8,57,3.16e-10,1.09e-07
-vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),longer,100,0.720,0.260,-0.460,48,2,2.27e-12,8.02e-10
+vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 0),talkie-web python fine-tuned on 500 (seed 0),all,415,0.834,0.952,0.118,8,57,3.16e-10,1.17e-07
+vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),longer,100,0.720,0.260,-0.460,48,2,2.27e-12,8.68e-10
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),new_combo,100,0.990,0.980,-0.010,2,1,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),new_order,50,1.000,0.840,-0.160,8,0,0.00781,1
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),all,415,0.930,0.798,-0.133,58,3,3.29e-14,1.17e-11
-vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python fine-tuned on 500 (seed 2),longer,100,0.990,0.790,-0.200,20,0,1.91e-06,0.000607
+vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 1),talkie-web python fine-tuned on 500 (seed 1),all,415,0.930,0.798,-0.133,58,3,3.29e-14,1.27e-11
+vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python fine-tuned on 500 (seed 2),longer,100,0.990,0.790,-0.200,20,0,1.91e-06,0.000652
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python fine-tuned on 500 (seed 2),new_combo,100,0.990,1.000,0.010,0,1,1,1
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python fine-tuned on 500 (seed 2),new_order,50,0.920,1.000,0.080,0,4,0.125,1
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python fine-tuned on 500 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
@@ -277,10 +295,10 @@ vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python f
 vintage_vs_web,talkie-1930 python fine-tuned on 500 (seed 2),talkie-web python fine-tuned on 500 (seed 2),all,415,0.986,0.949,-0.036,20,5,0.00408,1
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),longer,100,0.920,0.800,-0.120,17,5,0.0169,1
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),new_combo,100,0.990,0.940,-0.050,5,0,0.0625,1
-vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),new_order,50,0.960,0.680,-0.280,15,1,0.000519,0.152
+vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),new_order,50,0.960,0.680,-0.280,15,1,0.000519,0.163
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),seen,100,1.000,0.960,-0.040,4,0,0.125,1
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),all,415,0.973,0.889,-0.084,41,6,1.77e-07,5.79e-05
+vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 0),talkie-web python fine-tuned on 50 (seed 0),all,415,0.973,0.889,-0.084,41,6,1.77e-07,6.22e-05
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 1),talkie-web python fine-tuned on 50 (seed 1),longer,100,0.730,0.690,-0.040,16,12,0.572,1
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 1),talkie-web python fine-tuned on 50 (seed 1),new_combo,100,0.940,0.970,0.030,2,5,0.453,1
 vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 1),talkie-web python fine-tuned on 50 (seed 1),new_order,50,0.720,0.860,0.140,0,7,0.0156,1
@@ -296,9 +314,9 @@ vintage_vs_web,talkie-1930 python fine-tuned on 50 (seed 2),talkie-web python fi
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),longer,100,0.080,0.030,-0.050,6,1,0.125,1
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),new_combo,100,0.440,0.310,-0.130,20,7,0.0192,1
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),new_order,50,0.120,0.180,0.060,3,6,0.508,1
-vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),seen,100,0.560,0.300,-0.260,26,0,2.98e-08,9.95e-06
+vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),seen,100,0.560,0.300,-0.260,26,0,2.98e-08,1.07e-05
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),single,65,0.554,0.692,0.138,1,10,0.0117,1
-vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),all,415,0.361,0.284,-0.077,56,24,0.000452,0.133
+vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 0),talkie-web python fine-tuned on 8 (seed 0),all,415,0.361,0.284,-0.077,56,24,0.000452,0.143
 prompt_vs_finetune,talkie-1930 python 8-shot fixed,talkie-1930 python fine-tuned on 8 (seed 0),longer,100,0.030,0.080,0.050,0,5,0.0625,1
 prompt_vs_finetune,talkie-1930 python 8-shot fixed,talkie-1930 python fine-tuned on 8 (seed 0),new_combo,100,0.200,0.440,0.240,2,26,3.03e-06,0.000606
 prompt_vs_finetune,talkie-1930 python 8-shot fixed,talkie-1930 python fine-tuned on 8 (seed 0),new_order,50,0.000,0.120,0.120,0,6,0.0312,1
@@ -309,7 +327,7 @@ vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fin
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fine-tuned on 8 (seed 1),new_combo,100,0.370,0.350,-0.020,18,16,0.864,1
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fine-tuned on 8 (seed 1),new_order,50,0.120,0.240,0.120,0,6,0.0312,1
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fine-tuned on 8 (seed 1),seen,100,0.400,0.410,0.010,7,8,1,1
-vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fine-tuned on 8 (seed 1),single,65,0.769,0.462,-0.308,20,0,1.91e-06,0.000607
+vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fine-tuned on 8 (seed 1),single,65,0.769,0.462,-0.308,20,0,1.91e-06,0.000652
 vintage_vs_web,talkie-1930 python fine-tuned on 8 (seed 1),talkie-web python fine-tuned on 8 (seed 1),all,415,0.345,0.292,-0.053,54,32,0.023,1
 prompt_vs_finetune,talkie-1930 python 8-shot fixed,talkie-1930 python fine-tuned on 8 (seed 1),longer,100,0.030,0.100,0.070,0,7,0.0156,1
 prompt_vs_finetune,talkie-1930 python 8-shot fixed,talkie-1930 python fine-tuned on 8 (seed 1),new_combo,100,0.200,0.370,0.170,4,21,0.000911,0.166
@@ -332,21 +350,21 @@ prompt_vs_finetune,talkie-1930 python 8-shot fixed,talkie-1930 python fine-tuned
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,longer,100,0.000,0.030,0.030,0,3,0.25,1
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,new_combo,100,0.110,0.070,-0.040,10,6,0.454,1
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,new_order,50,0.000,0.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,seen,100,0.470,0.160,-0.310,42,11,2.25e-05,0.00694
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,single,65,0.523,0.138,-0.385,33,8,0.000112,0.0342
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,all,415,0.222,0.084,-0.137,85,28,7.34e-08,2.43e-05
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,seen,100,0.470,0.160,-0.310,42,11,2.25e-05,0.00748
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,single,65,0.523,0.138,-0.385,33,8,0.000112,0.0368
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,all,415,0.222,0.084,-0.137,85,28,7.34e-08,2.61e-05
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,longer,100,0.010,0.050,0.040,1,5,0.219,1
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,new_combo,100,0.090,0.060,-0.030,9,6,0.607,1
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,new_order,50,0.000,0.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,seen,100,0.480,0.100,-0.380,47,9,2.57e-07,8.36e-05
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,single,65,0.477,0.123,-0.354,31,8,0.000294,0.0873
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,all,415,0.214,0.070,-0.145,88,28,2.09e-08,7e-06
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,seen,100,0.480,0.100,-0.380,47,9,2.57e-07,8.97e-05
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,single,65,0.477,0.123,-0.354,31,8,0.000294,0.0935
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,all,415,0.214,0.070,-0.145,88,28,2.09e-08,7.54e-06
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,longer,100,0.000,0.030,0.030,0,3,0.25,1
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,new_combo,100,0.110,0.040,-0.070,10,3,0.0923,1
 vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,new_order,50,0.000,0.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,seen,100,0.520,0.130,-0.390,47,8,8.07e-08,2.66e-05
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,single,65,0.569,0.108,-0.462,37,7,5.3e-06,0.00166
-vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,all,415,0.241,0.065,-0.176,94,21,3.24e-12,1.14e-09
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,seen,100,0.520,0.130,-0.390,47,8,8.07e-08,2.86e-05
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,single,65,0.569,0.108,-0.462,37,7,5.3e-06,0.00179
+vintage_vs_web,talkie-1930 python 2-shot covering,talkie-web python 2-shot covering,all,415,0.241,0.065,-0.176,94,21,3.24e-12,1.24e-09
 vintage_vs_web,talkie-1930 python 2-shot fixed,talkie-web python 2-shot fixed,longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 python 2-shot fixed,talkie-web python 2-shot fixed,new_combo,100,0.030,0.020,-0.010,3,2,1,1
 vintage_vs_web,talkie-1930 python 2-shot fixed,talkie-web python 2-shot fixed,new_order,50,0.120,0.120,0.000,0,0,1,1
@@ -356,21 +374,21 @@ vintage_vs_web,talkie-1930 python 2-shot fixed,talkie-web python 2-shot fixed,al
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,longer,100,0.020,0.010,-0.010,2,1,1,1
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_combo,100,0.140,0.030,-0.110,13,2,0.00739,1
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_order,50,0.040,0.000,-0.040,2,0,0.5,1
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,seen,100,0.410,0.150,-0.260,36,10,0.000156,0.0471
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,single,65,0.477,0.015,-0.462,31,1,1.54e-08,5.16e-06
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,all,415,0.217,0.048,-0.169,84,14,2.46e-13,8.75e-11
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,seen,100,0.410,0.150,-0.260,36,10,0.000156,0.0507
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,single,65,0.477,0.015,-0.462,31,1,1.54e-08,5.56e-06
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,all,415,0.217,0.048,-0.169,84,14,2.46e-13,9.46e-11
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,longer,100,0.030,0.020,-0.010,3,2,1,1
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_combo,100,0.160,0.030,-0.130,14,1,0.000977,0.282
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_combo,100,0.160,0.030,-0.130,14,1,0.000977,0.303
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_order,50,0.040,0.000,-0.040,2,0,0.5,1
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,seen,100,0.450,0.070,-0.380,44,6,3.24e-08,1.08e-05
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,single,65,0.446,0.031,-0.415,28,1,1.12e-07,3.68e-05
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,all,415,0.229,0.034,-0.195,91,10,1.7e-17,6.18e-15
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,seen,100,0.450,0.070,-0.380,44,6,3.24e-08,1.16e-05
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,single,65,0.446,0.031,-0.415,28,1,1.12e-07,3.95e-05
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,all,415,0.229,0.034,-0.195,91,10,1.7e-17,6.69e-15
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,longer,100,0.010,0.010,0.000,1,1,1,1
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_combo,100,0.140,0.040,-0.100,14,4,0.0309,1
 vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,new_order,50,0.100,0.000,-0.100,5,0,0.0625,1
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,seen,100,0.410,0.090,-0.320,39,7,1.83e-06,0.000584
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,single,65,0.538,0.031,-0.508,35,2,1.02e-08,3.45e-06
-vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,all,415,0.231,0.039,-0.193,94,14,1.01e-15,3.63e-13
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,seen,100,0.410,0.090,-0.320,39,7,1.83e-06,0.000628
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,single,65,0.538,0.031,-0.508,35,2,1.02e-08,3.72e-06
+vintage_vs_web,talkie-1930 python 4-shot covering,talkie-web python 4-shot covering,all,415,0.231,0.039,-0.193,94,14,1.01e-15,3.93e-13
 vintage_vs_web,talkie-1930 python 4-shot fixed,talkie-web python 4-shot fixed,longer,100,0.000,0.010,0.010,0,1,1,1
 vintage_vs_web,talkie-1930 python 4-shot fixed,talkie-web python 4-shot fixed,new_combo,100,0.040,0.010,-0.030,3,0,0.25,1
 vintage_vs_web,talkie-1930 python 4-shot fixed,talkie-web python 4-shot fixed,new_order,50,0.000,0.000,0.000,0,0,1,1
@@ -381,32 +399,32 @@ vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot cover
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_combo,100,0.160,0.110,-0.050,13,8,0.383,1
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_order,50,0.180,0.120,-0.060,5,2,0.453,1
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,seen,100,0.490,0.430,-0.060,26,20,0.461,1
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,single,65,0.492,0.185,-0.308,22,2,3.59e-05,0.011
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,single,65,0.492,0.185,-0.308,22,2,3.59e-05,0.0119
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,all,415,0.258,0.195,-0.063,66,40,0.0148,1
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,longer,100,0.020,0.110,0.090,2,11,0.0225,1
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_combo,100,0.190,0.100,-0.090,17,8,0.108,1
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_order,50,0.140,0.060,-0.080,5,1,0.219,1
 vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,seen,100,0.460,0.350,-0.110,27,16,0.126,1
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,single,65,0.508,0.215,-0.292,25,6,0.000878,0.255
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,all,415,0.258,0.176,-0.082,76,42,0.00224,0.628
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,longer,62,0.000,0.048,0.048,0,3,0.25,1
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_combo,94,0.149,0.213,0.064,7,13,0.263,1
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_order,45,0.111,0.133,0.022,1,2,1,1
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,seen,88,0.477,0.420,-0.057,21,16,0.511,1
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,single,63,0.460,0.190,-0.270,23,6,0.00232,0.646
-vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,all,352,0.256,0.222,-0.034,52,40,0.251,1
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,single,65,0.508,0.215,-0.292,25,6,0.000878,0.274
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,all,415,0.258,0.176,-0.082,76,42,0.00224,0.675
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,longer,100,0.010,0.060,0.050,1,6,0.125,1
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_combo,100,0.160,0.210,0.050,8,13,0.383,1
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,new_order,50,0.100,0.120,0.020,1,2,1,1
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,seen,100,0.470,0.400,-0.070,24,17,0.349,1
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,single,65,0.462,0.200,-0.262,24,7,0.00333,0.995
+vintage_vs_web,talkie-1930 python 8-shot covering,talkie-web python 8-shot covering,all,415,0.239,0.207,-0.031,58,45,0.237,1
 vintage_vs_web,talkie-1930 python 8-shot fixed,talkie-web python 8-shot fixed,longer,100,0.030,0.060,0.030,3,6,0.508,1
 vintage_vs_web,talkie-1930 python 8-shot fixed,talkie-web python 8-shot fixed,new_combo,100,0.200,0.200,0.000,16,16,1,1
 vintage_vs_web,talkie-1930 python 8-shot fixed,talkie-web python 8-shot fixed,new_order,50,0.000,0.180,0.180,0,9,0.00391,1
 vintage_vs_web,talkie-1930 python 8-shot fixed,talkie-web python 8-shot fixed,seen,100,0.290,0.210,-0.080,19,11,0.2,1
 vintage_vs_web,talkie-1930 python 8-shot fixed,talkie-web python 8-shot fixed,single,65,0.446,0.431,-0.015,21,20,1,1
 vintage_vs_web,talkie-1930 python 8-shot fixed,talkie-web python 8-shot fixed,all,415,0.195,0.202,0.007,59,62,0.856,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.010,0.150,0.140,1,15,0.000519,0.152
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.100,0.350,0.250,2,27,1.62e-06,0.00052
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.010,0.150,0.140,1,15,0.000519,0.163
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.100,0.350,0.250,2,27,1.62e-06,0.000559
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.140,0.280,0.140,3,10,0.0923,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.480,0.840,0.360,2,38,1.49e-09,5.11e-07
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.480,0.840,0.360,2,38,1.49e-09,5.5e-07
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.569,0.585,0.015,9,10,1,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.248,0.448,0.200,17,100,1.73e-15,6.18e-13
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.248,0.448,0.200,17,100,1.73e-15,6.68e-13
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,longer,100,0.010,0.010,0.000,1,1,1,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_combo,100,0.160,0.100,-0.060,6,0,0.0312,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_order,50,0.180,0.140,-0.040,4,2,0.688,1
@@ -420,11 +438,11 @@ header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,single,65,0.569,0.569,0.000,0,0,1,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,all,415,0.260,0.248,-0.012,7,2,0.18,1
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.030,0.100,0.070,2,9,0.0654,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.140,0.390,0.250,7,32,7.03e-05,0.0215
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.140,0.390,0.250,7,32,7.03e-05,0.0231
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.080,0.200,0.120,3,9,0.146,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.480,0.760,0.280,6,34,8.36e-06,0.0026
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.480,0.760,0.280,6,34,8.36e-06,0.0028
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.492,0.569,0.077,10,15,0.424,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.243,0.414,0.171,28,99,1.72e-10,5.96e-08
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.243,0.414,0.171,28,99,1.72e-10,6.42e-08
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,longer,100,0.020,0.030,0.010,0,1,1,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_combo,100,0.190,0.140,-0.050,9,4,0.267,1
 header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_order,50,0.140,0.080,-0.060,5,2,0.453,1
@@ -437,18 +455,36 @@ header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,seen,100,0.470,0.480,0.010,0,1,1,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,single,65,0.508,0.492,-0.015,2,1,1,1
 header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,all,415,0.246,0.243,-0.002,7,6,1,1
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.010,0.090,0.080,0,8,0.00781,1
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.150,0.360,0.210,3,24,4.92e-05,0.0162
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.080,0.180,0.100,1,6,0.125,1
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.460,0.780,0.320,3,35,6.68e-08,2.39e-05
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.569,0.585,0.015,11,12,1,1
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.248,0.410,0.161,18,85,1.36e-11,5.18e-09
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,longer,100,0.010,0.010,0.000,0,0,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_combo,100,0.160,0.150,-0.010,5,4,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_order,50,0.100,0.080,-0.020,2,1,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,seen,100,0.470,0.460,-0.010,5,4,1,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,single,65,0.462,0.569,0.108,2,9,0.0654,1
+header_ablation,talkie-1930 python 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,all,415,0.239,0.248,0.010,14,18,0.597,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,longer,100,0.010,0.010,0.000,0,0,1,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_combo,100,0.180,0.150,-0.030,3,0,0.25,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,new_order,50,0.080,0.080,0.000,0,0,1,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,seen,100,0.440,0.460,0.020,0,2,0.5,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,single,65,0.569,0.569,0.000,1,1,1,1
+header_ablation,talkie-1930 renamed 8-shot covering,talkie-1930 renamed-pyheader 8-shot covering,all,415,0.251,0.248,-0.002,4,3,1,1
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,longer,100,0.010,0.020,0.010,0,1,1,1
 vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_combo,100,0.150,0.260,0.110,2,13,0.00739,1
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_order,50,0.000,0.220,0.220,0,11,0.000977,0.282
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,seen,100,0.210,0.440,0.230,0,23,2.38e-07,7.77e-05
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,single,65,0.323,0.600,0.277,2,20,0.000121,0.0368
-vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,all,415,0.140,0.294,0.154,4,68,4.62e-16,1.67e-13
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_order,50,0.000,0.220,0.220,0,11,0.000977,0.303
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,seen,100,0.210,0.440,0.230,0,23,2.38e-07,8.34e-05
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,single,65,0.323,0.600,0.277,2,20,0.000121,0.0396
+vintage_vs_web,talkie-1930 renamed-pyheader 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,all,415,0.140,0.294,0.154,4,68,4.62e-16,1.81e-13
 header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,longer,100,0.030,0.010,-0.020,2,0,0.5,1
 header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,new_combo,100,0.200,0.150,-0.050,5,0,0.0625,1
 header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,new_order,50,0.000,0.000,0.000,0,0,1,1
-header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,seen,100,0.290,0.210,-0.080,8,0,0.00781,0.953
+header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,seen,100,0.290,0.210,-0.080,8,0,0.00781,1
 header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,single,65,0.446,0.323,-0.123,12,4,0.0768,1
-header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,all,415,0.195,0.140,-0.055,27,4,3.4e-05,0.00431
+header_ablation,talkie-1930 python 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,all,415,0.195,0.140,-0.055,27,4,3.4e-05,0.00574
 header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,longer,100,0.010,0.010,0.000,0,0,1,1
 header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,new_combo,100,0.130,0.150,0.020,0,2,0.5,1
 header_ablation,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed-pyheader 8-shot fixed,new_order,50,0.000,0.000,0.000,0,0,1,1
@@ -526,7 +562,7 @@ python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 0),talkie-1930 rename
 python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 0),talkie-1930 renamed fine-tuned on 4 (seed 0),new_order,50,0.100,0.000,-0.100,5,0,0.0625,1
 python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 0),talkie-1930 renamed fine-tuned on 4 (seed 0),seen,100,0.170,0.100,-0.070,7,0,0.0156,1
 python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 0),talkie-1930 renamed fine-tuned on 4 (seed 0),single,65,0.323,0.246,-0.077,6,1,0.125,1
-python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 0),talkie-1930 renamed fine-tuned on 4 (seed 0),all,415,0.118,0.070,-0.048,22,2,3.59e-05,0.0128
+python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 0),talkie-1930 renamed fine-tuned on 4 (seed 0),all,415,0.118,0.070,-0.048,22,2,3.59e-05,0.0135
 vintage_vs_web,talkie-1930 renamed fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),new_combo,100,0.070,0.050,-0.020,5,3,0.727,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),new_order,50,0.000,0.000,0.000,0,0,1,1
@@ -562,68 +598,68 @@ python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 2),talkie-1930 rename
 python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 2),talkie-1930 renamed fine-tuned on 4 (seed 2),new_order,50,0.100,0.000,-0.100,5,0,0.0625,1
 python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 2),talkie-1930 renamed fine-tuned on 4 (seed 2),seen,100,0.150,0.100,-0.050,6,1,0.125,1
 python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 2),talkie-1930 renamed fine-tuned on 4 (seed 2),single,65,0.308,0.246,-0.062,5,1,0.219,1
-python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 2),talkie-1930 renamed fine-tuned on 4 (seed 2),all,415,0.113,0.075,-0.039,18,2,0.000402,0.138
-vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),longer,100,0.910,0.530,-0.380,40,2,4.11e-10,1.41e-07
+python_vs_renamed,talkie-1930 python fine-tuned on 4 (seed 2),talkie-1930 renamed fine-tuned on 4 (seed 2),all,415,0.113,0.075,-0.039,18,2,0.000402,0.146
+vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),longer,100,0.910,0.530,-0.380,40,2,4.11e-10,1.52e-07
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),new_combo,100,0.980,1.000,0.020,0,2,0.5,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),new_order,50,0.860,0.980,0.120,0,6,0.0312,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),all,415,0.957,0.884,-0.072,40,10,2.39e-05,0.00735
-python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),longer,100,0.470,0.910,0.440,1,45,1.34e-12,5.12e-10
+vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),all,415,0.957,0.884,-0.072,40,10,2.39e-05,0.00792
+python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),longer,100,0.470,0.910,0.440,1,45,1.34e-12,5.45e-10
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),new_combo,100,0.950,0.980,0.030,0,3,0.25,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),new_order,50,0.780,0.860,0.080,3,7,0.344,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),all,415,0.834,0.957,0.123,4,55,1.7e-12,6.49e-10
-vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),longer,100,0.910,0.510,-0.400,41,1,1.96e-11,6.84e-09
+python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 0),talkie-1930 renamed fine-tuned on 500 (seed 0),all,415,0.834,0.957,0.123,4,55,1.7e-12,6.91e-10
+vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),longer,100,0.910,0.510,-0.400,41,1,1.96e-11,7.39e-09
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),new_combo,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),new_order,50,0.980,1.000,0.020,0,1,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),all,415,0.976,0.882,-0.094,41,2,2.15e-10,7.45e-08
-python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),longer,100,0.720,0.910,0.190,3,22,0.000157,0.0543
+vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),all,415,0.976,0.882,-0.094,41,2,2.15e-10,8.03e-08
+python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),longer,100,0.720,0.910,0.190,3,22,0.000157,0.0574
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),new_combo,100,0.990,1.000,0.010,0,1,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),new_order,50,1.000,0.980,-0.020,1,0,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),all,415,0.930,0.976,0.046,4,23,0.000311,0.107
-vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),longer,100,0.020,0.540,0.520,0,52,4.44e-16,1.61e-13
+python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 1),talkie-1930 renamed fine-tuned on 500 (seed 1),all,415,0.930,0.976,0.046,4,23,0.000311,0.113
+vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),longer,100,0.020,0.540,0.520,0,52,4.44e-16,1.74e-13
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),new_combo,100,0.960,0.980,0.020,0,2,0.5,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),new_order,50,0.980,0.980,0.000,1,1,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),all,415,0.752,0.882,0.130,1,55,1.58e-15,5.68e-13
-python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),longer,100,0.990,0.020,-0.970,97,0,1.26e-29,5.04e-27
+vintage_vs_web,talkie-1930 renamed fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),all,415,0.752,0.882,0.130,1,55,1.58e-15,6.14e-13
+python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),longer,100,0.990,0.020,-0.970,97,0,1.26e-29,5.4e-27
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),new_combo,100,0.990,0.960,-0.030,4,1,0.375,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),new_order,50,0.920,0.980,0.060,1,4,0.375,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),all,415,0.986,0.752,-0.234,102,5,1.38e-24,5.48e-22
+python_vs_renamed,talkie-1930 python fine-tuned on 500 (seed 2),talkie-1930 renamed fine-tuned on 500 (seed 2),all,415,0.986,0.752,-0.234,102,5,1.38e-24,5.88e-22
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),longer,100,0.440,0.550,0.110,13,24,0.0989,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),new_combo,100,0.940,0.980,0.040,1,5,0.219,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),new_order,50,0.760,0.860,0.100,1,6,0.125,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),seen,100,0.980,0.960,-0.020,2,0,0.5,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),all,415,0.817,0.860,0.043,17,35,0.0175,1
-python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),longer,100,0.920,0.440,-0.480,48,0,7.11e-15,2.75e-12
+python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),longer,100,0.920,0.440,-0.480,48,0,7.11e-15,2.93e-12
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),new_combo,100,0.990,0.940,-0.050,6,1,0.125,1
-python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),new_order,50,0.960,0.760,-0.200,10,0,0.00195,0.65
+python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),new_order,50,0.960,0.760,-0.200,10,0,0.00195,0.686
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),seen,100,1.000,0.980,-0.020,2,0,0.5,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),all,415,0.973,0.817,-0.157,66,1,9.22e-19,3.61e-16
-vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),longer,100,0.530,0.860,0.330,1,34,2.1e-09,7.12e-07
+python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 0),talkie-1930 renamed fine-tuned on 50 (seed 0),all,415,0.973,0.817,-0.157,66,1,9.22e-19,3.86e-16
+vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),longer,100,0.530,0.860,0.330,1,34,2.1e-09,7.67e-07
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),new_combo,100,0.930,0.950,0.020,2,4,0.688,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),new_order,50,0.660,0.860,0.200,0,10,0.00195,0.551
+vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),new_order,50,0.660,0.860,0.200,0,10,0.00195,0.592
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),seen,100,0.980,1.000,0.020,0,2,0.5,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),all,415,0.824,0.937,0.113,3,50,5.52e-12,1.94e-09
-python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),longer,100,0.730,0.530,-0.200,27,7,0.000821,0.276
+vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),all,415,0.824,0.937,0.113,3,50,5.52e-12,2.1e-09
+python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),longer,100,0.730,0.530,-0.200,27,7,0.000821,0.292
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),new_combo,100,0.940,0.930,-0.010,3,2,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),new_order,50,0.720,0.660,-0.060,5,2,0.453,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),seen,100,0.950,0.980,0.030,2,5,0.453,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 1),talkie-1930 renamed fine-tuned on 50 (seed 1),all,415,0.875,0.824,-0.051,37,16,0.00549,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),longer,100,0.840,0.580,-0.260,30,4,6.16e-06,0.00192
+vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),longer,100,0.840,0.580,-0.260,30,4,6.16e-06,0.00207
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),new_combo,100,0.940,0.930,-0.010,5,4,1,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),new_order,50,0.700,0.800,0.100,3,8,0.227,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
@@ -631,16 +667,16 @@ vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed 
 vintage_vs_web,talkie-1930 renamed fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),all,415,0.911,0.858,-0.053,38,16,0.00384,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),longer,100,0.870,0.840,-0.030,11,8,0.648,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),new_combo,100,1.000,0.940,-0.060,6,0,0.0312,1
-python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),new_order,50,0.940,0.700,-0.240,12,0,0.000488,0.167
+python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),new_order,50,0.940,0.700,-0.240,12,0,0.000488,0.177
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),all,415,0.961,0.911,-0.051,29,8,0.000753,0.254
+python_vs_renamed,talkie-1930 python fine-tuned on 50 (seed 2),talkie-1930 renamed fine-tuned on 50 (seed 2),all,415,0.961,0.911,-0.051,29,8,0.000753,0.268
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),longer,100,0.020,0.080,0.060,0,6,0.0312,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),new_combo,100,0.260,0.380,0.120,6,18,0.0227,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),new_order,50,0.100,0.260,0.160,0,8,0.00781,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),seen,100,0.300,0.430,0.130,0,13,0.000244,0.0732
-vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),single,65,0.600,0.769,0.169,0,11,0.000977,0.282
-vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),all,415,0.246,0.366,0.120,6,56,2.97e-11,1.04e-08
+vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),seen,100,0.300,0.430,0.130,0,13,0.000244,0.0784
+vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),single,65,0.600,0.769,0.169,0,11,0.000977,0.303
+vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),all,415,0.246,0.366,0.120,6,56,2.97e-11,1.12e-08
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 0),longer,100,0.010,0.020,0.010,0,1,1,1
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 0),new_combo,100,0.130,0.260,0.130,1,14,0.000977,0.175
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 0),new_order,50,0.000,0.100,0.100,0,5,0.0625,1
@@ -648,16 +684,16 @@ prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tun
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 0),single,65,0.354,0.600,0.246,7,23,0.00522,0.867
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 0),all,415,0.142,0.246,0.104,8,51,9.05e-09,1.89e-06
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),longer,100,0.080,0.020,-0.060,6,0,0.0312,1
-python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),new_combo,100,0.440,0.260,-0.180,22,4,0.000534,0.18
+python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),new_combo,100,0.440,0.260,-0.180,22,4,0.000534,0.191
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),new_order,50,0.120,0.100,-0.020,1,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),seen,100,0.560,0.300,-0.260,26,0,2.98e-08,1.11e-05
+python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),seen,100,0.560,0.300,-0.260,26,0,2.98e-08,1.17e-05
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),single,65,0.554,0.600,0.046,0,3,0.25,1
-python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),all,415,0.361,0.246,-0.116,55,7,2.43e-10,9.16e-08
+python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 0),talkie-1930 renamed fine-tuned on 8 (seed 0),all,415,0.361,0.246,-0.116,55,7,2.43e-10,9.72e-08
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),longer,100,0.010,0.040,0.030,0,3,0.25,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),new_combo,100,0.230,0.310,0.080,5,13,0.0963,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),new_order,50,0.160,0.260,0.100,2,7,0.18,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),seen,100,0.340,0.290,-0.050,7,2,0.18,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),single,65,0.754,0.538,-0.215,14,0,0.000122,0.037
+vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),single,65,0.754,0.538,-0.215,14,0,0.000122,0.0398
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),all,415,0.277,0.270,-0.007,28,25,0.784,1
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 1),longer,100,0.010,0.010,0.000,0,0,1,1
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 1),new_combo,100,0.130,0.230,0.100,2,12,0.0129,1
@@ -670,13 +706,13 @@ python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 1),talkie-1930 rename
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 1),talkie-1930 renamed fine-tuned on 8 (seed 1),new_order,50,0.120,0.160,0.040,1,3,0.625,1
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 1),talkie-1930 renamed fine-tuned on 8 (seed 1),seen,100,0.400,0.340,-0.060,7,1,0.0703,1
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 1),talkie-1930 renamed fine-tuned on 8 (seed 1),single,65,0.769,0.754,-0.015,1,0,1,1
-python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 1),talkie-1930 renamed fine-tuned on 8 (seed 1),all,415,0.345,0.277,-0.067,39,11,9.02e-05,0.0316
+python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 1),talkie-1930 renamed fine-tuned on 8 (seed 1),all,415,0.345,0.277,-0.067,39,11,9.02e-05,0.0334
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),longer,100,0.070,0.100,0.030,1,4,0.375,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),new_combo,100,0.290,0.390,0.100,4,14,0.0309,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),new_order,50,0.100,0.220,0.120,1,7,0.0703,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),seen,100,0.360,0.470,0.110,1,12,0.00342,0.947
+vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),seen,100,0.360,0.470,0.110,1,12,0.00342,1
 vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),single,65,0.462,0.585,0.123,0,8,0.00781,1
-vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),all,415,0.258,0.349,0.092,7,45,6.97e-08,2.32e-05
+vintage_vs_web,talkie-1930 renamed fine-tuned on 8 (seed 2),talkie-web renamed fine-tuned on 8 (seed 2),all,415,0.258,0.349,0.092,7,45,6.97e-08,2.48e-05
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 2),longer,100,0.010,0.070,0.060,0,6,0.0312,1
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 2),new_combo,100,0.130,0.290,0.160,3,19,0.000855,0.157
 prompt_vs_finetune,talkie-1930 renamed 8-shot fixed,talkie-1930 renamed fine-tuned on 8 (seed 2),new_order,50,0.000,0.100,0.100,0,5,0.0625,1
@@ -687,12 +723,12 @@ python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 rename
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),new_combo,100,0.330,0.290,-0.040,11,7,0.481,1
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),new_order,50,0.140,0.100,-0.040,2,0,0.5,1
 python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),seen,100,0.460,0.360,-0.100,15,5,0.0414,1
-python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),single,65,0.646,0.462,-0.185,12,0,0.000488,0.167
-python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),all,415,0.325,0.258,-0.067,45,17,0.000497,0.169
+python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),single,65,0.646,0.462,-0.185,12,0,0.000488,0.177
+python_vs_renamed,talkie-1930 python fine-tuned on 8 (seed 2),talkie-1930 renamed fine-tuned on 8 (seed 2),all,415,0.325,0.258,-0.067,45,17,0.000497,0.178
 vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,new_combo,100,0.120,0.120,0.000,9,9,1,1
 vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,new_order,50,0.020,0.020,0.000,0,0,1,1
-vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.520,0.720,0.200,9,29,0.00166,0.471
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.520,0.720,0.200,9,29,0.00166,0.506
 vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.492,0.492,0.000,11,11,1,1
 vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.234,0.282,0.048,29,49,0.0308,1
 python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,longer,100,0.000,0.000,0.000,0,0,1,1
@@ -713,12 +749,18 @@ python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot 
 python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,seen,100,0.480,0.550,0.070,6,13,0.167,1
 python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,single,65,0.477,0.523,0.046,3,6,0.508,1
 python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,all,415,0.214,0.239,0.024,12,22,0.121,1
-python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,longer,42,0.000,0.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,new_combo,99,0.111,0.091,-0.020,3,1,0.625,1
-python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,new_order,49,0.000,0.000,0.000,0,0,1,1
-python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,seen,97,0.515,0.536,0.021,9,11,0.824,1
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,longer,100,0.000,0.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,new_combo,100,0.090,0.190,0.100,2,12,0.0129,1
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,new_order,50,0.000,0.000,0.000,0,0,1,1
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.540,0.640,0.100,17,27,0.174,1
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.585,0.508,-0.077,16,11,0.442,1
+vintage_vs_web,talkie-1930 renamed 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.243,0.280,0.036,35,50,0.128,1
+python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,longer,100,0.000,0.000,0.000,0,0,1,1
+python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,new_combo,100,0.110,0.090,-0.020,3,1,0.625,1
+python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,new_order,50,0.000,0.000,0.000,0,0,1,1
+python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,seen,100,0.520,0.540,0.020,9,11,0.824,1
 python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,single,65,0.569,0.585,0.015,5,6,1,1
-python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,all,352,0.278,0.281,0.003,17,18,1,1
+python_vs_renamed,talkie-1930 python 2-shot covering,talkie-1930 renamed 2-shot covering,all,415,0.241,0.243,0.002,17,18,1,1
 vintage_vs_web,talkie-1930 renamed 2-shot fixed,talkie-web renamed 2-shot fixed,longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed 2-shot fixed,talkie-web renamed 2-shot fixed,new_combo,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed 2-shot fixed,talkie-web renamed 2-shot fixed,new_order,50,0.120,0.180,0.060,0,3,0.25,1
@@ -732,11 +774,11 @@ python_vs_renamed,talkie-1930 python 2-shot fixed,talkie-1930 renamed 2-shot fix
 python_vs_renamed,talkie-1930 python 2-shot fixed,talkie-1930 renamed 2-shot fixed,single,65,0.138,0.123,-0.015,2,1,1,1
 python_vs_renamed,talkie-1930 python 2-shot fixed,talkie-1930 renamed 2-shot fixed,all,415,0.055,0.046,-0.010,5,1,0.219,1
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,longer,100,0.010,0.040,0.030,1,4,0.375,1
-vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.130,0.280,0.150,4,19,0.0026,0.723
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.130,0.280,0.150,4,19,0.0026,0.78
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_order,50,0.040,0.120,0.080,1,5,0.219,1
-vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.510,0.820,0.310,4,35,3.35e-07,0.000109
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.510,0.820,0.310,4,35,3.35e-07,0.000117
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.446,0.554,0.108,7,14,0.189,1
-vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.231,0.376,0.145,17,77,2.7e-10,9.33e-08
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.231,0.376,0.145,17,77,2.7e-10,1.01e-07
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,longer,100,0.020,0.010,-0.010,1,0,1,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,new_combo,100,0.140,0.130,-0.010,4,3,1,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,new_order,50,0.040,0.040,0.000,1,1,1,1
@@ -746,33 +788,45 @@ python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot 
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,longer,100,0.010,0.050,0.040,1,5,0.219,1
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.140,0.290,0.150,5,20,0.00408,1
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_order,50,0.060,0.140,0.080,1,5,0.219,1
-vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.500,0.840,0.340,2,36,5.4e-09,1.83e-06
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.500,0.840,0.340,2,36,5.4e-09,1.97e-06
 vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.523,0.538,0.015,10,11,1,1
-vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.246,0.386,0.140,19,77,1.86e-09,6.35e-07
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.246,0.386,0.140,19,77,1.86e-09,6.83e-07
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,longer,100,0.030,0.010,-0.020,3,1,0.625,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,new_combo,100,0.160,0.140,-0.020,6,4,0.754,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,new_order,50,0.040,0.060,0.020,0,1,1,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,seen,100,0.450,0.500,0.050,1,6,0.125,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,single,65,0.446,0.523,0.077,2,7,0.18,1
 python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,all,415,0.229,0.246,0.017,12,19,0.281,1
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,longer,100,0.050,0.080,0.030,3,6,0.508,1
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.160,0.310,0.150,5,20,0.00408,1
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,new_order,50,0.020,0.100,0.080,0,4,0.125,1
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.520,0.840,0.320,3,35,6.68e-08,2.39e-05
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.538,0.646,0.108,8,15,0.21,1
+vintage_vs_web,talkie-1930 renamed 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.263,0.410,0.147,19,80,4.39e-10,1.62e-07
+python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,longer,100,0.010,0.050,0.040,0,4,0.125,1
+python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,new_combo,100,0.140,0.160,0.020,3,5,0.727,1
+python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,new_order,50,0.100,0.020,-0.080,4,0,0.125,1
+python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,seen,100,0.410,0.520,0.110,2,13,0.00739,1
+python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,single,65,0.538,0.538,0.000,6,6,1,1
+python_vs_renamed,talkie-1930 python 4-shot covering,talkie-1930 renamed 4-shot covering,all,415,0.231,0.263,0.031,15,28,0.066,1
 vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,longer,100,0.000,0.000,0.000,0,0,1,1
 vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,new_combo,100,0.010,0.020,0.010,1,2,1,1
 vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,new_order,50,0.000,0.100,0.100,0,5,0.0625,1
-vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,seen,100,0.000,0.130,0.130,0,13,0.000244,0.0732
-vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,single,65,0.092,0.462,0.369,1,25,8.05e-07,0.000258
-vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,all,415,0.017,0.120,0.104,2,45,1.6e-11,5.63e-09
+vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,seen,100,0.000,0.130,0.130,0,13,0.000244,0.0784
+vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,single,65,0.092,0.462,0.369,1,25,8.05e-07,0.000278
+vintage_vs_web,talkie-1930 renamed 4-shot fixed,talkie-web renamed 4-shot fixed,all,415,0.017,0.120,0.104,2,45,1.6e-11,6.08e-09
 python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,longer,100,0.000,0.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,new_combo,100,0.040,0.010,-0.030,3,0,0.25,1
 python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,new_order,50,0.000,0.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,seen,100,0.040,0.000,-0.040,4,0,0.125,1
 python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,single,65,0.215,0.092,-0.123,8,0,0.00781,1
-python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,all,415,0.053,0.017,-0.036,15,0,6.1e-05,0.0215
+python_vs_renamed,talkie-1930 python 4-shot fixed,talkie-1930 renamed 4-shot fixed,all,415,0.053,0.017,-0.036,15,0,6.1e-05,0.0228
 vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,longer,100,0.040,0.120,0.080,2,10,0.0386,1
-vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.110,0.370,0.260,3,29,2.56e-06,0.000803
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.110,0.370,0.260,3,29,2.56e-06,0.000864
 vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_order,50,0.120,0.260,0.140,3,10,0.0923,1
-vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.500,0.840,0.340,2,36,5.4e-09,1.83e-06
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.500,0.840,0.340,2,36,5.4e-09,1.97e-06
 vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.569,0.723,0.154,6,16,0.0525,1
-vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.260,0.465,0.205,16,101,2.87e-16,1.04e-13
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.260,0.465,0.205,16,101,2.87e-16,1.13e-13
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,longer,100,0.010,0.040,0.030,1,4,0.375,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,new_combo,100,0.160,0.110,-0.050,6,1,0.125,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,new_order,50,0.180,0.120,-0.060,4,1,0.375,1
@@ -780,29 +834,41 @@ python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot 
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,single,65,0.492,0.569,0.077,1,6,0.125,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,all,415,0.258,0.260,0.002,18,19,1,1
 vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,longer,100,0.050,0.110,0.060,3,9,0.146,1
-vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.120,0.410,0.290,5,34,2.43e-06,0.000768
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.120,0.410,0.290,5,34,2.43e-06,0.000826
 vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_order,50,0.100,0.180,0.080,3,7,0.344,1
-vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.470,0.760,0.290,5,34,2.43e-06,0.000768
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.470,0.760,0.290,5,34,2.43e-06,0.000826
 vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.508,0.631,0.123,6,14,0.115,1
-vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.246,0.429,0.183,22,98,1.22e-12,4.32e-10
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.246,0.429,0.183,22,98,1.22e-12,4.67e-10
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,longer,100,0.020,0.050,0.030,0,3,0.25,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,new_combo,100,0.190,0.120,-0.070,9,2,0.0654,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,new_order,50,0.140,0.100,-0.040,4,2,0.688,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,seen,100,0.460,0.470,0.010,6,7,1,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,single,65,0.508,0.508,0.000,4,4,1,1
 python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,all,415,0.258,0.246,-0.012,23,18,0.533,1
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,longer,100,0.010,0.080,0.070,0,7,0.0156,1
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.180,0.390,0.210,5,26,0.000192,0.0621
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,new_order,50,0.080,0.240,0.160,1,9,0.0215,1
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.440,0.810,0.370,1,38,1.46e-10,5.46e-08
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.569,0.692,0.123,8,16,0.152,1
+vintage_vs_web,talkie-1930 renamed 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.251,0.446,0.195,15,96,1.24e-15,4.81e-13
+python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,longer,100,0.010,0.010,0.000,0,0,1,1
+python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,new_combo,100,0.160,0.180,0.020,5,7,0.774,1
+python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,new_order,50,0.100,0.080,-0.020,2,1,1,1
+python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,seen,100,0.470,0.440,-0.030,6,3,0.508,1
+python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,single,65,0.462,0.569,0.108,2,9,0.0654,1
+python_vs_renamed,talkie-1930 python 8-shot covering,talkie-1930 renamed 8-shot covering,all,415,0.239,0.251,0.012,15,20,0.5,1
 vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,longer,100,0.010,0.030,0.020,0,2,0.5,1
-vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,new_combo,100,0.130,0.280,0.150,1,16,0.000275,0.0818
-vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,new_order,50,0.000,0.220,0.220,0,11,0.000977,0.282
-vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,seen,100,0.220,0.390,0.170,0,17,1.53e-05,0.00473
+vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,new_combo,100,0.130,0.280,0.150,1,16,0.000275,0.0876
+vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,new_order,50,0.000,0.220,0.220,0,11,0.000977,0.303
+vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,seen,100,0.220,0.390,0.170,0,17,1.53e-05,0.0051
 vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,single,65,0.354,0.538,0.185,10,22,0.0501,1
-vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,all,415,0.142,0.280,0.137,11,68,3.54e-11,1.23e-08
+vintage_vs_web,talkie-1930 renamed 8-shot fixed,talkie-web renamed 8-shot fixed,all,415,0.142,0.280,0.137,11,68,3.54e-11,1.33e-08
 python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,longer,100,0.030,0.010,-0.020,2,0,0.5,1
 python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,new_combo,100,0.200,0.130,-0.070,7,0,0.0156,1
 python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,new_order,50,0.000,0.000,0.000,0,0,1,1
 python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,seen,100,0.290,0.220,-0.070,7,0,0.0156,1
 python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,single,65,0.446,0.354,-0.092,10,4,0.18,1
-python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,all,415,0.195,0.142,-0.053,26,4,5.95e-05,0.0211
+python_vs_renamed,talkie-1930 python 8-shot fixed,talkie-1930 renamed 8-shot fixed,all,415,0.195,0.142,-0.053,26,4,5.95e-05,0.0222
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.090,0.120,0.030,0,3,0.25,1
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.110,0.140,0.030,1,4,0.375,1
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.120,0.100,-0.020,2,1,1,1
@@ -810,11 +876,11 @@ header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.185,0.231,0.046,1,4,0.375,1
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.195,0.214,0.019,10,18,0.185,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.120,0.120,0.000,7,7,1,1
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.370,0.140,-0.230,25,2,5.65e-06,0.000734
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.370,0.140,-0.230,25,2,5.65e-06,0.000971
 header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.260,0.100,-0.160,9,1,0.0215,1
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.840,0.430,-0.410,45,4,8.23e-10,1.14e-07
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.723,0.231,-0.492,34,2,1.94e-08,2.64e-06
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.465,0.214,-0.251,120,16,6.91e-21,9.88e-19
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.840,0.430,-0.410,45,4,8.23e-10,1.51e-07
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.723,0.231,-0.492,34,2,1.94e-08,3.49e-06
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.465,0.214,-0.251,120,16,6.91e-21,1.32e-18
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.110,0.140,0.030,0,3,0.25,1
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.100,0.150,0.050,1,6,0.125,1
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.060,0.080,0.020,0,1,1,1
@@ -822,17 +888,29 @@ header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.215,0.215,0.000,1,1,1,1
 header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.176,0.200,0.024,6,16,0.0525,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.110,0.140,0.030,4,7,0.549,1
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.410,0.150,-0.260,30,4,6.16e-06,0.000789
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.410,0.150,-0.260,30,4,6.16e-06,0.00105
 header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.180,0.080,-0.100,6,1,0.125,1
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.760,0.360,-0.400,41,1,1.96e-11,2.74e-09
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.631,0.215,-0.415,31,4,3.47e-06,0.000454
-header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.429,0.200,-0.229,112,17,2.45e-18,3.45e-16
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.760,0.360,-0.400,41,1,1.96e-11,3.64e-09
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.631,0.215,-0.415,31,4,3.47e-06,0.0006
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.429,0.200,-0.229,112,17,2.45e-18,4.62e-16
+header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.060,0.060,0.000,0,0,1,1
+header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.210,0.250,0.040,2,6,0.289,1
+header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.120,0.160,0.040,2,4,0.688,1
+header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.400,0.450,0.050,2,7,0.18,1
+header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.200,0.185,-0.015,2,1,1,1
+header_ablation,talkie-web python 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.207,0.231,0.024,8,18,0.0755,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,longer,100,0.080,0.060,-0.020,7,5,0.774,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_combo,100,0.390,0.250,-0.140,20,6,0.00936,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,new_order,50,0.240,0.160,-0.080,7,3,0.344,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,seen,100,0.810,0.450,-0.360,38,2,1.49e-09,2.72e-07
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,single,65,0.692,0.185,-0.508,36,3,3.61e-08,6.46e-06
+header_ablation,talkie-web renamed 8-shot covering,talkie-web python-plainheader 8-shot covering,all,415,0.446,0.231,-0.214,108,19,2.65e-16,4.99e-14
 header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,longer,100,0.060,0.070,0.010,1,2,1,1
 header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_combo,100,0.200,0.280,0.080,1,9,0.0215,1
 header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_order,50,0.180,0.200,0.020,1,2,1,1
-header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,seen,100,0.210,0.350,0.140,0,14,0.000122,0.0151
+header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,seen,100,0.210,0.350,0.140,0,14,0.000122,0.0203
 header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,single,65,0.431,0.523,0.092,0,6,0.0312,1
-header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,all,415,0.202,0.275,0.072,3,33,2.27e-07,3.02e-05
+header_ablation,talkie-web python 8-shot fixed,talkie-web python-plainheader 8-shot fixed,all,415,0.202,0.275,0.072,3,33,2.27e-07,4e-05
 header_ablation,talkie-web renamed 8-shot fixed,talkie-web python-plainheader 8-shot fixed,longer,100,0.030,0.070,0.040,1,5,0.219,1
 header_ablation,talkie-web renamed 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_combo,100,0.280,0.280,0.000,15,15,1,1
 header_ablation,talkie-web renamed 8-shot fixed,talkie-web python-plainheader 8-shot fixed,new_order,50,0.220,0.200,-0.020,7,6,1,1
@@ -894,11 +972,11 @@ prompt_vs_finetune,talkie-web python 8-shot fixed,talkie-web python fine-tuned o
 prompt_vs_finetune,talkie-web python 8-shot fixed,talkie-web python fine-tuned on 8 (seed 2),single,65,0.431,0.615,0.185,10,22,0.0501,1
 prompt_vs_finetune,talkie-web python 8-shot fixed,talkie-web python fine-tuned on 8 (seed 2),all,415,0.202,0.304,0.101,44,86,0.00029,0.0539
 header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.090,0.150,0.060,4,10,0.18,1
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.110,0.350,0.240,1,25,8.05e-07,0.000106
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.110,0.350,0.240,1,25,8.05e-07,0.000141
 header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.120,0.280,0.160,2,10,0.0386,1
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.430,0.840,0.410,4,45,8.23e-10,1.14e-07
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.185,0.585,0.400,1,27,2.16e-07,2.9e-05
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.195,0.448,0.253,12,117,8.55e-23,1.23e-20
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.430,0.840,0.410,4,45,8.23e-10,1.51e-07
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.185,0.585,0.400,1,27,2.16e-07,3.82e-05
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.195,0.448,0.253,12,117,8.55e-23,1.64e-20
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.120,0.150,0.030,2,5,0.453,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.370,0.350,-0.020,3,1,0.625,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.260,0.280,0.020,0,1,1,1
@@ -906,23 +984,35 @@ header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.723,0.585,-0.138,13,4,0.049,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.465,0.448,-0.017,21,14,0.311,1
 header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.110,0.100,-0.010,7,6,1,1
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.100,0.390,0.290,2,31,1.31e-07,1.77e-05
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.100,0.390,0.290,2,31,1.31e-07,2.33e-05
 header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.060,0.200,0.140,0,7,0.0156,1
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.350,0.760,0.410,3,44,2.46e-10,3.43e-08
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.215,0.569,0.354,2,25,5.65e-06,0.000734
-header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.176,0.414,0.239,14,113,2.07e-20,2.94e-18
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.350,0.760,0.410,3,44,2.46e-10,4.56e-08
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.215,0.569,0.354,2,25,5.65e-06,0.000971
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.176,0.414,0.239,14,113,2.07e-20,3.94e-18
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.110,0.100,-0.010,2,1,1,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.410,0.390,-0.020,4,2,0.688,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.180,0.200,0.020,0,1,1,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.760,0.760,0.000,4,4,1,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.631,0.569,-0.062,9,5,0.424,1
 header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.429,0.414,-0.014,19,13,0.377,1
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.060,0.090,0.030,5,8,0.581,1
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.210,0.360,0.150,6,21,0.00592,0.972
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.120,0.180,0.060,2,5,0.453,1
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.400,0.780,0.380,3,41,1.62e-09,2.93e-07
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.200,0.585,0.385,2,27,1.62e-06,0.000283
+header_ablation,talkie-web python 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.207,0.410,0.202,18,102,1.98e-15,3.69e-13
+header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,longer,100,0.080,0.090,0.010,0,1,1,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_combo,100,0.390,0.360,-0.030,6,3,0.508,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,new_order,50,0.240,0.180,-0.060,3,0,0.25,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,seen,100,0.810,0.780,-0.030,4,1,0.375,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,single,65,0.692,0.585,-0.108,11,4,0.118,1
+header_ablation,talkie-web renamed 8-shot covering,talkie-web renamed-pyheader 8-shot covering,all,415,0.446,0.410,-0.036,24,9,0.0135,1
 header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,longer,100,0.060,0.020,-0.040,5,1,0.219,1
 header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_combo,100,0.200,0.260,0.060,11,17,0.345,1
 header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_order,50,0.180,0.220,0.040,6,8,0.791,1
-header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,seen,100,0.210,0.440,0.230,5,28,6.62e-05,0.00834
+header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,seen,100,0.210,0.440,0.230,5,28,6.62e-05,0.0111
 header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,single,65,0.431,0.600,0.169,7,18,0.0433,1
-header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,all,415,0.202,0.294,0.092,34,72,0.000285,0.035
+header_ablation,talkie-web python 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,all,415,0.202,0.294,0.092,34,72,0.000285,0.0469
 header_ablation,talkie-web renamed 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,longer,100,0.030,0.020,-0.010,2,1,1,1
 header_ablation,talkie-web renamed 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_combo,100,0.280,0.260,-0.020,3,1,0.625,1
 header_ablation,talkie-web renamed 8-shot fixed,talkie-web renamed-pyheader 8-shot fixed,new_order,50,0.220,0.220,0.000,0,0,1,1
@@ -951,8 +1041,8 @@ python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed 
 python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),new_combo,100,0.010,0.000,-0.010,1,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),new_order,50,0.120,0.020,-0.100,6,1,0.125,1
 python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),seen,100,0.050,0.050,0.000,0,0,1,1
-python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),single,65,0.231,0.077,-0.154,10,0,0.00195,0.65
-python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),all,415,0.065,0.027,-0.039,17,1,0.000145,0.0504
+python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),single,65,0.231,0.077,-0.154,10,0,0.00195,0.686
+python_vs_renamed,talkie-web python fine-tuned on 2 (seed 1),talkie-web renamed fine-tuned on 2 (seed 1),all,415,0.065,0.027,-0.039,17,1,0.000145,0.0533
 prompt_vs_finetune,talkie-web renamed 2-shot fixed,talkie-web renamed fine-tuned on 2 (seed 2),longer,100,0.000,0.000,0.000,0,0,1,1
 prompt_vs_finetune,talkie-web renamed 2-shot fixed,talkie-web renamed fine-tuned on 2 (seed 2),new_combo,100,0.000,0.000,0.000,0,0,1,1
 prompt_vs_finetune,talkie-web renamed 2-shot fixed,talkie-web renamed fine-tuned on 2 (seed 2),new_order,50,0.180,0.120,-0.060,6,3,0.508,1
@@ -975,7 +1065,7 @@ python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed 
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed fine-tuned on 4 (seed 0),new_combo,100,0.040,0.090,0.050,3,8,0.227,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed fine-tuned on 4 (seed 0),new_order,50,0.160,0.000,-0.160,8,0,0.00781,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed fine-tuned on 4 (seed 0),seen,100,0.030,0.120,0.090,0,9,0.00391,1
-python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed fine-tuned on 4 (seed 0),single,65,0.385,0.231,-0.154,10,0,0.00195,0.65
+python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed fine-tuned on 4 (seed 0),single,65,0.385,0.231,-0.154,10,0,0.00195,0.686
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 0),talkie-web renamed fine-tuned on 4 (seed 0),all,415,0.096,0.087,-0.010,21,17,0.627,1
 prompt_vs_finetune,talkie-web renamed 4-shot fixed,talkie-web renamed fine-tuned on 4 (seed 1),longer,100,0.000,0.000,0.000,0,0,1,1
 prompt_vs_finetune,talkie-web renamed 4-shot fixed,talkie-web renamed fine-tuned on 4 (seed 1),new_combo,100,0.020,0.050,0.030,0,3,0.25,1
@@ -987,8 +1077,8 @@ python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed 
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),new_combo,100,0.060,0.050,-0.010,5,4,1,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),new_order,50,0.140,0.000,-0.140,7,0,0.0156,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),seen,100,0.050,0.090,0.040,1,5,0.219,1
-python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),single,65,0.431,0.154,-0.277,19,1,4.01e-05,0.0143
-python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),all,415,0.111,0.058,-0.053,32,10,0.000941,0.315
+python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),single,65,0.431,0.154,-0.277,19,1,4.01e-05,0.0151
+python_vs_renamed,talkie-web python fine-tuned on 4 (seed 1),talkie-web renamed fine-tuned on 4 (seed 1),all,415,0.111,0.058,-0.053,32,10,0.000941,0.332
 prompt_vs_finetune,talkie-web renamed 4-shot fixed,talkie-web renamed fine-tuned on 4 (seed 2),longer,100,0.000,0.010,0.010,0,1,1,1
 prompt_vs_finetune,talkie-web renamed 4-shot fixed,talkie-web renamed fine-tuned on 4 (seed 2),new_combo,100,0.020,0.130,0.110,1,12,0.00342,0.574
 prompt_vs_finetune,talkie-web renamed 4-shot fixed,talkie-web renamed fine-tuned on 4 (seed 2),new_order,50,0.100,0.000,-0.100,5,0,0.0625,1
@@ -998,45 +1088,45 @@ prompt_vs_finetune,talkie-web renamed 4-shot fixed,talkie-web renamed fine-tuned
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),longer,100,0.000,0.010,0.010,0,1,1,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),new_combo,100,0.030,0.130,0.100,2,12,0.0129,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),new_order,50,0.140,0.000,-0.140,7,0,0.0156,1
-python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),seen,100,0.030,0.130,0.100,0,10,0.00195,0.65
+python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),seen,100,0.030,0.130,0.100,0,10,0.00195,0.686
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),single,65,0.354,0.169,-0.185,14,2,0.00418,1
 python_vs_renamed,talkie-web python fine-tuned on 4 (seed 2),talkie-web renamed fine-tuned on 4 (seed 2),all,415,0.087,0.092,0.005,23,25,0.885,1
-python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),longer,100,0.810,0.530,-0.280,32,4,1.94e-06,0.000699
+python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),longer,100,0.810,0.530,-0.280,32,4,1.94e-06,0.00074
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),new_combo,100,0.990,1.000,0.010,0,1,1,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),new_order,50,1.000,0.980,-0.020,1,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),all,415,0.952,0.884,-0.067,33,5,4.26e-06,0.00152
-python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),longer,100,0.260,0.510,0.250,6,31,4.13e-05,0.0146
+python_vs_renamed,talkie-web python fine-tuned on 500 (seed 0),talkie-web renamed fine-tuned on 500 (seed 0),all,415,0.952,0.884,-0.067,33,5,4.26e-06,0.00161
+python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),longer,100,0.260,0.510,0.250,6,31,4.13e-05,0.0155
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),new_combo,100,0.980,1.000,0.020,0,2,0.5,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),new_order,50,0.840,1.000,0.160,0,8,0.00781,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),all,415,0.798,0.882,0.084,6,41,1.77e-07,6.52e-05
-python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),longer,100,0.790,0.540,-0.250,27,2,1.62e-06,0.00059
+python_vs_renamed,talkie-web python fine-tuned on 500 (seed 1),talkie-web renamed fine-tuned on 500 (seed 1),all,415,0.798,0.882,0.084,6,41,1.77e-07,6.89e-05
+python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),longer,100,0.790,0.540,-0.250,27,2,1.62e-06,0.000624
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),new_combo,100,1.000,0.980,-0.020,2,0,0.5,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),new_order,50,1.000,0.980,-0.020,1,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),all,415,0.949,0.882,-0.067,30,2,2.46e-07,8.99e-05
-python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),longer,100,0.800,0.550,-0.250,33,8,0.000112,0.0392
+python_vs_renamed,talkie-web python fine-tuned on 500 (seed 2),talkie-web renamed fine-tuned on 500 (seed 2),all,415,0.949,0.882,-0.067,30,2,2.46e-07,9.51e-05
+python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),longer,100,0.800,0.550,-0.250,33,8,0.000112,0.0414
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),new_combo,100,0.940,0.980,0.040,1,5,0.219,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),new_order,50,0.680,0.860,0.180,2,11,0.0225,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),seen,100,0.960,0.960,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),single,65,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 0),talkie-web renamed fine-tuned on 50 (seed 0),all,415,0.889,0.860,-0.029,36,24,0.155,1
-python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),longer,100,0.690,0.860,0.170,6,23,0.00232,0.76
+python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),longer,100,0.690,0.860,0.170,6,23,0.00232,0.801
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),new_combo,100,0.970,0.950,-0.020,4,2,0.688,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),new_order,50,0.860,0.860,0.000,4,4,1,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),seen,100,0.990,1.000,0.010,0,1,1,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),single,65,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 1),talkie-web renamed fine-tuned on 50 (seed 1),all,415,0.899,0.937,0.039,14,30,0.0226,1
-python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),longer,100,0.940,0.580,-0.360,37,1,2.84e-10,1.07e-07
+python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),longer,100,0.940,0.580,-0.360,37,1,2.84e-10,1.13e-07
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),new_combo,100,0.990,0.930,-0.060,6,0,0.0312,1
-python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),new_order,50,1.000,0.800,-0.200,10,0,0.00195,0.65
+python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),new_order,50,1.000,0.800,-0.200,10,0,0.00195,0.686
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),seen,100,1.000,1.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),single,65,1.000,1.000,0.000,0,0,1,1
-python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),all,415,0.983,0.858,-0.125,53,1,6.11e-15,2.37e-12
+python_vs_renamed,talkie-web python fine-tuned on 50 (seed 2),talkie-web renamed fine-tuned on 50 (seed 2),all,415,0.983,0.858,-0.125,53,1,6.11e-15,2.53e-12
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 0),longer,100,0.030,0.080,0.050,2,7,0.18,1
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 0),new_combo,100,0.280,0.380,0.100,7,17,0.0639,1
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 0),new_order,50,0.220,0.260,0.040,3,5,0.727,1
@@ -1048,7 +1138,7 @@ python_vs_renamed,talkie-web python fine-tuned on 8 (seed 0),talkie-web renamed 
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),new_order,50,0.180,0.260,0.080,4,8,0.388,1
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),seen,100,0.300,0.430,0.130,4,17,0.0072,1
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),single,65,0.692,0.769,0.077,0,5,0.0625,1
-python_vs_renamed,talkie-web python fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),all,415,0.284,0.366,0.082,19,53,7.56e-05,0.0265
+python_vs_renamed,talkie-web python fine-tuned on 8 (seed 0),talkie-web renamed fine-tuned on 8 (seed 0),all,415,0.284,0.366,0.082,19,53,7.56e-05,0.028
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 1),longer,100,0.030,0.040,0.010,2,3,1,1
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 1),new_combo,100,0.280,0.310,0.030,8,11,0.648,1
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 1),new_order,50,0.220,0.260,0.040,4,6,0.754,1
@@ -1058,7 +1148,7 @@ prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),longer,100,0.030,0.040,0.010,1,2,1,1
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),new_combo,100,0.350,0.310,-0.040,8,4,0.388,1
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),new_order,50,0.240,0.260,0.020,5,6,1,1
-python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),seen,100,0.410,0.290,-0.120,13,1,0.00183,0.612
+python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),seen,100,0.410,0.290,-0.120,13,1,0.00183,0.645
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),single,65,0.462,0.538,0.077,5,10,0.302,1
 python_vs_renamed,talkie-web python fine-tuned on 8 (seed 1),talkie-web renamed fine-tuned on 8 (seed 1),all,415,0.292,0.270,-0.022,32,23,0.281,1
 prompt_vs_finetune,talkie-web renamed 8-shot fixed,talkie-web renamed fine-tuned on 8 (seed 2),longer,100,0.030,0.100,0.070,2,9,0.0654,1
@@ -1076,51 +1166,69 @@ python_vs_renamed,talkie-web python fine-tuned on 8 (seed 2),talkie-web renamed 
 python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,longer,100,0.030,0.000,-0.030,3,0,0.25,1
 python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,new_combo,100,0.070,0.120,0.050,5,10,0.302,1
 python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,new_order,50,0.000,0.020,0.020,0,1,1,1
-python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.160,0.720,0.560,5,61,2.63e-13,1.01e-10
-python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.138,0.492,0.354,5,28,6.62e-05,0.0233
-python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.084,0.282,0.198,18,100,5.73e-15,2.23e-12
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.160,0.720,0.560,5,61,2.63e-13,1.08e-10
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.138,0.492,0.354,5,28,6.62e-05,0.0246
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.084,0.282,0.198,18,100,5.73e-15,2.38e-12
 python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,longer,100,0.050,0.000,-0.050,5,0,0.0625,1
 python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,new_combo,100,0.060,0.150,0.090,4,13,0.049,1
 python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,new_order,50,0.000,0.020,0.020,0,1,1,1
-python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.100,0.660,0.560,3,59,1.72e-14,6.66e-12
-python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.123,0.431,0.308,4,24,0.00018,0.0623
-python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.070,0.265,0.195,16,97,2.54e-15,9.93e-13
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.100,0.660,0.560,3,59,1.72e-14,7.11e-12
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.123,0.431,0.308,4,24,0.00018,0.0659
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.070,0.265,0.195,16,97,2.54e-15,1.06e-12
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,longer,100,0.030,0.000,-0.030,3,0,0.25,1
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,new_combo,100,0.040,0.190,0.150,2,17,0.000729,0.26
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,new_order,50,0.000,0.000,0.000,0,0,1,1
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,seen,100,0.130,0.640,0.510,2,53,8.55e-14,3.52e-11
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,single,65,0.108,0.508,0.400,5,31,1.29e-05,0.00488
+python_vs_renamed,talkie-web python 2-shot covering,talkie-web renamed 2-shot covering,all,415,0.065,0.280,0.214,12,101,1.08e-18,4.5e-16
 python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,longer,100,0.000,0.000,0.000,0,0,1,1
 python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,new_combo,100,0.020,0.000,-0.020,2,0,0.5,1
 python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,new_order,50,0.120,0.180,0.060,0,3,0.25,1
 python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,seen,100,0.060,0.050,-0.010,1,0,1,1
-python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,single,65,0.262,0.077,-0.185,12,0,0.000488,0.167
+python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,single,65,0.262,0.077,-0.185,12,0,0.000488,0.177
 python_vs_renamed,talkie-web python 2-shot fixed,talkie-web renamed 2-shot fixed,all,415,0.075,0.046,-0.029,15,3,0.00754,1
 python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,longer,100,0.010,0.040,0.030,1,4,0.375,1
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.030,0.280,0.250,1,26,4.17e-07,0.000152
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.030,0.280,0.250,1,26,4.17e-07,0.000161
 python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_order,50,0.000,0.120,0.120,0,6,0.0312,1
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.150,0.820,0.670,1,68,2.37e-19,9.32e-17
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.015,0.554,0.538,0,35,5.82e-11,2.21e-08
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.048,0.376,0.328,3,139,1.71e-37,6.85e-35
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.150,0.820,0.670,1,68,2.37e-19,9.98e-17
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.015,0.554,0.538,0,35,5.82e-11,2.35e-08
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.048,0.376,0.328,3,139,1.71e-37,7.35e-35
 python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,longer,100,0.020,0.050,0.030,2,5,0.453,1
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.030,0.290,0.260,1,27,2.16e-07,7.93e-05
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.030,0.290,0.260,1,27,2.16e-07,8.38e-05
 python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_order,50,0.000,0.140,0.140,0,7,0.0156,1
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.070,0.840,0.770,0,77,1.32e-23,5.24e-21
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.031,0.538,0.508,1,34,2.1e-09,7.8e-07
-python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.034,0.386,0.352,4,150,2.03e-39,8.13e-37
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.070,0.840,0.770,0,77,1.32e-23,5.62e-21
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.031,0.538,0.508,1,34,2.1e-09,8.28e-07
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.034,0.386,0.352,4,150,2.03e-39,8.72e-37
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,longer,100,0.010,0.080,0.070,0,7,0.0156,1
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_combo,100,0.040,0.310,0.270,0,27,1.49e-08,5.87e-06
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,new_order,50,0.000,0.100,0.100,0,5,0.0625,1
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,seen,100,0.090,0.840,0.750,0,75,5.29e-23,2.24e-20
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,single,65,0.031,0.646,0.615,1,41,1.96e-11,7.94e-09
+python_vs_renamed,talkie-web python 4-shot covering,talkie-web renamed 4-shot covering,all,415,0.039,0.410,0.371,1,155,3.44e-45,1.48e-42
 python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,longer,100,0.010,0.000,-0.010,1,0,1,1
 python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,new_combo,100,0.010,0.020,0.010,1,2,1,1
 python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,new_order,50,0.000,0.100,0.100,0,5,0.0625,1
-python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,seen,100,0.010,0.130,0.120,0,12,0.000488,0.167
-python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,single,65,0.077,0.462,0.385,0,25,5.96e-08,2.2e-05
-python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,all,415,0.019,0.120,0.101,2,44,3.08e-11,1.17e-08
+python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,seen,100,0.010,0.130,0.120,0,12,0.000488,0.177
+python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,single,65,0.077,0.462,0.385,0,25,5.96e-08,2.33e-05
+python_vs_renamed,talkie-web python 4-shot fixed,talkie-web renamed 4-shot fixed,all,415,0.019,0.120,0.101,2,44,3.08e-11,1.24e-08
 python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,longer,100,0.090,0.120,0.030,5,8,0.581,1
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.110,0.370,0.260,1,27,2.16e-07,7.93e-05
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.110,0.370,0.260,1,27,2.16e-07,8.38e-05
 python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_order,50,0.120,0.260,0.140,2,9,0.0654,1
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.430,0.840,0.410,4,45,8.23e-10,3.07e-07
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.185,0.723,0.538,1,36,5.53e-10,2.07e-07
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.195,0.465,0.270,13,125,3.77e-24,1.5e-21
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.430,0.840,0.410,4,45,8.23e-10,3.26e-07
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.185,0.723,0.538,1,36,5.53e-10,2.2e-07
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.195,0.465,0.270,13,125,3.77e-24,1.61e-21
 python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,longer,100,0.110,0.110,0.000,6,6,1,1
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.100,0.410,0.310,2,33,3.67e-08,1.36e-05
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.100,0.410,0.310,2,33,3.67e-08,1.44e-05
 python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_order,50,0.060,0.180,0.120,0,6,0.0312,1
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.350,0.760,0.410,2,43,5.89e-11,2.23e-08
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.215,0.631,0.415,4,31,3.47e-06,0.00124
-python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.176,0.429,0.253,14,119,6.35e-22,2.51e-19
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.350,0.760,0.410,2,43,5.89e-11,2.37e-08
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.215,0.631,0.415,4,31,3.47e-06,0.00132
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.176,0.429,0.253,14,119,6.35e-22,2.69e-19
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,longer,100,0.060,0.080,0.020,5,7,0.774,1
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_combo,100,0.210,0.390,0.180,5,23,0.000912,0.323
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,new_order,50,0.120,0.240,0.120,2,8,0.109,1
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,seen,100,0.400,0.810,0.410,2,43,5.89e-11,2.37e-08
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,single,65,0.200,0.692,0.492,3,35,6.68e-08,2.6e-05
+python_vs_renamed,talkie-web python 8-shot covering,talkie-web renamed 8-shot covering,all,415,0.207,0.446,0.239,17,116,2.64e-19,1.11e-16
 python_vs_renamed,talkie-web python 8-shot fixed,talkie-web renamed 8-shot fixed,longer,100,0.060,0.030,-0.030,6,3,0.508,1
 python_vs_renamed,talkie-web python 8-shot fixed,talkie-web renamed 8-shot fixed,new_combo,100,0.200,0.280,0.080,11,19,0.2,1
 python_vs_renamed,talkie-web python 8-shot fixed,talkie-web renamed 8-shot fixed,new_order,50,0.180,0.220,0.040,6,8,0.791,1

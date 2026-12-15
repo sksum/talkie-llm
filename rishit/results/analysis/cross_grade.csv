@@ -5,8 +5,8 @@ talkie-1930,50,ll_len_id,3,80.2,79.8,2,435
 talkie-1930,50,ll_len_ood,3,58.6,57.9,6,888
 talkie-1930,200,ll_len_id,3,100.0,100.0,0,435
 talkie-1930,200,ll_len_ood,3,81.0,80.3,6,888
-talkie-1930,500,ll_len_id,1,100.0,100.0,0,145
-talkie-1930,500,ll_len_ood,1,81.1,81.1,0,296
+talkie-1930,500,ll_len_id,3,100.0,100.0,0,435
+talkie-1930,500,ll_len_ood,3,91.0,91.0,0,888
 talkie-web,0,ll_len_id,1,0.7,0.0,1,145
 talkie-web,0,ll_len_ood,1,0.0,0.0,0,296
 talkie-web,50,ll_len_id,3,85.5,85.3,1,435

@@ -12,7 +12,7 @@ talkie-1930,fine-tuned N=500,3,99.8,0.4,91.9,7.8,91.6,7.7
 talkie-web,zero-shot,1,0.2,,0.0,,0.0,
 talkie-web,prompt k=2,3,89.2,2.4,8.2,1.4,7.3,1.0
 talkie-web,prompt k=4,3,91.3,0.9,4.4,0.8,4.0,0.7
-talkie-web,prompt k=8,3,94.3,0.5,20.9,2.4,19.8,2.3
+talkie-web,prompt k=8,3,94.0,1.0,20.5,1.8,19.3,1.6
 talkie-web,fine-tuned N=2,3,86.6,3.8,6.3,0.9,5.5,0.9
 talkie-web,fine-tuned N=4,3,81.0,6.5,12.2,1.9,9.8,1.2
 talkie-web,fine-tuned N=8,3,84.6,6.0,34.8,2.8,29.3,1.0
