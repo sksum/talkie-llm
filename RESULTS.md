@@ -1,6 +1,6 @@
-# D2 results — compositional transfer, talkie-1930 vs talkie-web
+# Results — compositional transfer, talkie-1930 vs talkie-web
 
-Final numbers from the Dec 12–13, 2026 run (one A100-80GB, 10.6h, ≈$40). Per-cell JSON in `results-d2/<cell>/summary.json`; raw generations archived off-git (240MB; regenerate any cell via `remote/run_d2.sh`). Statistical notes and audit at the end.
+D2 behavioral results from the Dec 12–13, 2026 run (one A100-80GB, 10.6h, ≈$40); padding A/B and linear-probe study from the Dec 14 run (one A100-80GB, ≈2.5h, ≈$9.30). Per-cell JSON in `results-d2/<cell>/summary.json`, probe outputs in `results-probes/`, figures in `paper/figures/` (`scripts/make_figures.py` regenerates them). Statistical notes and the audit trail at the end.
 
 ## Setup in one line
 
@@ -66,19 +66,61 @@ Train losses 0.12–0.34; ~2 min/run. sco and aof SFT deferred (scripted, not ye
 
 Thesis: code pretraining acts as a register-bound prior — unnecessary for learning programming rules, inert for in-context composition, decisive for fine-tuned recombination of familiar structure, and an interference source for genuinely novel operations.
 
-## 6. Statistics
+## 6. Padding A/B (Dec 14): the batching bug was noise
+
+The Dec 12–13 ICL cells ran batched through upstream modeling code that attends to left-padding (ISSUES #1). We regenerated all four cdc cells at bs=1 (padding-free, same bf16, byte-identical prompts):
+
+| cell | batched (archived) | bs=1 clean | Δ |
+|---|---|---|---|
+| 1930 cdc ID / OOD | 0.113 / 0.023 | 0.133 / 0.017 | +2.0 / −0.6 pp |
+| web cdc ID / OOD | 0.033 / 0.020 | 0.007 / 0.000 | −2.6 / −2.0 pp |
+
+All deltas ≤3pp with mixed signs: the padding distortion was noise, not bias, and if anything flattered the web model. Conclusions unchanged; cite these as the verified control. Raw bs=1 generations: `results-probes/probes_*/bs1_generations.json`.
+
+## 7. Linear-probe study (Dec 14): what the hidden states know
+
+Method follows Rahman et al. (EMNLP 2026, 2026.emnlp-main.2325; same model pair): hidden states at every 4th layer (0–40) at the final prompt token of the exact D2 8-shot pythonic prompts, extracted at bs=1 in fp32; L2 logistic probes with 5-fold stratified CV; controls = TF-IDF lexical baseline, 20-label-permutation floor, 2-layer-MLP check, layer-0 anchor. Features: `results-probes/probes_{1930,web}/features.npz` (off-git, on the Mac); per-probe results: `probes_X_last.json`.
+
+| probe | talkie-1930 | talkie-web | anchors |
+|---|---|---|---|
+| P1 family present (ID, best layer) | 0.98–1.00 | 0.998–1.00 | TF-IDF ≈ 0.95–1.0 → info-presence only |
+| P2 which-op-first, **unordered-pair-held-out GroupKFold** (L20/L24) | **0.957** | **0.994** | base 0.52; layer-0 = 0.52; TF-IDF 0.948 |
+| P2b depth 1-vs-2 | 1.00 | 1.00 | depth-3 always classified "2+" |
+| P3 family transfer ID→OOD, fixed L20 | 0.697 / 0.667 / 0.540 | 0.733 / 0.773 / 0.623 | majority 0.737 / 0.770 / 0.507; TF-IDF transfer 0.510 / 0.603 / 0.507; ID ceiling ≈ 0.99 |
+| P4 predicts own pass/fail | 0.951 vs floor 0.932 | — | inconclusive (93/7 class imbalance) |
+
+(P3 order of values: MAP / FILTER / REORDER. Best-layer P3 values are higher but layer-selected on OOD — optimistic; quote fixed-L20 only.)
+
+**Probe findings (post-correction, see `results-probes/CORRECTIONS.md`):**
+1. **Representation–behavior dissociation, properly controlled:** operation *order* is linearly readable at 0.96–0.99 from the state generation starts from, with entire unordered op-pairs held out of probe training, and layer-0 at chance (so it is computed, not echoed) — while generation passes 0.02 of these items. The plan's ordering is present and unused by in-context decoding.
+2. **The comp-gap is partly representational, severely so:** family decoding falls from ≈0.99 (ID) to roughly the majority-class line for MAP and FILTER under novel combinations (both models); only REORDER transfers above baseline (clearly for web). The internal encoding of "which operations" is itself bound to familiar combinations.
+3. **Not a lexical artifact:** TF-IDF transfer collapses to 0.51–0.60 (at/below majority), so what little transfers in the states is not bag-of-words shortcut.
+4. **Cross-model:** web's transfer ≥ talkie's on all three families (+3.6/+10.6/+8.3 pp at L20) — *consistent with* (not proof of) its SFT recombination advantage.
+5. **Nulls:** P1 ≈ TF-IDF (presence only); P4 unreadable at this imbalance; paraphrase-holdout control not implemented (open).
+
+## 8. Figures (paper-ready, `paper/figures/`)
+
+- `fig_icl_atoms.pdf` — atom shot-curves by dialect: each model learns only in its home register.
+- `fig_icl_comp.pdf` — atoms vs held-out compositions at 8-shot: the collapse, both models.
+- `fig_sft.pdf` — SFT-500 ID vs OOD across cdc/len/cno: web's recombination win and the cno flip.
+- `fig_probes.pdf` — (a) order probe by layer (pair-held-out), (b) P3 transfer at L20 with majority + TF-IDF anchors.
+- `fig_errors.pdf` — talkie cdc error mix, ICL vs SFT: syntax fixed first, wrong-operation errors persist.
+
+## 9. Statistics
 
 Wilson 95% CIs at the key cells: talkie cdc-neutral 0.150 [0.114, 0.195] vs pythonic 0.023 [0.011, 0.047]; len/sco/cno ICL zeros have upper bounds 1.3%/5.3%/3.2%; comp-gap 0.935 [0.87, 0.97] (n=108 mastered); web neutral atoms 0/272 → ≤1.4%; SFT cno gap 0.426 vs 0.174 → p<0.001 (two-prop). Not significant: talkie-vs-web pythonic atoms (any shot count). Items cluster within templates → CIs slightly optimistic.
 
-## 7. Known issues & audit trail (all documented, none direction-changing)
+## 10. Known issues & audit trail (all documented, none direction-changing)
 
-- **Padding audit (Dec 13):** upstream `modeling_talkie.py` ignores `attention_mask`/`position_ids` during `generate` (left-pad tokens — id 0, a real `\x00` token — were attended, positions shifted by pad length; also no KV cache). CPU proof + fix: `remote/patches/make_padfix.py`, `tests/test_padfix.py` (upstream batched-vs-solo max Δlogit 7.5e-3 on a toy; padfixed exactly 0.0; batched greedy == solo greedy). Both models shared the distortion; zero-shot cells were ≈unpadded; SFT-ID hit 0.96–0.99 through it. Reruns use the padfix automatically; a ~$2–5 A/B on headline cells would re-certify magnitudes.
+- **Padding audit (Dec 13, closed Dec 14):** upstream `modeling_talkie.py` ignores `attention_mask`/`position_ids` during `generate` (left-pad tokens — id 0, a real `\x00` token — were attended, positions shifted by pad length; also no KV cache). CPU proof + fix: `remote/patches/make_padfix.py`, `tests/test_padfix.py`. **Closed by measurement**: the §6 bs=1 A/B found ≤3pp mixed-sign deltas on all four cdc cells.
+- **Probe-study corrections (Dec 14, post-audit):** first report quoted best-layer P3 (layer-selected on OOD) and misread MAP/FILTER transfer as above-majority; P2 originally used template-mixed CV. Fixed-layer anchored numbers and the pair-held-out P2 re-run are in §7; the dissociation survived, the transfer claim was weakened. Paraphrase-holdout control advertised but not implemented — open. See `results-probes/CORRECTIONS.md`, ISSUES #14–15.
+- **Extraction crash (Dec 14):** talkie's custom forward ignores `output_hidden_states` (returns None); first extraction attempt crashed and the then-monitor's error threshold missed a single Traceback (~20 idle min, ≈$1.2). Fixed with forward hooks (ISSUES #13) and first-Traceback + stall watchdogs.
 - **Grader EOT bug (fixed, cells re-run):** post-SFT models emit `<|endoftext|>`, which the generation cutter originally kept → spurious 0.000s.
 - **Race (re-run):** two 1930-cdc eval cells were overwritten by an in-flight process during cleanup.
 - **Decode flake (replicated away):** web-cno SFT eval produced degenerate output once (ID 0.027) with healthy train loss; fresh-seed retrain → 0.987. Both runs' artifacts kept.
 - **Mid-cell readings mislead:** atoms cells evaluate easy op families first; only full-cell numbers are reported.
 - Single seed per cell (except web-cno ×2); exclude-list for `has_shorter_equiv` items applied in headline cells.
 
-## 8. Still to run (scripted)
+## 11. Still to run (scripted)
 
-D1 budget curves (0/50/200 ×3 seeds), sco/aof SFT, neutral-dialect SFT arm, E1 counterfactual conventions, E2 decomposed prompting — ≈2–3 GPU-hours on a rented A100 or free on NYU Greene (`remote/GREENE.md`).
+D1 budget curves (0/50/200 ×3 seeds), sco/aof SFT, neutral-dialect SFT arm, E1 counterfactual conventions, E2 decomposed prompting, `X_mean` probe robustness pass, paraphrase-holdout probe control — ≈2–3 GPU-hours on a rented A100 or free on NYU Greene (`remote/GREENE.md`); the probe items are CPU-only from saved features.
